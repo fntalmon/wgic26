@@ -1,7 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
 import { getAllPosts, type BlogLocale } from "@/lib/blog";
-import { NewsletterCTA } from "@/components/NewsletterCTA";
 import { Calendar, Clock, ArrowRight } from "lucide-react";
 import { getTranslations, getLocale } from "next-intl/server";
 
@@ -13,10 +12,10 @@ const DATE_LOCALES: Record<string, string> = {
   pt: "pt-PT",
 };
 
-export const metadata = {
-  title: "Blog | WGIC26",
-  description: "Latest news, updates and stories from the World Green Infrastructure Congress 2026.",
-};
+export async function generateMetadata() {
+  const t = await getTranslations("blogPage");
+  return { title: `${t("title")} | WGIC26`, description: t("subtitle") };
+}
 
 export default async function BlogIndexPage() {
   const t = await getTranslations("blogPage");
@@ -77,6 +76,7 @@ export default async function BlogIndexPage() {
                 <span className="flex items-center gap-1">
                   <Calendar size={12} />
                   {new Date(featuredPost.date).toLocaleDateString(dateLocale, {
+                    timeZone: "UTC",
                     year: "numeric",
                     month: "long",
                     day: "numeric",
@@ -164,6 +164,7 @@ export default async function BlogIndexPage() {
                     <span className="flex items-center gap-1">
                       <Calendar size={10} />
                       {new Date(post.date).toLocaleDateString(dateLocale, {
+                        timeZone: "UTC",
                         year: "numeric",
                         month: "short",
                         day: "numeric",
@@ -205,14 +206,6 @@ export default async function BlogIndexPage() {
           </div>
         </section>
       )}
-
-      <section className="pt-0">
-        <NewsletterCTA
-          title={t("newsletterTitle")}
-          subtitle={t("newsletterSubtitle")}
-          buttonLabel={t("newsletterButton")}
-        />
-      </section>
     </div>
   );
 }

@@ -7,9 +7,9 @@ import {
   getAllPosts,
   getAuthor,
   getRelatedPosts,
+  blogAuthorTranslationKeys,
   type BlogLocale,
 } from "@/lib/blog";
-import { NewsletterCTA } from "@/components/NewsletterCTA";
 import { Calendar, Clock, ArrowLeft, User } from "lucide-react";
 import { getTranslations, getLocale } from "next-intl/server";
 
@@ -58,6 +58,7 @@ export default async function BlogPostPage({ params }: Props) {
   const allPosts = await getAllPosts(locale);
   const related = getRelatedPosts(post, allPosts, 3);
   const author = getAuthor(post.author);
+  const authorKey = blogAuthorTranslationKeys[post.author];
 
   // JSON-LD structured data
   const jsonLd = {
@@ -70,7 +71,7 @@ export default async function BlogPostPage({ params }: Props) {
     dateModified: post.date,
     author: {
       "@type": "Person",
-      name: post.author,
+      name: authorKey ? t(`authors.${authorKey}.name`) : post.author,
     },
   };
 
@@ -116,6 +117,7 @@ export default async function BlogPostPage({ params }: Props) {
             <span className="flex items-center gap-1">
               <Calendar size={12} />
               {new Date(post.date).toLocaleDateString(dateLocale, {
+                timeZone: "UTC",
                 year: "numeric",
                 month: "long",
                 day: "numeric",
@@ -140,12 +142,17 @@ export default async function BlogPostPage({ params }: Props) {
           {/* Author line */}
           <div className="flex items-center gap-3 text-sm text-white/60">
             <User size={14} />
-            <span>{post.author}</span>
+            <span>{authorKey ? t(`authors.${authorKey}.name`) : post.author}</span>
           </div>
         </section>
 
         {/* Post Content */}
         <section className="pt-0 max-w-5xl xl:max-w-6xl mx-auto w-full px-4 sm:px-6 lg:px-8">
+          {post.date < "2026-10-31" && (
+            <p className="mb-8 rounded-lg border border-white/10 bg-white/5 p-5 text-sm text-white/70">
+              {t("archiveNotice")}
+            </p>
+          )}
           <article
             className="blog-content"
             dangerouslySetInnerHTML={{ __html: post.contentHtml }}
@@ -176,18 +183,18 @@ export default async function BlogPostPage({ params }: Props) {
                 <div className="relative w-16 h-16 rounded-full overflow-hidden flex-shrink-0 bg-white/10">
                   <Image
                     src={author.avatar}
-                    alt={author.name}
+                    alt={authorKey ? t(`authors.${authorKey}.name`) : author.name}
                     fill
                     className="object-cover"
                   />
                 </div>
               )}
               <div className="flex flex-col gap-1">
-                <div className="text-lg uppercase">{author.name}</div>
+                <div className="text-lg uppercase">{authorKey ? t(`authors.${authorKey}.name`) : author.name}</div>
                 <div className="text-xs text-potus uppercase tracking-wider">
-                  {author.role}
+                  {authorKey ? t(`authors.${authorKey}.role`) : author.role}
                 </div>
-                <p className="text-sm text-white/60 mt-1">{author.bio}</p>
+                <p className="text-sm text-white/60 mt-1">{authorKey ? t(`authors.${authorKey}.bio`) : author.bio}</p>
               </div>
             </div>
           </section>
@@ -234,6 +241,7 @@ export default async function BlogPostPage({ params }: Props) {
                     <div className="text-[10px] text-white/50 flex items-center gap-1">
                       <Calendar size={10} />
                       {new Date(r.date).toLocaleDateString(dateLocale, {
+                        timeZone: "UTC",
                         year: "numeric",
                         month: "short",
                         day: "numeric",
@@ -245,15 +253,6 @@ export default async function BlogPostPage({ params }: Props) {
             </div>
           </section>
         )}
-
-
-        <section className="pt-0 max-w-5xl xl:max-w-6xl mx-auto w-full px-4 sm:px-6 lg:px-8">
-          <NewsletterCTA
-            title={t("newsletterTitle")}
-            subtitle={t("newsletterSubtitle")}
-            buttonLabel={t("newsletterButton")}
-          />
-        </section>
       </div>
     </>
   );

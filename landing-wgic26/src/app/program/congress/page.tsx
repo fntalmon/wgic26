@@ -8,7 +8,7 @@ import Link from "next/link";
 import { ArrowRight, CalendarDays, MapPin } from "lucide-react";
 
 // Gala Dinner & Awards (27/10/2026). Textos traducidos en programPage.galaDinner.
-// La entrada se compra desde el formulario de inscripción de Hélice.
+// Información histórica de la cena; la inscripción está cerrada.
 // El enlace corto de Maps recibido (maps.app.goo.gl/yMyYQ21TepFv9C8z5) da 404; se usa una búsqueda por dirección.
 const GALA_DINNER_ADDRESS = "Carrer de Casanova, 133, 08036 Barcelona";
 const GALA_DINNER_MAP_URL =
@@ -214,12 +214,6 @@ export default async function CongressPage() {
             </TextImage>
           </div>
 
-          <div className="mt-8 text-sm text-white/60 italic">
-            {t("footerNote")}
-          </div>
-
-          <div className="mt-10">
-          </div>
         </div>
       </section>
     </div>

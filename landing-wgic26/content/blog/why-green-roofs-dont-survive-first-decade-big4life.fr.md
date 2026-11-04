@@ -33,10 +33,8 @@ Le projet a depuis été présenté à Construmat, à la Foire de la biodiversit
 
 ## Pourquoi c'est important pour le WGIC26
 
-BIG4LIFE, c'est un projet, dans deux villes, sur trois ans. Multipliez cela par les architectes, paysagistes, techniciens municipaux, écologistes et chercheurs qui travaillent sur les mêmes questions difficiles — financement, entretien, biodiversité, eau — dans des dizaines de pays. C'est à cette échelle que tout se rassemble au WGIC26 cet octobre, dans les deux mêmes villes où BIG4LIFE a passé trois ans à tester ses idées sur de vraies toitures.
+BIG4LIFE, c'est un projet, dans deux villes, sur trois ans. Multipliez cela par les architectes, paysagistes, techniciens municipaux, écologistes et chercheurs qui travaillent sur les mêmes questions difficiles — financement, entretien, biodiversité, eau — dans des dizaines de pays. Tel était le contexte de WGIC26 en octobre 2026, dans les deux mêmes villes où BIG4LIFE a passé trois ans à tester ses idées sur de vraies toitures.
 
 Quatre jours de données réelles, de projets réels et de rencontres avec ceux qui ont réellement fait le travail d'entretien que la plupart des conférences passent sous silence. Si un seul projet de recherche méditerranéen peut générer autant d'enseignements concrets, il vaut la peine de voir ce que le reste du secteur a appris, lui aussi.
 
 ---
-
-**Inscrivez-vous avant le 30 septembre et bénéficiez d'une réduction de 15 % sur votre pass.** 👉 [wgic26.barcelona/registration](/registration)

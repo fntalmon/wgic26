@@ -1,14 +1,13 @@
+import { getArchiveMetadata } from "@/lib/archive-metadata";
 import type { Metadata } from "next";
 import PageHeader from "@/components/PageHeader";
 import { getLocale, getTranslations } from "next-intl/server";
 import { fetchProgram } from "@/lib/program-api";
 import SpeakersClient from "./SpeakersClient";
 
-export const metadata: Metadata = {
-  title: "Speakers | WGIC26 Barcelona-Lleida",
-  description:
-    "All the speakers taking part in WGIC26, the World Green Infrastructure Congress 2026 in Barcelona and Lleida.",
-};
+export function generateMetadata(): Promise<Metadata> {
+  return getArchiveMetadata("programSpeakersPage");
+}
 
 // speakers.php paginates; the event has ~120 speakers, so ask for a page large enough
 // to hold them all instead of the API default.

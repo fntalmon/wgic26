@@ -38,8 +38,8 @@ The hospitality sector represents a growing area of opportunity for green infras
 
 Gabriel Pérez leads a diverse Scientific Committee comprising international experts in green infrastructure, urban planning, ecology, architecture, and public health.
 
-[Discover who makes up the Congress Committee →](https://www.wgic26.barcelona/congress-committee)
+[Discover who makes up the Congress Committee →](/about/committees)
 
 ---
 
-The 12th World Congress on Green Infrastructure will be held in **Barcelona and Lleida (Catalonia, Spain) from 27–30 October 2026**. [Register now](https://wgic26.barcelona) to connect with the global community shaping the future of green infrastructure.
+The 12th World Congress on Green Infrastructure was held in **Barcelona and Lleida (Catalonia, Spain) from 27–30 October 2026**.

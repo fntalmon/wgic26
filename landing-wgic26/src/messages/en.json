@@ -53,15 +53,15 @@
     "date3": "30 Oct 2026",
     "date3Location": "Universitat de Lleida - Lleida (Spain)",
     "bannerTitle": "WGIC26 Barcelona-Lleida",
-    "introP1": "Welcome to the WGIC26 - 12th World Green Infrastructure Congress, which will be held from October 27th to 30th, 2026, at the International Convention Centre of Barcelona (CCIB), Catalonia, Spain. WGIC2026 aims to provide a dynamic and interdisciplinary platform for addressing the challenges of the urban green infrastructure sector contributing to climate change mitigation and adaptation on the way to a safer and healthier future.",
-    "introP2": "As global society strives for resilient, healthy and fair cities, WGIC26 brings together researchers, engineers, architects and landscape architects, policymakers, industry leaders, and innovators from across the world to exchange cutting-edge research, practical solutions, and forward-thinking ideas. The conference fosters collaboration across disciplines and sectors, emphasizing the role of green infrastructure and nature-based solutions in driving transformative change.",
-    "introP3": "The program will feature keynote speeches, invited talks, plenary sessions, panel discussions, thematic workshops, technical exhibitions, and oral/poster presentations. Participants will engage with a broad spectrum of topics ranging from Strategies, Policies and Funding programs, Technologies, Market GI/NBS sector and Standards, to Design and Projects, Execution, Maintenance and Quality, but also Education and Training.",
-    "introP4": "An important part of the congress will be dedicated to the impacts of green infrastructure, i.e. the benefits for society, with the following sections: Climate resilience; Water management; Natural and Climate Hazards; Green Space Management; Biodiversity; Air Quality; Place Regeneration; Knowledge and Social Capacity Building for Sustainable Urban Transformation; Participatory Planning and Governance; Social Justice and Social Cohesion; Health and Well-being; New Economic Opportunities and Green Jobs.",
-    "introP5": "Three themes will be highlighted during WGIC26: improving people's health and well-being; recovering society and places after post-conflict or post-disaster situations; and building resilient, healthy and just cities in the Global South.",
-    "introP6": "The program will be structured in two days of parallel sessions and a third day of technical visits to examples of green infrastructure in Barcelona. In addition, an additional fourth day has been planned dedicated to innovation and research processes in the green infrastructure sector, which will be hosted by the University of Lleida.",
-    "introP7": "WGIC26 warmly welcomes submissions of original research, case studies, and innovative applications that align with our mission to accelerate the integration of green infrastructure in urban planning, globally. Companies will play a very important role in the congress: the exhibition space will provide a unique exchange place to consolidate future projects, showcase innovative solutions and foster collaborations.",
-    "introP8": "Located on the coast and with a Mediterranean climate, the city of Barcelona breathes life throughout the year - discover the Gothic Quarter, the legacy of Antoni Gaudi and an outstanding gastronomic scene. Join us in Barcelona and Lleida to co-design urban green infrastructure solutions that allow future generations to enjoy more sustainable, resilient and healthy cities.",
-    "introClosing": "We look forward to meeting you at CCIB in October 2026!",
+    "introP1": "WGIC26, the 12th World Green Infrastructure Congress, was held from October 27th to 30th, 2026, at the International Convention Centre of Barcelona (CCIB), Catalonia, Spain. WGIC2026 aimed to provide a dynamic and interdisciplinary platform for addressing the challenges of the urban green infrastructure sector contributing to climate change mitigation and adaptation on the way to a safer and healthier future.",
+    "introP2": "As global society strives for resilient, healthy and fair cities, WGIC26 brought together researchers, engineers, architects and landscape architects, policymakers, industry leaders, and innovators from across the world to exchange cutting-edge research, practical solutions, and forward-thinking ideas. The conference fostered collaboration across disciplines and sectors, emphasizing the role of green infrastructure and nature-based solutions in driving transformative change.",
+    "introP3": "The program featured keynote speeches, invited talks, plenary sessions, panel discussions, thematic workshops, technical exhibitions, and oral/poster presentations. Participants engaged with a broad spectrum of topics ranging from Strategies, Policies and Funding programs, Technologies, Market GI/NBS sector and Standards, to Design and Projects, Execution, Maintenance and Quality, but also Education and Training.",
+    "introP4": "An important part of the congress was dedicated to the impacts of green infrastructure, i.e. the benefits for society, with the following sections: Climate resilience; Water management; Natural and Climate Hazards; Green Space Management; Biodiversity; Air Quality; Place Regeneration; Knowledge and Social Capacity Building for Sustainable Urban Transformation; Participatory Planning and Governance; Social Justice and Social Cohesion; Health and Well-being; New Economic Opportunities and Green Jobs.",
+    "introP5": "Three themes were highlighted during WGIC26: improving people's health and well-being; recovering society and places after post-conflict or post-disaster situations; and building resilient, healthy and just cities in the Global South.",
+    "introP6": "The program was structured in two days of parallel sessions and a third day of technical visits to examples of green infrastructure in Barcelona. In addition, an additional fourth day was planned dedicated to innovation and research processes in the green infrastructure sector, which was hosted by the University of Lleida.",
+    "introP7": "The WGIC26 call welcomed original research, case studies, and innovative applications that align with our mission to accelerate the integration of green infrastructure in urban planning, globally. Companies played a very important role in the congress: the exhibition space provided a unique exchange place to consolidate future projects, showcase innovative solutions and foster collaborations.",
+    "introP8": "Located on the coast and with a Mediterranean climate, the city of Barcelona breathes life throughout the year - with the Gothic Quarter, the legacy of Antoni Gaudi and an outstanding gastronomic scene. Barcelona and Lleida hosted the exchange on urban green infrastructure solutions that allow future generations to enjoy more sustainable, resilient and healthy cities.",
+    "introClosing": "WGIC26 took place at CCIB and in Lleida in October 2026.",
     "chairRole": "University of Lleida - Chair of WGIC26",
     "presidentRole": "President of WGIN",
     "locations": "Locations",
@@ -125,7 +125,12 @@
         "Belgium",
         "Italy",
         "USA"
-      ]
+      ],
+      "registrations": "registrations",
+      "speakers": "speakers",
+      "posterAuthors": "poster authors",
+      "institutionsAndSponsors": "institutions and sponsors",
+      "registrationsNote": "Registrations do not represent confirmed in-person attendance."
     },
     "attendeeProfiles": {
       "title": "Who attends WGIC26",
@@ -141,36 +146,47 @@
     },
     "introBlockTitle": "Green infrastructure has moved from pilot project to city policy",
     "introBlockP1": "For years, green roofs, urban forests and nature-based solutions were something cities tried. Today they appear in building codes, municipal budgets and public health strategies across the world.",
-    "introBlockP2": "WGIC26 brings together the people writing those rules and the people delivering the results: policymakers, researchers, architects, engineers, contractors and city officials, for four days in Barcelona and Lleida.",
+    "introBlockP2": "WGIC26 brought together the people writing those rules and the people delivering the results: policymakers, researchers, architects, engineers, contractors and city officials, for four days in Barcelona and Lleida.",
     "featuredSpeakersEyebrow": "Featured speakers",
-    "featuredSpeakersTitle": "International voices redefining how cities live with nature",
+    "featuredSpeakersTitle": "International voices that explored how cities live with nature",
     "seeAllSpeakers": "See all speakers",
-    "whereEyebrow": "Where it happens",
-    "whereTitle": "Four days, two cities, three ways to take part",
+    "whereEyebrow": "Where it took place",
+    "whereTitle": "Four days, two cities, three parts of the programme",
     "whereCongressDate": "27–28 October",
     "whereCongressTitle": "Congress & Workshops",
-    "whereCongressText": "Keynotes, five parallel tracks and +100 oral presentations across two full days.",
+    "whereCongressText": "Keynotes, parallel sessions and oral presentations across the two main congress days.",
     "whereCongressPlace": "CCIB — Parc del Fòrum, Barcelona",
     "whereVisitsDate": "29 October",
     "whereVisitsTitle": "Technical visits",
     "whereVisitsText": "Three guided itineraries through Barcelona's green roofs, living façades and urban gardens, explained on site by the teams behind them.",
     "whereVisitsPlace": "Across Barcelona · Small groups",
     "whereWorkshopsDate": "30 October",
-    "whereWorkshopsTitle": "Workshops",
+    "whereWorkshopsTitle": "Innovation Day",
     "whereWorkshopsText": "A research and innovation day at the Universitat de Lleida, built around the BIG4LIFE project on building-integrated greenery.",
     "whereWorkshopsPlace": "Universitat de Lleida — Lleida",
     "slide1Title": "World Green Infrastructure Congress 2026",
-    "slide1Subtitle": "The researchers, designers and city-makers building greener cities meet in Barcelona and Lleida.",
-    "slide1Cta": "Register now",
+    "slide1Subtitle": "The researchers, designers and city-makers building greener cities met in Barcelona and Lleida.",
+    "slide1Cta": "Explore the programme",
     "slide2Title": "Climate resilience. Water. Health. Biodiversity. Green jobs.",
-    "slide2Subtitle": "137 papers from 31 countries, gathered around one question: how green infrastructure builds a healthier and safer urban future.",
+    "slide2Subtitle": "Research and professional experience came together to explore how green infrastructure contributes to a healthier and safer urban future.",
     "slide2Cta": "Explore the main topics",
     "slide3Title": "Two days of congress, one day across Barcelona, one day of research in Lleida",
-    "slide3Subtitle": "Six duet keynotes, five parallel tracks and 98 oral presentations from 31 countries.",
+    "slide3Subtitle": "Keynotes, parallel sessions and oral presentations formed part of the congress programme.",
     "slide3Cta": "Explore the programme",
-    "slide4Title": "Barcelona is the case study. Walk through it.",
-    "slide4Subtitle": "Exclusive technical visits to green roofs and vertical gardens, guided by the teams that built them. Limited places.",
-    "slide4Cta": "Discover the technical visits"
+    "slide4Title": "Health, the Global South, and cities rebuilding after disaster.",
+    "slide4Subtitle": "Three featured workshops brought green infrastructure into conversations it rarely reaches.",
+    "slide4Cta": "View the workshops",
+    "bannerControls": {
+      "label": "Congress highlights",
+      "carousel": "carousel",
+      "previous": "Previous slide",
+      "next": "Next slide",
+      "goTo": "Go to slide {number}",
+      "eventDates": "27–30 October 2026 · Barcelona & Lleida"
+    },
+    "metaDescription": "WGIC26 was held in Barcelona and Lleida from 27 to 30 October 2026. Explore the programme, speakers and green infrastructure topics.",
+    "closingTitle": "Thank you for being part of WGIC26",
+    "closingText": "WGIC26 took place from 27 to 30 October 2026 in Barcelona and Lleida. Thank you to everyone who contributed. The programme, speakers and academic content remain available as the congress archive."
   },
   "footer": {
     "title": "World Green Infrastructure Congress 2026 Barcelona-Lleida",
@@ -184,10 +200,8 @@
     "blog": "Blog",
     "letsTalk": "Let's Talk",
     "infoEmail": "info@wgic26.org",
-    "registrationEmail": "registration@wgic26.org",
-    "sponsorshipEmail": "sponsorship@wgic26.org",
     "keyDates": "Key Dates",
-    "stayUpdated": "Stay Updated",
+    "stayUpdated": "Social media",
     "registerNewsletter": "Register to our Newsletter",
     "linkedin": "LinkedIn",
     "instagram": "Instagram",
@@ -197,7 +211,7 @@
   "blogPage": {
     "eyebrow": "Blog",
     "title": "The WGIC26 Blog",
-    "subtitle": "Green roofs, flooded streets, biodiversity that doesn't add up on paper. The debates driving WGIC26, before the congress opens.",
+    "subtitle": "News, research and debates from WGIC26, preserved as the congress archive.",
     "featuredLabel": "Featured",
     "latestLabel": "Latest Posts",
     "readArticle": "Read article",
@@ -209,7 +223,25 @@
     "registerNow": "Register Now",
     "newsletterTitle": "Stay up to date",
     "newsletterSubtitle": "Get the latest WGIC26 news, deadlines and speaker announcements in your inbox.",
-    "newsletterButton": "Subscribe"
+    "newsletterButton": "Subscribe",
+    "archiveNotice": "Historical article published before the congress. References to deadlines and participation describe the original announcement; registration and submissions for WGIC26 are closed.",
+    "authors": {
+      "editorial": {
+        "name": "WGIC26 Editorial Team",
+        "role": "Communications Lead",
+        "bio": "Responsible for congress communications and weekly updates."
+      },
+      "gabriel": {
+        "name": "Gabriel Pérez",
+        "role": "Chair of WGIC26",
+        "bio": "Chair of WGIC26 and member of the Scientific Committee."
+      },
+      "steven": {
+        "name": "Steven Peck",
+        "role": "President, WGIN",
+        "bio": "Founder and President of the World Green Infrastructure Network."
+      }
+    }
   },
   "aboutCongress": {
     "title": "The Congress",
@@ -229,10 +261,10 @@
     "wgicTitle": "WGIC26 Barcelona - Lleida",
     "mottoLabel": "Motto",
     "motto": "Green infrastructure for a healthier and safer urban future",
-    "wgicP1": "Under the motto Green infrastructure for a healthier and safer urban future the twelfth edition of the WGIC wants to emphasize how green infrastructure contributes directly and indirectly to improving the quality of life and health of people.",
-    "wgicP2": "Green infrastructure contributes to climate change mitigation and adaptation. WGIC2026 seeks to align its objectives with the challenges posed by global climate change. These challenges involve not only understanding how urban green infrastructure can help mitigate climate impacts on society but also determining how such infrastructure must adapt to an increasingly changing environmental context in the coming years.",
+    "wgicP1": "Under the motto Green infrastructure for a healthier and safer urban future the twelfth edition of the WGIC sought to emphasize how green infrastructure contributes directly and indirectly to improving the quality of life and health of people.",
+    "wgicP2": "Green infrastructure contributes to climate change mitigation and adaptation. WGIC2026 sought to align its objectives with the challenges posed by global climate change. These challenges involve not only understanding how urban green infrastructure can help mitigate climate impacts on society but also determining how such infrastructure must adapt to an increasingly changing environmental context in the coming years.",
     "wgicP3": "The Mediterranean region characterized by high temperatures and low rainfall offers outstanding examples of innovation in urban renaturalization. These strategies provide valuable inspiration for future designs of urban green infrastructure worldwide. Barcelona's strong commitment to sustainability, together with its rich cultural heritage and forward-thinking urban policies, reinforces its position as one of the world's most inspiring cities.",
-    "wgicP4": "WGIC26 is organised by the University of Lleida (Catalonia, Spain) and has a two-day conference format in Barcelona with five parallel sessions, more than ten keynote speakers from the green infrastructure sector and two workshops on specific topics of great current interest. In addition, there is a third day of technical visits to real projects distributed throughout Barcelona and an optional fourth day dedicated to innovation and research on urban green infrastructure at the headquarters of the University of Lleida, in the city of Lleida.",
+    "wgicP4": "WGIC26 was organised by the University of Lleida (Catalonia, Spain) and had a two-day conference format in Barcelona with five parallel sessions, more than ten keynote speakers from the green infrastructure sector and two workshops on specific topics of great current interest. In addition, there was a third day of technical visits to real projects distributed throughout Barcelona and an optional fourth day dedicated to innovation and research on urban green infrastructure at the headquarters of the University of Lleida, in the city of Lleida.",
     "keyDatesTitle": "Key Dates",
     "dates": {
       "who": "Who?",
@@ -461,7 +493,7 @@
     "faq": [
       {
         "q": "I have a problem with my registration",
-        "a": "Write to registration@wgic26.org and we will help you."
+        "a": "Write to info@wgic26.org and we will help you."
       },
       {
         "q": "I need an invoice or a proof of payment",
@@ -469,7 +501,7 @@
       },
       {
         "q": "Can I get a refund of my registration fee?",
-        "a": "Registration fees can be refunded for cancellations received before 15 October 2026. From 15 October onwards, refunds are no longer available.\n\nIf you can’t attend, your registration can’t be refunded after that date. Questions about your registration? Write to us at registration@wgic26.org."
+        "a": "Registration fees can be refunded for cancellations received before 15 October 2026. From 15 October onwards, refunds are no longer available.\n\nIf you can’t attend, your registration can’t be refunded after that date. Questions about your registration? Write to us at info@wgic26.org."
       },
       {
         "q": "Are the technical visits included in my congress registration?",
@@ -564,9 +596,9 @@
       "revision": "Before July 31, 2026",
       "finalPaper": "Before August 31, 2026",
       "finalProgram": "July 31, 2026",
-      "registrationOpen": "Open — register now",
-      "partners": "Get in touch",
-      "sponsors": "Get in touch"
+      "registrationOpen": "Closed",
+      "partners": "Closed",
+      "sponsors": "Closed"
     },
     "feesTitle": "Registration fees",
     "feesHeaders": {
@@ -636,11 +668,11 @@
     "readyNote": "Secure payment · Invoice available · Confirmation by email"
   },
   "speakersPage": {
-    "title": "Be a speaker",
-    "description": "Meet the leading voices in green infrastructure. WGIC 2026 will feature international experts, innovators, and thought leaders driving the future of sustainable cities.",
-    "calloutP3": "Posters will be displayed during the congress, and authors will have designated time slots to explain their work to attendees.",
-    "bodyP1": "WGIC26 warmly welcomes submissions of original research, case studies, and innovative applications, in short paper format (maximum 5 pages), in MS Word format. This limitation helps reduce similarity for papers subsequently recommended for special journal issues.",
-    "bodyP2": "All submitted papers undergo a rigorous peer review process. The scientific committee decides on acceptance and whether the presentation will be oral or poster. Accepted papers will be published in the WGIC2026 proceedings.",
+    "title": "Information for authors",
+    "description": "The call for contributions to WGIC26 is closed. This page preserves the submission guidelines and dates.",
+    "calloutP3": "The programme provided for poster displays and designated author discussion slots during the congress.",
+    "bodyP1": "The WGIC26 call covered original research, case studies and innovative applications in short papers (maximum 5 pages) in MS Word format. This limit was intended to reduce similarity for papers subsequently recommended for special journal issues.",
+    "bodyP2": "Submitted papers went through peer review. The scientific committee determined acceptance and the oral or poster format. The call provided for accepted papers to be included in the WGIC2026 proceedings.",
     "keyDatesTitle": "Key dates",
     "keyDatesHeaders": {
       "milestone": "Milestone",
@@ -668,7 +700,7 @@
       "partners": "Before September 30, 2026",
       "sponsors": "Before September 30, 2026"
     },
-    "stepsTitle": "Paper submission steps",
+    "stepsTitle": "Archived submission process",
     "steps": {
       "s1": "Download the paper template.",
       "s2": "Read the instructions carefully.",
@@ -772,12 +804,12 @@
   "programActivitiesPage": {
     "title": "Activities",
     "description": "Main congress activities and thematic interactions.",
-    "p1": "WGIC26 activities are designed to combine scientific exchange, professional networking, and practical learning across the green infrastructure sector.",
-    "p2": "Session details, formats, and participation guidelines will be published when the final program is confirmed."
+    "p1": "WGIC26 activities were designed to combine scientific exchange, professional networking, and practical learning across the green infrastructure sector.",
+    "p2": "Explore the archived congress programme for session details and formats."
   },
   "programSpeakersPage": {
     "title": "Speakers",
-    "description": "Meet the experts joining WGIC26.",
+    "description": "Speakers from WGIC26, preserved in the congress archive.",
     "noSpeakers": "No speakers available yet.",
     "moreInfo": "More info",
     "lessInfo": "Less info",
@@ -963,8 +995,8 @@
   },
   "technicalVisitsPage": {
     "title": "Technical Visits - 29 October",
-    "intro1": "Visit the most iconic green roofs and green façades of Barcelona. You will explore unique green roofs that are not normally open to the public. A coordinator will accompany the group throughout the itinerary, while a specialized guide will provide detailed explanations at each location.",
-    "intro2": "Groups will be limited to a maximum of 10 participants, with up to 5 groups per itinerary. The schedule will run from 9:00 to 16:00, and travel is entirely on foot and by metro.",
+    "intro1": "The technical visits explored Barcelona’s green roofs and green façades, including sites not normally open to the public. The itineraries included a coordinator and specialist explanations at each location.",
+    "intro2": "Groups were limited to a maximum of 10 participants, with up to 5 groups per itinerary. The scheduled hours were from 9:00 to 16:00, and travel was entirely on foot and by metro.",
     "intro3": "Registration is now open through the official platform.",
     "itineraryA": "Itinerary A",
     "itineraryASubtitle": "Gràcia · Sarrià-Sant Gervasi · Les Corts · Eixample",
@@ -1097,17 +1129,17 @@
   },
   "innovationDayPage": {
     "title": "Innovation Day - 30 October",
-    "intro1": "Spend a day inside one of the real sites of a three-year, EU-funded research project — not a set-up staged for the occasion, but the actual green roof and monitoring systems <link>BIG4LIFE</link> has spent three years installing and monitoring at the Universitat de Lleida's Parc Agrobiotech Lleida.",
-    "intro2": "Participants can choose between two hands-on workshops covering different facets of urban green infrastructure, followed by lunch at the park and a guided afternoon through Lleida's historic quarter.",
+    "intro1": "Innovation Day took place at one of the real sites of the three-year, EU-funded <link>BIG4LIFE</link> research project, with its green roof and monitoring systems at Parc Agrobiotech Lleida.",
+    "intro2": "The programme offered a choice of two hands-on workshops on urban green infrastructure, followed by lunch at the park and guided visits through Lleida’s historic quarter.",
     "workshop1Title": "Workshop 1: Bugs, Cities and Green Roofs",
     "workshop1Languages": "English - Spanish",
-    "workshop1Description": "Small creatures, big impact. Discover the hidden world above our cities, where urban ecology meets real-world action. Learn how arthropods help make cities healthier, greener and more resilient, guided by the very researchers studying urban biodiversity on Lleida's monitored rooftops.",
+    "workshop1Description": "The workshop explored the role of arthropods in healthier, greener and more resilient cities, with the researchers studying urban biodiversity on Lleida’s monitored rooftops.",
     "workshop2Title": "Workshop 2: Good Practices and Maintenance of Green Infrastructure",
     "workshop2Languages": "Spanish - English",
-    "workshop2Description": "Learn hands-on from six companies that install and maintain these systems every day — not case studies, but the people who actually do the work. Discover what makes a green infrastructure project succeed and last: proven construction methods, innovative materials, and the mistakes to avoid, explained by those who've gone through them on site.",
+    "workshop2Description": "Six companies that install and maintain green infrastructure shared practical construction methods, materials and maintenance experience.",
     "culturalVisitsTitle": "Cultural Visits",
     "culturalVisit1Name": "Parc Agrobiotech Lleida",
-    "culturalVisit1Description": "The real-world site of one of BIG4LIFE's projects, with the green roof you saw during the workshops.",
+    "culturalVisit1Description": "The site of one of BIG4LIFE’s projects, including the green roof featured in the workshops.",
     "culturalVisit2Name": "La Seu Vella",
     "culturalVisit2Description": "Lleida's most iconic historic monument, with views from the bell tower over the city and the plain below.",
     "culturalVisit3Name": "Museu de Lleida",
@@ -1121,13 +1153,13 @@
   },
   "programPage": {
     "title": "Program",
-    "description": "",
+    "description": "Programme of WGIC26, held from 27 to 30 October 2026.",
     "img1Alt": "Congress program in Barcelona",
     "img2Alt": "Technical visits and university facilities",
-    "p1": "The congress program will be structured over several days to maximize participation and learning.",
-    "p2": "Days one and two will include parallel sessions on selected topics, allowing each participant to choose according to their interest and profile.",
-    "p3": "The third day will be dedicated to technical visits, offering a firsthand view of exemplary green infrastructure projects in Barcelona.",
-    "p4": "An additional fourth day has been planned focusing on innovation and research in green infrastructure, organized by the University of Lleida.",
+    "p1": "The congress program was structured over several days to maximize participation and learning.",
+    "p2": "Days one and two included parallel sessions on selected topics, allowing each participant to choose according to their interest and profile.",
+    "p3": "The third day was dedicated to technical visits, offering a firsthand view of exemplary green infrastructure projects in Barcelona.",
+    "p4": "An additional fourth day focused on innovation and research in green infrastructure, organized by the University of Lleida.",
     "headers": {
       "time": "Time",
       "activity": "Activity",
@@ -1145,14 +1177,14 @@
       "venue": "Tierra Brava Restaurant",
       "mapLink": "View on Google Maps",
       "programLabel": "Program",
-      "program": "The evening will begin with the presentation of the Awards, followed by dinner.",
+      "program": "The evening’s programme began with the presentation of the Awards, followed by dinner.",
       "accessLabel": "Access",
       "cta": "Register for Gala Dinner",
-      "access": "Due to venue capacity restrictions, attendance is strictly reserved for confirmed guests. Invitations do not include a guest or plus-one. A quick guest list verification will be conducted at the entrance."
+      "access": "Due to venue capacity restrictions, attendance was strictly reserved for confirmed guests. Invitations did not include a guest or plus-one. A quick guest list verification was required at the entrance."
     }
   },
   "programOverviewPage": {
-    "description": "A quick map of the four congress days: what happens each day, where, and what kind of activity it is.",
+    "description": "A quick map of the four congress days: what happened each day, where, and what kind of activity it is.",
     "congressDayLabel": "Days 1–2 · Barcelona",
     "congressDescription": "Plenary sessions, keynotes and parallel rooms across the two main congress days.",
     "workshopsDayLabel": "During the Congress · Barcelona",
@@ -1172,10 +1204,10 @@
     "img3Alt": "Urban development in Barcelona",
     "img4Alt": "Congress activities",
     "img4Credit": "Photo: Sandra Jiménez Castillo, COAC rooftop",
-    "p1": "The congress program has been designed to offer a complete and participatory experience, with keynote speeches, plenary sessions, panels, workshops, exhibitions, and oral and poster presentations.",
-    "p2": "Participants will be able to work on a broad spectrum of topics covering policies, technologies, market, standards, design, execution, maintenance, and training.",
-    "p3": "A significant part of the congress focuses on analyzing the impacts of green infrastructure on society and the environment, including resilience, health, biodiversity, and social cohesion.",
-    "p4": "WGIC26 emphasizes three core themes: health and well-being, post-conflict or post-disaster recovery, and resilient and just cities in the Global South.",
+    "p1": "The congress program was designed to offer a complete and participatory experience, with keynote speeches, plenary sessions, panels, workshops, exhibitions, and oral and poster presentations.",
+    "p2": "The programme covered a broad spectrum of topics covering policies, technologies, market, standards, design, execution, maintenance, and training.",
+    "p3": "A significant part of the congress focused on analyzing the impacts of green infrastructure on society and the environment, including resilience, health, biodiversity, and social cohesion.",
+    "p4": "WGIC26 emphasized three core themes: health and well-being, post-conflict or post-disaster recovery, and resilient and just cities in the Global South.",
     "tableTitle": "WGIC26 Barcelona - Lleida. Main Topics",
     "topicCategory": "Topic / Category",
     "accordionTitle": "Key Topics",
@@ -1243,16 +1275,16 @@
   },
   "workshopsPage": {
     "title": "Workshops",
-    "description": "Interactive sessions on key WGIC26 topics",
+    "description": "Archived workshop programme from WGIC26",
     "img1Alt": "Workshop space in Barcelona",
     "img2Alt": "University of Lleida facilities",
-    "p1": "WGIC26 will include thematic workshops in parallel with oral presentation sessions during days one and two.",
+    "p1": "WGIC26 included thematic workshops in parallel with oral presentation sessions during days one and two.",
     "thematicTitle": "Thematic Workshops",
     "expandHint": "Click on each workshop to see more details",
     "seeMore": "See more",
     "seeLess": "See less",
     "day4Title": "Day 4: Innovation Workshops at the University of Lleida",
-    "day4Description": "An additional fourth day has been planned focusing specifically on innovation and research within the green infrastructure sector.",
+    "day4Description": "An additional fourth day focused specifically on innovation and research within the green infrastructure sector.",
     "tableHeaders": {
       "time": "Time",
       "activity": "Activity",
@@ -1307,7 +1339,7 @@
           "Anouk De Bock (University of Antwerp, Belgium)",
           "Lotte Carron (University of Antwerp, Belgium)"
         ],
-        "why": "The climate crisis and interconnected sustainability challenges we face today affect all nations — albeit with profoundly unequal impacts and responsibilities. Countries of the Global South often face the most severe consequences while possessing invaluable knowledge systems, innovative approaches, and context-specific solutions essential for addressing our shared planetary challenges. This topic will be dedicated to exploring how we can shift from viewing the Global South primarily as a recipient of Northern expertise to embracing genuine partnership characterized by mutual learning, co-creation of knowledge, and equitable benefit sharing.",
+        "why": "The climate crisis and interconnected sustainability challenges we face today affect all nations — albeit with profoundly unequal impacts and responsibilities. Countries of the Global South often face the most severe consequences while possessing invaluable knowledge systems, innovative approaches, and context-specific solutions essential for addressing our shared planetary challenges. This topic was intended to explore how we can shift from viewing the Global South primarily as a recipient of Northern expertise to embracing genuine partnership characterized by mutual learning, co-creation of knowledge, and equitable benefit sharing.",
         "mainObjective": "To foster genuinely equitable collaboration between Global North and Global South researchers, practitioners and emerging professionals in the field of green infrastructure and nature-based solutions, moving beyond the uncritical transfer of Northern frameworks to embrace co-design, mutual learning and shared knowledge production. To document and amplify innovative GI and NbS approaches developed in resource-constrained Global South contexts that are largely absent from mainstream literature.",
         "specificObjectives": [
           "To establish an operational framework for equitable North-South GI collaboration grounded in co-design, explicit power analysis, context sensitivity, hybrid knowledge systems and mutual capacity building.",
@@ -1336,8 +1368,8 @@
             "id": "teto-verde"
           }
         ],
-        "proposal": "A participatory, open session co-producing the first full draft of the manifesto on equitable GI and NbS collaboration with a broad international audience. The session builds on the blueprint developed during the Global Minds workshop in Antwerp (May 2026) and will be structured around six thematic clusters: (1) knowledge equity and access to information; (2) funding gaps and support for early-career researchers; (3) policy engagement and making NbS visible to governments; (4) community empowerment and informal settlements; (5) education, capacity building and North-South exchange; (6) strategic North-South partnerships and active CEP hubs. The session will result in an agreed set of commitments to be published as the WGIN-CEP Global South Manifesto. Following the co-production session, the manifesto will be published through WGIN-CEP channels and shared with participants, keynote speakers, and the broader GI and NbS community. The manifesto will advocate for structural change in how GI knowledge is produced, published, funded and recognised globally, with a specific focus on equity, informal settlements, and the recognition of Global South innovation.",
-        "keynoteSpeaker": "The congress will feature Dorothy Asuza Aseyo (Green Belt Movement), a leading voice at the intersection of ecological restoration and social justice. The Green Belt Movement (GBM) demonstrates how Nature-based Solutions can transform both landscapes and communities: large-scale reforestation and ecosystem restoration; women’s empowerment through environmental action; development of sustainable livelihoods; environmental education and community mobilisation; climate action with both local and global impact.",
+        "proposal": "A participatory, open session co-producing the first full draft of the manifesto on equitable GI and NbS collaboration with a broad international audience. The session builds on the blueprint developed during the Global Minds workshop in Antwerp (May 2026) and was planned around six thematic clusters: (1) knowledge equity and access to information; (2) funding gaps and support for early-career researchers; (3) policy engagement and making NbS visible to governments; (4) community empowerment and informal settlements; (5) education, capacity building and North-South exchange; (6) strategic North-South partnerships and active CEP hubs. The session was intended to result in an agreed set of commitments for publication as the WGIN-CEP Global South Manifesto. Following the co-production session, the proposal envisaged publishing the manifesto through WGIN-CEP channels and shared with participants, keynote speakers, and the broader GI and NbS community. The manifesto was intended to advocate for structural change in how GI knowledge is produced, published, funded and recognised globally, with a specific focus on equity, informal settlements, and the recognition of Global South innovation.",
+        "keynoteSpeaker": "The programme listed Dorothy Asuza Aseyo (Green Belt Movement), a leading voice at the intersection of ecological restoration and social justice. The Green Belt Movement (GBM) demonstrates how Nature-based Solutions can transform both landscapes and communities: large-scale reforestation and ecosystem restoration; women’s empowerment through environmental action; development of sustainable livelihoods; environmental education and community mobilisation; climate action with both local and global impact.",
         "leadershipName": "Bert Belmans",
         "leadershipAffiliation": "University of Antwerp"
       },
@@ -1353,11 +1385,11 @@
           "Rocio Varela de Seijas Sapia - VASE arquitectos",
           "Lucía Gómez Rodríguez - VASE arquitectos"
         ],
-        "whyIntro": "Join us at the World Green Infrastructure Congress (WGIC26) for an interactive design charrette. This workshop bridges the gap between the expert Green Infrastructure community and the Health Sector. We are convening architects, landscape architects, urban planners, ecologists, clinicians, and health system administrators to collaboratively reimagine the hospital as a therapeutic, resilient landscape.",
+        "whyIntro": "The WGIC26 programme included an interactive design charrette. This workshop bridged the gap between the expert Green Infrastructure community and the Health Sector. The programme brought together architects, landscape architects, urban planners, ecologists, clinicians, and health system administrators to collaboratively reimagine the hospital as a therapeutic, resilient landscape.",
         "whySections": [
           {
             "heading": "The Design Charrette",
-            "body": "Instead of a traditional lecture, this session is structured as an interactive, multidisciplinary design charrette focused on a real-world case study from a hospital in the Catalonia region. Participants will be divided into multidisciplinary groups to address specific areas of intervention within the hospital campus. Using the principles of salutogenic design—the study of how design can proactively support physical and mental well-being—you will work with peers to:",
+            "body": "Instead of a traditional lecture, this session was designed as an interactive, multidisciplinary design charrette focused on a real-world case study from a hospital in the Catalonia region. Participants were to be divided into multidisciplinary groups to address specific areas of intervention within the hospital campus. Using the principles of salutogenic design—the study of how design can proactively support physical and mental well-being—the groups were to work together to:",
             "bullets": [
               "Brainstorm Ecosystem Deliveries: Identify how nature-based features can provide essential cooling, stormwater management, and acoustic comfort.",
               "Develop Design Elements and Proposals: Sketch 2D or 3D interventions that promote direct nature contact for patients and staff and offer other NBS co-benefits.",
@@ -1366,13 +1398,13 @@
           },
           {
             "heading": "Why Participate?",
-            "body": "Whether you are a health professional seeking evidence-based design solutions or an environmental expert looking to apply your skills to the clinical sector, this workshop offers a rare opportunity to produce actionable, high-impact ideas. The workshop provides a unique opportunity to develop and share cross cutting ideas and innovation with experts and high-level representatives in the health sector and the Green Infrastructure global community of practice. Results from the session will be compiled into a report shared with health system administrators, academic researchers, and relevant policy bodies like the WHO, ensuring that your contributions have a life beyond the congress."
+            "body": "The workshop proposal sought to connect health professionals, environmental experts and the green infrastructure community to develop practical, evidence-based design ideas. It envisaged compiling the results into a report for health system administrators, researchers and relevant policy bodies such as the WHO."
           }
         ],
         "joinConversation": {
-          "heading": "Join the Conversation",
-          "body": "We are limiting this workshop to 50 participants to ensure a high-quality, collaborative experience. Pre-registration is required, and we are opening 10 free spots specifically for healthcare staff and clinical stakeholders to ensure diverse representation.",
-          "contactIntro": "Interested in joining or have questions about the workshop? Our working group is currently finalizing the project team and materials. We invite you to contact us directly to learn more about the workshop agenda, project requirements, or to express your interest in joining one of our multidisciplinary design teams.",
+          "heading": "Workshop participation (archived)",
+          "body": "The workshop was planned for a maximum of 50 participants, with pre-registration and 10 free places reserved for healthcare staff and clinical stakeholders.",
+          "contactIntro": "For information about the workshop, contact the working group.",
           "contactLabel": "Contact the Working Group Leader:",
           "contactEmail": "david.v.brasfield@gmail.com"
         },
@@ -1465,7 +1497,7 @@
             "id": "ukraine"
           }
         ],
-        "proposal": "The workshop will be organised as an interactive World Café session combining short expert introductions with facilitated round-table discussions. Participants will rotate between four thematic discussion tables, each led by a member of the working group and supported by practical examples from the case studies. The workshop aims to facilitate dialogue between researchers, policymakers, practitioners, investors and community representatives while generating practical recommendations for integrating green infrastructure into recovery processes.",
+        "proposal": "The workshop was planned as an interactive World Café session combining short expert introductions with facilitated round-table discussions. Participants were to rotate between four thematic discussion tables, each led by a member of the working group and supported by practical examples from the case studies. The workshop aimed to facilitate dialogue between researchers, policymakers, practitioners, investors and community representatives while generating practical recommendations for integrating green infrastructure into recovery processes.",
         "expectedOutcomes": [
           "Identification of key barriers and opportunities for integrating GI into recovery processes.",
           "Exchange of international experiences from New Zealand, Ukraine and other recovery contexts.",
@@ -1478,7 +1510,7 @@
       },
       "lifeBauhaus": {
         "title": "Greening European Cities with LIFE: Inspiring Urban Transformation in Europe",
-        "description": "Join us to discover how 9 LIFE projects are helping cities and neighbourhoods across Europe become greener, healthier and more inclusive.",
+        "description": "The workshop explored how 9 LIFE projects are helping cities and neighbourhoods across Europe become greener, healthier and more inclusive.",
         "schedule": "Tuesday, 27 October · 11:00–13:00",
         "leadershipTeam": [
           {
@@ -1508,7 +1540,7 @@
           "Exchange with experts and stakeholders.",
           "Information on relevant funding opportunities."
         ],
-        "mainObjective": "This workshop aims to demonstrate the concrete impact of nine LIFE projects supporting the New European Bauhaus initiative, while addressing, in a participatory way, the future challenges of achieving a fairer, healthier and more beautiful built environment. In particular, the workshop will explore:",
+        "mainObjective": "This workshop aimed to demonstrate the concrete impact of nine LIFE projects supporting the New European Bauhaus initiative, while addressing, in a participatory way, the future challenges of achieving a fairer, healthier and more beautiful built environment. In particular, the workshop was intended to explore:",
         "mainObjectiveBullets": [
           "The positive impact of LIFE projects on policy development and implementation, including cooperation with local authorities, citizens and regional administrations.",
           "How LIFE projects can move from successful pilot actions to lasting and scalable change, and which conditions are needed to ensure their long-term impact.",
@@ -1517,7 +1549,7 @@
           "How stakeholders and local communities can be meaningfully involved throughout the process, and how unexpected results can be transformed into broader learning and impact.",
           "Examples of LIFE projects contributing to greener cities and the New European Bauhaus: nature-based solutions; innovative architectural and urban development approaches to climate change; and examples of architecture and urban planning that improve health, reduce air pollution, support sustainable mobility, and help cities respond to heatwaves and other climate-related challenges."
         ],
-        "mainObjectiveFooter": "These examples will be compiled in a factsheet presenting remarkable and innovative LIFE projects that have contributed to transformational change in the urban environment in Europe.",
+        "mainObjectiveFooter": "These examples were intended for compilation in a factsheet presenting remarkable and innovative LIFE projects that have contributed to transformational change in the urban environment in Europe.",
         "projects": [
           {
             "id": "bauhausing-europe",
@@ -1576,18 +1608,18 @@
         "structure": [
           {
             "heading": "Workshop goals and structure",
-            "body": "This event will showcase how 9 LIFE projects are helping to green European cities through concrete action, cooperation and innovation. In the first part, the 9 projects will present their experience and impact, focusing on policymaking, implementation, collaboration with local and regional authorities, and citizen engagement. In the second part, participants will join a World Café session to discuss the main future challenges for urban transformation in Europe, from scaling up successful solutions and strengthening governance to ensuring inclusion, financing and long-term sustainability."
+            "body": "This event was intended to showcase how 9 LIFE projects are helping to green European cities through concrete action, cooperation and innovation. In the first part, the 9 projects were to present their experience and impact, focusing on policymaking, implementation, collaboration with local and regional authorities, and citizen engagement. In the second part, participants were to join a World Café session to discuss the main future challenges for urban transformation in Europe, from scaling up successful solutions and strengthening governance to ensuring inclusion, financing and long-term sustainability."
           },
           {
             "heading": "Part one (1h). Impact of LIFE projects in greening cities",
-            "body": "Greening European Cities with LIFE: 9 inspiring urban transformation stories. In this session, each of the participating projects will make a brief presentation of their impact on policymaking and implementation, cooperation with local authorities, citizens, autonomous regions, etc."
+            "body": "Greening European Cities with LIFE: 9 inspiring urban transformation stories. In this session, each of the participating projects was to make a brief presentation of their impact on policymaking and implementation, cooperation with local authorities, citizens, autonomous regions, etc."
           },
           {
             "heading": "Part two (1h). Future challenges",
             "body": "Participatory session — World Café Method",
             "bullets": [
               "This session moves from \"what has been achieved\" to \"what is needed next\".",
-              "Participants will discuss practical and strategic questions linked to scaling up urban transformation in Europe.",
+              "Participants were to discuss practical and strategic questions linked to scaling up urban transformation in Europe.",
               "4 tables · 4 rounds of 10 min · participants rotate · host stays fixed · each group visits all 4 tables",
               "Representatives of LIFE projects leading the groups",
               "1–2 session moderators"
@@ -1601,12 +1633,13 @@
           "Contribute ideas for scaling up green, inclusive and beautiful urban solutions across Europe."
         ]
       }
-    }
+    },
+    "archiveNotice": "Archived workshop proposals. The objectives and planned outputs below describe the programme; they do not confirm attendance or the publication of reports or manifestos."
   },
   "wginAwardsPage": {
     "intro1": "The World Green Infrastructure Awards recognise the world's best green infrastructure projects, policies and research.",
     "intro2a": "Presented by",
-    "intro2b": "the winners will be announced live at WGIC26.",
+    "intro2b": "the 2026 edition formed part of WGIC26.",
     "title": "WGIN Awards",
     "description": "World Green Infrastructure Awards 2026",
     "nominationsTitle": "Nominations open",
@@ -1668,15 +1701,15 @@
     "barcelonaP1": "The vibrant capital of Catalonia stands as a shining example of a metropolitan city that integrates history, culture, and innovation while prioritizing sustainability and citizen well-being.",
     "barcelonaP2": "Barcelona is a pioneer in sustainable urban planning, with initiatives such as superblocks that reclaim public space for pedestrians and green areas, reducing pollution and congestion.",
     "barcelonaP3": "Barcelona's history dates back over 2,000 years. From its Roman origins to the Gothic Quarter and Antoni Gaudi's modernism, the city offers a unique architectural heritage.",
-    "ccibP1": "From October 27 to 28, 2026, WGIC 2026 activities will be held at the CCIB in Barcelona, in the Sant Marti district within the 22@ area of Poblenou.",
+    "ccibP1": "From October 27 to 28, 2026, WGIC 2026 activities were held at the CCIB in Barcelona, in the Sant Marti district within the 22@ area of Poblenou.",
     "ccibP2": "The CCIB includes two buildings of great architectural value: the Convention Centre and the CCIB Forum Auditorium, connected by an underground walkway. Together they offer about 100,000 m2 and capacity for up to 15,000 attendees.",
     "ccibP3": "The CCIB is located 500 meters from the beach, 6 km from the historic center, and 22 km from the airport, with excellent public transport and road connections.",
     "mapTitle": "Barcelona Map"
   },
   "sponsorsPage": {
     "title": "Sponsors & Partners",
-    "description": "Meet the organizations, companies and institutions making WGIC26 possible — from founding partners to exhibitors and media partners.",
-    "statsLabel": "Organizations supporting WGIC26",
+    "description": "Meet the organizations, companies and institutions that made WGIC26 possible — from founding partners to exhibitors and media partners.",
+    "statsLabel": "Institutions and sponsors",
     "ctaBecomeTitle": "Want to join them?",
     "ctaBecomeSubtitle": "Discover sponsorship packages, exhibition stands and add-ons for WGIC26.",
     "ctaBecomeButton": "Become a Sponsor",
@@ -1699,9 +1732,9 @@
   "postersPage": {
     "title": "Posters",
     "description": "Poster contributions presented at WGIC26.",
-    "comingSoon": "The list of posters (titles and authors) will be published here once the final classification is confirmed.",
-    "printTitle": "Printing your poster",
-    "printText": "Each author is responsible for printing their own poster and bringing it to the congress. The organisation will not print posters.",
+    "comingSoon": "No poster records are available in this archive.",
+    "printTitle": "Archived poster printing guidelines",
+    "printText": "Authors were responsible for printing their posters and bringing them to the congress. The organisation did not provide a poster printing service.",
     "authors": "Authors",
     "templatesTitle": "Templates",
     "templatesIntro": "Official templates for oral presentations and posters.",

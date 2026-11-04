@@ -9,6 +9,12 @@ const postsDirectory = path.join(process.cwd(), "content", "blog");
 export const BLOG_LOCALES = ["en", "es", "ca", "fr", "pt"] as const;
 export type BlogLocale = (typeof BLOG_LOCALES)[number];
 
+export const blogAuthorTranslationKeys: Record<string, string> = {
+  "WGIC26 Editorial Team": "editorial",
+  "Gabriel Perez": "gabriel",
+  "Steven Peck": "steven",
+};
+
 function localizedPath(slug: string, locale: BlogLocale): string {
   if (locale !== "en") {
     const localized = path.join(postsDirectory, `${slug}.${locale}.md`);

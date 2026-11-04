@@ -236,45 +236,7 @@ const Navigation = () => {
     },
     { title: t("speakers"), url: "/program/speakers" },
     { title: t("news"), url: "/blog" },
-    // { title: t("speakers"), url: "/speakers" },
-    // { title: t("registration"), url: "/registration", disabled: true },
-    {
-      title: t("partnersExhibitors"),
-      url: "/exhibitors",
-      items: [
-        {
-          title: t("sponsors"),
-          url: "/sponsors",
-          description: "...",
-          icon: <ArrowRight />,
-        },
-        {
-          title: t("becomeSponsor"),
-          url: "/exhibitors",
-          description: "...",
-          icon: <ArrowRight />,
-        },
-      ],
-    },
-    {
-      title: t("planYourStay"),
-      url: "/plan-your-stay",
-      items: [
-        {
-          title: t("planYourStay"),
-          url: "/plan-your-stay",
-          description: "...",
-          icon: <ArrowRight />,
-        },
-        {
-          title: t("gaudiYear"),
-          url: "/program/gaudi-year-2026",
-          description: "...",
-          icon: <ArrowRight />,
-        },
-      ],
-    },
-
+    { title: t("sponsors"), url: "/sponsors" },
     // { title: t("travel"), url: "/travel" },
   ];
 

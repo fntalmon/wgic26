@@ -1,16 +1,16 @@
 "use client";
 
 import { useTranslations } from "next-intl";
+import { congressSummary } from "@/data/congress-summary";
 
 export function SocialProof() {
   const t = useTranslations("home.socialProof");
-  const topCountries = t.raw("topCountries") as string[];
 
   const stats = [
-    { value: "120+", label: t("papers") },
-    { value: "1000+", label: t("attendees") },
-    { value: "35+", label: t("countries") },
-    { value: "12th", label: t("edition") },
+    { value: congressSummary.registrations, label: t("registrations") },
+    { value: congressSummary.speakers, label: t("speakers") },
+    { value: congressSummary.posterAuthors, label: t("posterAuthors") },
+    { value: congressSummary.institutionsAndSponsors, label: t("institutionsAndSponsors") },
   ];
 
   return (
@@ -29,21 +29,7 @@ export function SocialProof() {
           ))}
         </div>
 
-        <div className="flex flex-col items-center gap-3 text-center">
-          <div className="text-xs uppercase tracking-wide text-white/70">
-            {t("topCountriesLabel")}
-          </div>
-          <div className="flex flex-wrap justify-center gap-x-3 gap-y-1 text-sm sm:text-base text-white/90">
-            {topCountries.map((country, i) => (
-              <span key={country} className="flex items-center gap-3">
-                {country}
-                {i < topCountries.length - 1 && (
-                  <span className="text-white/30">·</span>
-                )}
-              </span>
-            ))}
-          </div>
-        </div>
+        <p className="text-center text-sm text-white/70">{t("registrationsNote")}</p>
       </div>
     </div>
   );

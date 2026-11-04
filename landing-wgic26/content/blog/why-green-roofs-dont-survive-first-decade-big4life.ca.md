@@ -27,16 +27,14 @@ Els resultats ja són tangibles. El projecte ha rehabilitat les cobertes verdes 
 
 ## La part que no surt a la fita tècnica
 
-La tecnologia és només la meitat de la història. BIG4LIFE també es va comprometre amb una cosa més difícil d'enginyar: fer que les persones que dissenyen, construeixen, gestionen i fan servir aquests sistemes es parlessin de veritat. Talleres de formació amb la University of Genoa, sessions d'arquitectura verda amb estudiants de batxillerat, formació tècnica per a professionals del paisatgisme i un taller amb el Col·legi d'Arquitectes de Catalunya (COAC) — tot construït al voltant d'una sola idea: una coberta verda sobreviu quan les persones responsables d'ella estan realment connectades, no quan simplement se'ls lliura un manual de manteniment.
+La tecnologia és només la meitat de la història. BIG4LIFE també es va comprometre amb una cosa més difícil d'enginyar: fer que les persones que dissenyen, construeixen, gestionen i fan servir aquests sistemes es parlessin de veritat. Tallers de formació amb la University of Genoa, sessions d'arquitectura verda amb estudiants de batxillerat, formació tècnica per a professionals del paisatgisme i un taller amb el Col·legi d'Arquitectes de Catalunya (COAC) — tot construït al voltant d'una sola idea: una coberta verda sobreviu quan les persones responsables d'ella estan realment connectades, no quan simplement se'ls lliura un manual de manteniment.
 
 Des de llavors, el projecte s'ha presentat a Construmat, a la Fira de Biodiversitat Urbana Verda d'Igualada i al Smart City Expo World Congress — compartint, a cada parada, el mateix missatge incòmode però útil: les bones intencions no mantenen viva una coberta. Les dades, el manteniment i la col·laboració, sí.
 
 ## Per què això importa per al WGIC26
 
-BIG4LIFE és un projecte, en dues ciutats, al llarg de tres anys. Ara multipliqueu-ho per arquitectes, paisatgistes, tècnics municipals, ecòlegs i investigadors que treballen en les mateixes qüestions difícils — finançament, manteniment, biodiversitat, aigua — a desenes de països. Aquesta és l'escala del que es reunirà al WGIC26 aquest octubre, a les mateixes dues ciutats on BIG4LIFE ha dedicat tres anys a posar a prova les seves idees en cobertes reals.
+BIG4LIFE és un projecte, en dues ciutats, al llarg de tres anys. Ara multipliqueu-ho per arquitectes, paisatgistes, tècnics municipals, ecòlegs i investigadors que treballen en les mateixes qüestions difícils — finançament, manteniment, biodiversitat, aigua — a desenes de països. Aquest va ser el context de WGIC26 l’octubre de 2026, a les mateixes dues ciutats on BIG4LIFE ha dedicat tres anys a posar a prova les seves idees en cobertes reals.
 
 Quatre dies de dades reals, projectes reals i les persones que han fet realment la feina de manteniment que la majoria de congressos ometen. Si un únic projecte de recerca mediterrani pot generar tantes lliçons dures, val la pena veure què n'ha après la resta del sector.
 
 ---
-
-**Registra't abans del 30 de setembre i estalvia un 15% al teu abonament.** 👉 [wgic26.barcelona/registration](/registration)

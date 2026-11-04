@@ -14,11 +14,13 @@ export function SponsorCard({
   visitLabel,
   logoBoxClassName = "h-20 w-32",
 }: SponsorCardProps) {
+  const Container = logo.href ? "a" : "div";
+
   return (
-    <a
+    <Container
       href={logo.href}
-      target="_blank"
-      rel="noopener noreferrer"
+      target={logo.href ? "_blank" : undefined}
+      rel={logo.href ? "noopener noreferrer" : undefined}
       className="group flex flex-col items-center text-center gap-3 w-full max-w-[260px] p-6 rounded-2xl border border-gray-200 bg-gray-50 hover:bg-white hover:border-potus/60 hover:shadow-xl hover:shadow-potus/20 hover:-translate-y-1.5 transition-all duration-300"
     >
       <div className={`flex items-center justify-center ${logoBoxClassName}`}>
@@ -43,10 +45,10 @@ export function SponsorCard({
         </span>
       )}
 
-      <span className="mt-1 inline-flex items-center gap-1 text-xs text-monstera font-medium opacity-0 group-hover:opacity-100 transition-opacity">
+      {logo.href && <span className="mt-1 inline-flex items-center gap-1 text-xs text-monstera font-medium opacity-0 group-hover:opacity-100 transition-opacity">
         {visitLabel}
         <ExternalLink size={12} />
-      </span>
-    </a>
+      </span>}
+    </Container>
   );
 }

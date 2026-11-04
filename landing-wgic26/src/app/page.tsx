@@ -1,11 +1,14 @@
 import type { Metadata } from "next";
 import HomeClient from "./HomeClient";
+import { getTranslations } from "next-intl/server";
 
-export const metadata: Metadata = {
-  title: "WGIC26 – World Green Infrastructure Congress 2026 | Barcelona-Lleida",
-  description:
-    "Join the World Green Infrastructure Congress 2026, the leading green infrastructure conference 2026 in Barcelona and Lleida, Spain, Oct 27–30. Nature-based solutions, urban resilience and global experts.",
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getTranslations("home");
+  return {
+    title: `WGIC26 – ${t("slide1Title")} | Barcelona-Lleida`,
+    description: t("metaDescription"),
+  };
+}
 
 export default function Home() {
   return <HomeClient />;

@@ -33,10 +33,8 @@ Desde entonces, el proyecto se ha presentado en Construmat, la Feria de Biodiver
 
 ## Por qué esto importa para WGIC26
 
-BIG4LIFE es un proyecto, en dos ciudades, a lo largo de tres años. Ahora multiplíquese eso por arquitectos, paisajistas, técnicos municipales, ecólogos e investigadores que trabajan en las mismas preguntas difíciles — financiación, mantenimiento, biodiversidad, agua — en decenas de países. Esa es la escala de lo que se está reuniendo en WGIC26 este octubre, en las mismas dos ciudades donde BIG4LIFE ha pasado tres años poniendo a prueba sus ideas sobre cubiertas reales.
+BIG4LIFE es un proyecto, en dos ciudades, a lo largo de tres años. Ahora multiplíquese eso por arquitectos, paisajistas, técnicos municipales, ecólogos e investigadores que trabajan en las mismas preguntas difíciles — financiación, mantenimiento, biodiversidad, agua — en decenas de países. Ese fue el contexto de WGIC26 en octubre de 2026, en las mismas dos ciudades donde BIG4LIFE ha pasado tres años poniendo a prueba sus ideas sobre cubiertas reales.
 
 Cuatro días de datos reales, proyectos reales y las personas que de verdad han hecho el trabajo de mantenimiento que la mayoría de los congresos pasan por alto. Si un único proyecto de investigación mediterráneo puede generar esta cantidad de lecciones duras, vale la pena ver qué ha aprendido también el resto del sector.
 
 ---
-
-**Regístrate antes del 30 de septiembre y ahorra un 15 % en tu pase.** 👉 [wgic26.barcelona/registration](/registration)

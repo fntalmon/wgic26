@@ -33,10 +33,8 @@ The project has since been presented at Construmat, the Green Urban Biodiversity
 
 ## Why this matters for WGIC26
 
-BIG4LIFE is one project, in two cities, over three years. Now multiply that by architects, landscape designers, municipal technicians, ecologists and researchers working on the same hard questions — funding, maintenance, biodiversity, water — in dozens of countries. That's the scale of what's coming together at WGIC26 this October, in the same two cities where BIG4LIFE has spent three years testing its ideas on real rooftops.
+BIG4LIFE is one project, in two cities, over three years. Now multiply that by architects, landscape designers, municipal technicians, ecologists and researchers working on the same hard questions — funding, maintenance, biodiversity, water — in dozens of countries. That was the context for WGIC26 in October 2026, in the same two cities where BIG4LIFE has spent three years testing its ideas on real rooftops.
 
 Four days of real data, real projects and the people who've actually done the maintenance work most conferences skip over. If a single Mediterranean research project can generate this many hard lessons, it's worth seeing what the rest of the sector has learned too.
 
 ---
-
-**Register before 30 September and save 15% on your pass.** 👉 [wgic26.barcelona/registration](/registration)

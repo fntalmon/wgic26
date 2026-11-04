@@ -9,7 +9,7 @@ import { CalendarDays, Handshake, MapPin } from "lucide-react";
 export const metadata: Metadata = {
   title: "Technical Visits | WGIC26 Barcelona-Lleida",
   description:
-    "Join guided technical visits to real green infrastructure projects in Barcelona and Lleida as part of WGIC26, the urban sustainability congress.",
+    "Technical visits to green infrastructure projects in Barcelona, part of WGIC26, held from 27 to 30 October 2026.",
 };
 
 type AdditionalVisit = {
@@ -91,7 +91,7 @@ const TechnicalVisits = async () => {
                                     <div key={visit.image} className="flex flex-col gap-3">
                                         <div className="relative w-full aspect-[4/3] overflow-hidden rounded-lg">
                                             <Image
-                                                src={visit.image}
+                                                src={visit.image.replaceAll("@", "%40")}
                                                 alt={visit.name}
                                                 fill
                                                 className="object-cover"

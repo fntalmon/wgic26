@@ -1,12 +1,11 @@
+import { getArchiveMetadata } from "@/lib/archive-metadata";
 import type { Metadata } from "next";
-import ExhibitorsClient from "./ExhibitorsClient";
+import Sponsors from "../sponsors/page";
 
-export const metadata: Metadata = {
-  title: "Partners & Exhibitors | WGIC26 Barcelona-Lleida",
-  description:
-    "Sponsor or exhibit at WGIC26, the green infrastructure conference 2026 in Barcelona. Reach an international audience of urban sustainability leaders and researchers.",
-};
+export function generateMetadata(): Promise<Metadata> {
+  return getArchiveMetadata("sponsorsPage");
+}
 
 export default function Exhibitors() {
-  return <ExhibitorsClient />;
+  return <Sponsors />;
 }

@@ -1,5 +1,5 @@
 export interface SponsorLogo {
-  href: string;
+  href?: string;
   src: string;
   alt: string;
   width: number;
@@ -12,6 +12,8 @@ export interface SponsorLogo {
   // Completar a medida que marketing consiga el material de cada sponsor.
   description?: string;
   stand?: string;
+  // Los logos añadidos tras el congreso no actualizan cifras pendientes de validación.
+  excludeFromStatistics?: boolean;
 }
 
 export interface SponsorTier {
@@ -288,6 +290,14 @@ export const sponsorTiers: SponsorTier[] = [
         width: 725,
         height: 133,
         className: "h-12 md:h-14 w-auto object-contain",
+      },
+      {
+        src: "/img/logos/FARM.jpg",
+        alt: "FarmCom Conservation CBO",
+        width: 1024,
+        height: 772,
+        className: "h-12 md:h-14 w-auto object-contain",
+        excludeFromStatistics: true,
       },
     ],
   },

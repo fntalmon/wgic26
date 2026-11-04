@@ -75,7 +75,7 @@ type CardTranslator = {
 export const metadata: Metadata = {
   title: "Workshops | WGIC26 Barcelona-Lleida",
   description:
-    "Join hands-on workshops at WGIC26 covering global south partnerships, health and post-conflict recovery through nature-based solutions.",
+    "Workshops from WGIC26 on global south partnerships, health and post-conflict recovery through nature-based solutions.",
 };
 
 const workshopMeta: Record<
@@ -210,6 +210,7 @@ const Workshops = async () => {
             />
             <section className="w-full justify-start text-sm sm:text-base text-left">
                 <div className="w-full max-w-7xl mx-auto px-6 py-12 flex flex-col gap-12">
+                    <p className="text-white/70 border border-white/10 rounded-lg p-6">{t("archiveNotice")}</p>
 
                     {/* Thematic Workshops */}
                     <div>

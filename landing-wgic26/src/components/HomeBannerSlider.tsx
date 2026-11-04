@@ -4,6 +4,7 @@ import { useEffect, useState, useCallback } from "react";
 import Image from "next/image";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { useTranslations } from "next-intl";
 
 export interface BannerSlide {
   /** Imagen para desktop / tablet (≥640 px). */
@@ -31,6 +32,7 @@ export function HomeBannerSlider({
   slides,
   interval = 5000,
 }: HomeBannerSliderProps) {
+  const t = useTranslations("home.bannerControls");
   const [current, setCurrent] = useState(0);
   const [isPaused, setIsPaused] = useState(false);
 
@@ -66,8 +68,8 @@ export function HomeBannerSlider({
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
       role="region"
-      aria-roledescription="carousel"
-      aria-label="Home banner"
+      aria-roledescription={t("carousel")}
+      aria-label={t("label")}
     >
       {slides.map((slide, i) => {
         const isActive = i === current;
@@ -81,7 +83,7 @@ export function HomeBannerSlider({
                 alt={slide.alt}
                 fill
                 priority={i === 0}
-                className="object-contain"
+                className={cn("object-contain", slide.title && "[clip-path:inset(0_0_0_52.26%)]")}
                 sizes="100vw"
               />
             </div>
@@ -92,7 +94,7 @@ export function HomeBannerSlider({
                 alt={slide.alt}
                 fill
                 priority={i === 0}
-                className="object-contain"
+                className={cn("object-contain", slide.title && "[clip-path:inset(0_0_64.4%_0)]")}
                 sizes="100vw"
               />
             </div>
@@ -102,7 +104,7 @@ export function HomeBannerSlider({
         const overlay = slide.title ? (
           <>
             {/* Panel de texto desktop (panel izquierdo del banner). */}
-            <div className="hidden sm:flex absolute inset-y-0 left-0 w-[52.26%] flex-col justify-center px-[4%]">
+            <div className="hidden sm:flex absolute inset-y-0 left-0 w-[52.26%] bg-white flex-col justify-center px-[4%]">
               <p className="text-cactus font-bold leading-[1.08] tracking-tight text-[clamp(1.2rem,2.55vw,3.2rem)]">
                 {slide.title}
               </p>
@@ -111,6 +113,7 @@ export function HomeBannerSlider({
                   {slide.subtitle}
                 </p>
               )}
+              <p className="text-cactus mt-[1.2em] text-[clamp(0.65rem,1vw,1.1rem)]">{t("eventDates")}</p>
               {slide.cta && (
                 <span className="mt-[1.8em] inline-flex w-fit items-center gap-2 bg-potus text-cactus font-bold uppercase tracking-wide px-[1.4em] py-[0.75em] text-[clamp(0.75rem,1.15vw,1.3rem)]">
                   {slide.cta}
@@ -119,15 +122,16 @@ export function HomeBannerSlider({
               )}
             </div>
             {/* Panel de texto mobile (panel inferior del banner). */}
-            <div className="flex sm:hidden absolute inset-x-0 bottom-0 top-[35.6%] flex-col px-[7%] pt-[5%]">
-              <p className="text-cactus font-bold leading-[1.12] tracking-tight text-[clamp(1.35rem,6vw,2.1rem)]">
+            <div className="flex sm:hidden absolute inset-x-0 bottom-0 top-[35.6%] bg-white flex-col px-[7%] pt-[5%]">
+              <p className="text-cactus font-bold leading-[1.12] tracking-tight text-[clamp(1.1rem,5.4vw,2.1rem)]">
                 {slide.title}
               </p>
               {slide.subtitle && (
-                <p className="text-neutral-600 leading-snug mt-[0.7em] text-[clamp(0.95rem,3.9vw,1.3rem)]">
+                <p className="text-neutral-600 leading-snug mt-[0.7em] text-[clamp(0.8rem,3.6vw,1.3rem)]">
                   {slide.subtitle}
                 </p>
               )}
+              <p className="text-cactus mt-[0.7em] text-[clamp(0.7rem,3vw,0.95rem)]">{t("eventDates")}</p>
               {slide.cta && (
                 <span className="mt-[1em] inline-flex w-fit items-center gap-2 bg-potus text-cactus font-bold uppercase tracking-wide px-[1.4em] py-[0.8em] text-[clamp(0.85rem,3.6vw,1.15rem)]">
                   {slide.cta}
@@ -141,6 +145,8 @@ export function HomeBannerSlider({
         return (
           <div
             key={i}
+            aria-hidden={!isActive}
+            inert={!isActive}
             className={cn(
               "absolute inset-0 transition-opacity duration-700 ease-in-out",
               isActive ? "opacity-100 z-10" : "opacity-0 z-0 pointer-events-none",
@@ -171,7 +177,7 @@ export function HomeBannerSlider({
           <button
             type="button"
             onClick={prev}
-            aria-label="Previous slide"
+            aria-label={t("previous")}
             className="hidden sm:flex absolute z-20 left-4 top-1/2 -translate-y-1/2 w-10 h-10 md:w-12 md:h-12 rounded-full bg-black/10 hover:bg-black/20 backdrop-blur-sm text-monstera items-center justify-center transition-colors"
           >
             <ChevronLeft className="w-5 h-5 md:w-6 md:h-6" />
@@ -179,7 +185,7 @@ export function HomeBannerSlider({
           <button
             type="button"
             onClick={next}
-            aria-label="Next slide"
+            aria-label={t("next")}
             className="hidden sm:flex absolute z-20 right-4 top-1/2 -translate-y-1/2 w-10 h-10 md:w-12 md:h-12 rounded-full bg-black/10 hover:bg-black/20 backdrop-blur-sm text-monstera items-center justify-center transition-colors"
           >
             <ChevronRight className="w-5 h-5 md:w-6 md:h-6" />
@@ -192,7 +198,7 @@ export function HomeBannerSlider({
                 key={i}
                 type="button"
                 onClick={() => setCurrent(i)}
-                aria-label={`Go to slide ${i + 1}`}
+                aria-label={t("goTo", { number: i + 1 })}
                 aria-current={i === current ? "true" : undefined}
                 className={cn(
                   "w-3 h-3 rounded-full transition-colors",

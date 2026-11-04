@@ -7,12 +7,11 @@ import { SupportersCarousel } from "@/components/SupportersCarousel";
 import { supporters } from "@/data/supporters";
 import { featuredSpeakers } from "@/data/featured-speakers";
 import { sponsorTiers, sponsorTierBox as homeSponsorTierBox } from "@/data/sponsors";
-import { MapPin, CheckCircle, AlertCircle, ArrowRight } from "lucide-react";
+import { MapPin, ArrowRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
-import { useState, useEffect } from "react";
-import { useLocale, useTranslations } from "next-intl";
+import { useTranslations } from "next-intl";
 
 // Extrae la primera frase sin cortar en iniciales tipo "Wendy Y. Chen".
 const firstSentence = (text: string) => {
@@ -31,97 +30,7 @@ const firstSentence = (text: string) => {
 
 export default function HomeClient() {
   const t = useTranslations("home");
-  const locale = useLocale();
-  // Los banners del congreso tienen el texto dentro de la imagen, uno por idioma (pt = "pr").
-  const bannerLocale = ({ en: "en", es: "es", ca: "ca", fr: "fr", pt: "pr" } as Record<string, string>)[locale] ?? "en";
   const tKeynoteSpeakers = useTranslations("keyNoteSpeakersPage");
-  const [firstName, setFirstName] = useState("");
-  const [lastName, setLastName] = useState("");
-  const [company, setCompany] = useState("");
-  const [country, setCountry] = useState("");
-  const [email, setEmail] = useState("");
-  const [consent, setConsent] = useState(false);
-  const [isSubmitting, setIsSubmitting] = useState(false);
-  const [message, setMessage] = useState("");
-  const [messageType, setMessageType] = useState<"success" | "error" | null>(
-    null,
-  );
-
-  useEffect(() => {
-    if (
-      typeof window !== "undefined" &&
-      window.location.hash === "#newsletter"
-    ) {
-      const el = document.getElementById("newsletter");
-      if (el) {
-        el.scrollIntoView({ behavior: "smooth" });
-        // brief visual cue when arriving at the newsletter section
-        el.classList.add("animate-pulse");
-        setTimeout(() => el.classList.remove("animate-pulse"), 900);
-      }
-    }
-  }, []);
-
-  const handleNewsletterSubmit = async (
-    e: React.FormEvent<HTMLFormElement>,
-  ) => {
-    e.preventDefault();
-    setIsSubmitting(true);
-    setMessage("");
-    setMessageType(null);
-
-    // Basic client-side validation
-    if (!firstName || !lastName || !company || !country || !email) {
-      setMessage(t("newsletterValidation"));
-      setMessageType("error");
-      setIsSubmitting(false);
-      return;
-    }
-    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-    if (!emailRegex.test(email)) {
-      setMessage(t("newsletterEmailValidation"));
-      setMessageType("error");
-      setIsSubmitting(false);
-      return;
-    }
-    if (!consent) {
-      setMessage(t("newsletterConsentError"));
-      setMessageType("error");
-      setIsSubmitting(false);
-      return;
-    }
-
-    try {
-      const response = await fetch("/api/newsletter", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-        },
-        body: JSON.stringify({ firstName, lastName, company, country, email }),
-      });
-
-      const data = await response.json();
-
-      if (response.ok) {
-        setMessage(t("newsletterSuccess"));
-        setMessageType("success");
-        setFirstName("");
-        setLastName("");
-        setCompany("");
-        setCountry("");
-        setEmail("");
-        setConsent(false);
-      } else {
-        setMessage(data.error || t("newsletterError"));
-        setMessageType("error");
-      }
-    } catch {
-      setMessage(t("newsletterError"));
-      setMessageType("error");
-    } finally {
-      setIsSubmitting(false);
-    }
-  };
 
   const whereCards = [
     {
@@ -145,7 +54,7 @@ export default function HomeClient() {
       title: t("whereWorkshopsTitle"),
       text: t("whereWorkshopsText"),
       place: t("whereWorkshopsPlace"),
-      href: "/program/workshops",
+      href: "/program/innovation-day",
       image: "/img/univ_lleida.jpg",
     },
   ];
@@ -156,31 +65,48 @@ export default function HomeClient() {
         <HomeBannerSlider
           slides={[
             {
-              desktop: `/img/banners/congress-${bannerLocale}-desktop.webp`,
-              mobile: `/img/banners/congress-${bannerLocale}-mobile.webp`,
-              alt: "World Green Infrastructure Congress 2026 — 27-30 October 2026, Barcelona and Lleida, Spain.",
+              desktop: "/img/banners/congress-en-desktop.webp",
+              mobile: "/img/banners/congress-en-mobile.webp",
+              alt: t("slide1Title"),
+              title: t("slide1Title"),
+              subtitle: t("slide1Subtitle"),
+              cta: t("slide3Cta"),
               href: "/program/congress",
             },
             {
               desktop: "/img/banners/banner-impact-desktop.jpg",
               mobile: "/img/banners/banner-impact-mobile.jpg",
-              alt: "Climate resilience. Water. Health. Biodiversity. Green jobs — 137 papers from 31 countries, gathered around one question: how green infrastructure builds a healthier and safer urban future.",
+              alt: t("slide2Title"),
+              title: t("slide2Title"),
+              subtitle: t("slide2Subtitle"),
+              cta: t("slide2Cta"),
               href: "/program/topics",
             },
             {
               desktop: "/img/banners/banner-programme-desktop.jpg",
               mobile: "/img/banners/banner-programme-mobile.jpg",
-              alt: "Two days of congress, one day across Barcelona, one day of research in Lleida — Six duet keynotes, five parallel tracks and 98 oral presentations from 31 countries.",
+              alt: t("slide3Title"),
+              title: t("slide3Title"),
+              subtitle: t("slide3Subtitle"),
+              cta: t("slide3Cta"),
               href: "/program/congress",
             },
             {
               desktop: "/img/banners/banner-visits-desktop.jpg",
               mobile: "/img/banners/banner-visits-mobile.jpg",
-              alt: "Health, the Global South, and cities rebuilding after disaster — Three featured workshops taking green infrastructure into the conversations it rarely reaches.",
+              alt: t("slide4Title"),
+              title: t("slide4Title"),
+              subtitle: t("slide4Subtitle"),
+              cta: t("slide4Cta"),
               href: "/program/workshops",
             },
           ]}
         />
+      </section>
+
+      <section className="flex flex-col gap-4 mt-8 text-center py-6">
+        <h1 className="uppercase font-normal text-3xl md:text-5xl">{t("closingTitle")}</h1>
+        <p className="text-white/80 max-w-4xl mx-auto">{t("closingText")}</p>
       </section>
 
       {/* Bloque editorial: de proyecto piloto a política urbana */}
@@ -270,136 +196,6 @@ export default function HomeClient() {
               </div>
             </Link>
           ))}
-        </div>
-      </section>
-
-      <section id="newsletter" className="flex flex-col lg:flex-row gap-0 mt-16">
-        <div className="bg-[url(/img/image.jpg)] bg-no-repeat bg-cover bg-center w-full min-h-[160px] lg:min-h-0 xl:w-1/3"></div>
-
-        <div className="flex flex-col gap-6 lg:gap-8 bg-cement text-mortar w-full p-6 sm:p-8 lg:p-10 justify-between items-end">
-          <div className="flex flex-col gap-4 w-full">
-            <div className="flex flex-col gap-2 uppercase text-2xl md:text-3xl">
-              <div>{t("newsletterTitle")}</div>
-            </div>
-            <p className="text-sm md:text-base normal-case text-mortar/80">
-              {t("newsletterSubtitle")}
-            </p>
-          </div>
-
-          <div className="flex flex-col xl:flex-row w-full items-center gap-6 lg:gap-10 lg:justify-between">
-            <form
-              className="flex flex-col xl:flex-row gap-6 w-full 2xl:w-1/2 xl:w-2/3"
-              onSubmit={handleNewsletterSubmit}
-            >
-              <div className="flex flex-col gap-4 flex-1">
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                  <input
-                    type="text"
-                    name="firstName"
-                    required
-                    value={firstName}
-                    onChange={(e) => setFirstName(e.target.value)}
-                    placeholder={t("newsletterFirstNamePlaceholder")}
-                    className="w-full px-4 py-3 rounded-md bg-white text-black placeholder:text-mortar text-sm focus:outline-none focus:ring-2 focus:ring-cactus"
-                    disabled={isSubmitting}
-                  />
-                  <input
-                    type="text"
-                    name="lastName"
-                    required
-                    value={lastName}
-                    onChange={(e) => setLastName(e.target.value)}
-                    placeholder={t("newsletterLastNamePlaceholder")}
-                    className="w-full px-4 py-3 rounded-md bg-white text-black placeholder:text-mortar text-sm focus:outline-none focus:ring-2 focus:ring-cactus"
-                    disabled={isSubmitting}
-                  />
-                  <input
-                    type="text"
-                    name="company"
-                    required
-                    value={company}
-                    onChange={(e) => setCompany(e.target.value)}
-                    placeholder={t("newsletterCompanyPlaceholder")}
-                    className="w-full px-4 py-3 rounded-md bg-white text-black placeholder:text-mortar text-sm focus:outline-none focus:ring-2 focus:ring-cactus"
-                    disabled={isSubmitting}
-                  />
-                  <input
-                    type="text"
-                    name="country"
-                    required
-                    value={country}
-                    onChange={(e) => setCountry(e.target.value)}
-                    placeholder={t("newsletterCountryPlaceholder")}
-                    className="w-full px-4 py-3 rounded-md bg-white text-black placeholder:text-mortar text-sm focus:outline-none focus:ring-2 focus:ring-cactus"
-                    disabled={isSubmitting}
-                  />
-                  <input
-                    type="email"
-                    name="email"
-                    required
-                    value={email}
-                    onChange={(e) => setEmail(e.target.value)}
-                    placeholder={t("newsletterEmailPlaceholder")}
-                    className="w-full px-4 py-3 rounded-md bg-white text-black placeholder:text-mortar text-sm focus:outline-none focus:ring-2 focus:ring-cactus md:col-span-2"
-                    disabled={isSubmitting}
-                  />
-                </div>
-
-                {/* Consent checkbox */}
-                <label className="flex items-start gap-3 text-sm text-mortar cursor-pointer">
-                  <input
-                    type="checkbox"
-                    checked={consent}
-                    onChange={(e) => setConsent(e.target.checked)}
-                    disabled={isSubmitting}
-                    className="mt-1 h-4 w-4 rounded border-mortar text-cactus focus:ring-cactus"
-                  />
-                  <span className="leading-snug">
-                    {t.rich("newsletterPrivacyNotice", {
-                      privacyLink: (chunks) => (
-                        <Link
-                          href="/privacy"
-                          className="underline hover:text-cactus"
-                        >
-                          {chunks}
-                        </Link>
-                      ),
-                    })}
-                  </span>
-                </label>
-
-                {message && (
-                  <div
-                    className={`inline-flex items-center gap-2 text-sm ${messageType === "success" ? "bg-emerald-50 text-emerald-800 border border-emerald-200" : "bg-red-50 text-red-800 border border-red-200"} px-3 py-2 rounded-md`}
-                  >
-                    {messageType === "success" ? (
-                      <CheckCircle className="w-4 h-4" />
-                    ) : (
-                      <AlertCircle className="w-4 h-4" />
-                    )}
-                    <span className="leading-tight">{message}</span>
-                  </div>
-                )}
-              </div>
-              <Button
-                type="submit"
-                size="lg"
-                disabled={isSubmitting}
-                className="bg-cactus hover:bg-cactus/90 text-white"
-              >
-                {isSubmitting
-                  ? t("newsletterSubmitting")
-                  : t("newsletterSubmit")}
-              </Button>
-            </form>
-            <Image
-              src="/img/wgic26_logo/wgic26_logo.svg"
-              alt="WGIC26_logo"
-              width={160}
-              height={64}
-              className="max-h-16"
-            />
-          </div>
         </div>
       </section>
 
@@ -624,12 +420,14 @@ export default function HomeClient() {
               {t("mediaPartners")}
             </h3>
             <div className="flex flex-wrap justify-center items-center gap-6 md:gap-10">
-              {sponsorTiers[7].logos.map((logo) => (
-                <a
-                  key={logo.href}
+              {sponsorTiers[7].logos.map((logo) => {
+                const Container = logo.href ? "a" : "div";
+                return (
+                <Container
+                  key={logo.src}
                   href={logo.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  target={logo.href ? "_blank" : undefined}
+                  rel={logo.href ? "noopener noreferrer" : undefined}
                   className={`flex items-center justify-center ${
                     logo.width / logo.height > 4
                       ? "h-8 w-32 md:h-10 md:w-40"
@@ -643,8 +441,9 @@ export default function HomeClient() {
                     height={logo.height}
                     className="max-h-full max-w-full w-auto h-auto object-contain"
                   />
-                </a>
-              ))}
+                </Container>
+                );
+              })}
             </div>
           </div>
 

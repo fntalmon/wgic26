@@ -9,7 +9,7 @@ tags: ["publication", "elsevier", "urban forestry", "research", "journal"]
 featured: false
 ---
 
-We are thrilled to announce a unique opportunity for WGIC26 authors: the best papers presented at the congress will be **fast-tracked for publication in Special Issues of Urban Forestry & Urban Greening (Elsevier)**.
+WGIC26 announced an opportunity for its authors: the best papers presented at the congress were to be **fast-tracked for publication in Special Issues of Urban Forestry & Urban Greening (Elsevier)**.
 
 ## About the Journal
 
@@ -35,22 +35,21 @@ Papers covering the following themes are particularly encouraged:
 - Human health and well-being benefits of urban greening
 - Policy and governance frameworks for green infrastructure
 
-## How to Participate
+## Process announced
 
-To be considered for the Special Issue:
+The original process for consideration for the Special Issue was:
 
-1. **Submit your abstract** through the WGIC26 submission portal by the deadline
-2. **Present your research** at the congress in Barcelona (27–30 October 2026)
-3. **Selected authors** will be invited to submit a full paper for fast-track review
+1. **Submission of an abstract** through the WGIC26 submission portal by the deadline
+2. **Presentation of the research** at the congress in Barcelona (27–30 October 2026)
+3. **Selected authors** were to be invited to submit a full paper for fast-track review
 
-All submissions will undergo the same rigorous peer-review process that has made Urban Forestry & Urban Greening a benchmark publication in the field.
+All submissions were subject to the same rigorous peer-review process that has made Urban Forestry & Urban Greening a benchmark publication in the field.
 
 ## A Unique Opportunity
 
 This partnership reflects WGIC26's commitment to not only sharing knowledge at the congress, but also ensuring that groundbreaking research reaches the broader scientific community through established, high-impact channels.
 
-[Submit your paper →](https://wgic26.barcelona)
 
 ---
 
-*The 12th World Congress on Green Infrastructure will be held in Barcelona and Lleida from 27–30 October 2026.*
+*The 12th World Congress on Green Infrastructure was held in Barcelona and Lleida from 27–30 October 2026.*

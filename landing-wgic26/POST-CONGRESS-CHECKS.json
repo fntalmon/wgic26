@@ -1,0 +1,21 @@
+{
+  "locales": [
+    "en",
+    "es",
+    "ca",
+    "fr",
+    "pt"
+  ],
+  "routes_per_locale": 39,
+  "page_checks": 195,
+  "successful_pages": 195,
+  "local_images": 157,
+  "internal_link_targets": 39,
+  "additional_asset_checks": 159,
+  "translation_namespaces_checked": 6,
+  "errors": [],
+  "limits": [
+    "HTTP/source checks only; no interactive browser or visual viewport checks.",
+    "External partner destinations and upstream programme APIs are not validated by this local crawler."
+  ]
+}

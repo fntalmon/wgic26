@@ -7,7 +7,7 @@ const Footer = async () => {
   const t = await getTranslations("footer");
 
   const usefulLinks: { label: string; href: string; external?: boolean }[] = [
-    { label: t("papersProjects"), href: "/speakers" },
+    { label: t("papersProjects"), href: "/program/oral-presentations" },
     { label: t("program"), href: "/program/congress" },
     { label: t("workshops"), href: "/program/workshops" },
     { label: t("technicalVisits"), href: "/program/technical-visits" },
@@ -16,8 +16,6 @@ const Footer = async () => {
 
   const talkLinks = [
     { label: t("infoEmail"), href: `mailto:${t("infoEmail")}` },
-    { label: t("registrationEmail"), href: `mailto:${t("registrationEmail")}` },
-    { label: t("sponsorshipEmail"), href: `mailto:${t("sponsorshipEmail")}` },
   ];
 
   const socialLinks = [
@@ -76,12 +74,6 @@ const Footer = async () => {
           {/* Stay Updated */}
           <div className="flex flex-col gap-4">
             <div className="uppercase text-xs text-white/40">{t("stayUpdated")}</div>
-            <Link
-              href="/#newsletter"
-              className="w-fit text-xs hover:underline hover:underline-offset-8 hover:decoration-2 hover:decoration-potus"
-            >
-              {t("registerNewsletter")}
-            </Link>
             <ul className="flex flex-col gap-3 text-xs">
               {socialLinks.map((link) => (
                 <li key={link.href}>

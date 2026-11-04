@@ -5,9 +5,9 @@ import { FileText } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 
 export const metadata: Metadata = {
-  title: "Be a Speaker | WGIC26 Barcelona-Lleida",
+  title: "Author information | WGIC26 Barcelona-Lleida",
   description:
-    "Submit your paper or poster to WGIC26, the leading green infrastructure conference 2026, and present your research to a global audience in Barcelona.",
+    "Archived submission guidelines and dates for WGIC26. The call for contributions is closed.",
 };
 
 const Speakers = async () => {

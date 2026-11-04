@@ -1,3 +1,4 @@
+import { getArchiveMetadata } from "@/lib/archive-metadata";
 import type { Metadata } from "next";
 import { Fragment } from "react";
 import PageHeader from "@/components/PageHeader";
@@ -6,6 +7,7 @@ import { SupportersCarousel } from "@/components/SupportersCarousel";
 import { AnimatedCounter } from "@/components/AnimatedCounter";
 import { sponsorTiers } from "@/data/sponsors";
 import { supporters } from "@/data/supporters";
+import { congressSummary } from "@/data/congress-summary";
 import { getTranslations } from "next-intl/server";
 import {
   Award,
@@ -17,14 +19,11 @@ import {
   Flower2,
   Newspaper,
   HeartHandshake,
-  ArrowRight,
 } from "lucide-react";
 
-export const metadata: Metadata = {
-  title: "Sponsors & Partners | WGIC26 Barcelona-Lleida",
-  description:
-    "Meet the sponsors, partners, exhibitors and media partners supporting WGIC26, the World Green Infrastructure Congress 2026 in Barcelona and Lleida.",
-};
+export function generateMetadata(): Promise<Metadata> {
+  return getArchiveMetadata("sponsorsPage");
+}
 
 const tierIcons: Record<string, React.ComponentType<{ className?: string; size?: number }>> = {
   organizedBy: Building2,
@@ -52,9 +51,6 @@ const tierLogoBox: Record<string, string> = {
 const Sponsors = async () => {
   const t = await getTranslations("sponsorsPage");
   const home = await getTranslations("home");
-
-  const organizationsCount =
-    sponsorTiers.reduce((acc, tier) => acc + tier.logos.length + (tier.soloLogos?.length ?? 0), 0) + supporters.length;
 
   const tierAnchor = (key: string) => `tier-${key}`;
 
@@ -89,8 +85,7 @@ const Sponsors = async () => {
               <HeartHandshake className="text-potus" size={36} />
               <div>
                 <AnimatedCounter
-                  value={organizationsCount}
-                  suffix="+"
+                  value={congressSummary.institutionsAndSponsors}
                   className="text-3xl font-bold text-white"
                 />
                 <div className="text-white/60 text-sm">{t("statsLabel")}</div>
@@ -139,7 +134,7 @@ const Sponsors = async () => {
                   )}
                   <div className="flex flex-wrap justify-center items-center gap-6">
                     {tier.logos.map((logo, i) => (
-                      <Fragment key={logo.href}>
+                      <Fragment key={logo.src}>
                         {tier.subtitleKey && i > 0 && (
                           <span aria-hidden className="hidden sm:block h-16 w-px bg-gray-300" />
                         )}
@@ -186,19 +181,6 @@ const Sponsors = async () => {
             </div>
           </div>
 
-          <div className="flex flex-col sm:flex-row items-center justify-between gap-4 p-8 rounded-3xl bg-cactus/30 border border-white/10">
-            <div className="text-center sm:text-left">
-              <div className="text-lg uppercase text-white">{t("ctaBecomeTitle")}</div>
-              <div className="text-sm text-white/60">{t("ctaBecomeSubtitle")}</div>
-            </div>
-            <a
-              href="/exhibitors"
-              className="inline-flex items-center gap-2 px-6 py-3 bg-potus text-monstera rounded-md text-sm uppercase tracking-wider font-medium hover:bg-potus/90 transition-colors shrink-0"
-            >
-              {t("ctaBecomeButton")}
-              <ArrowRight size={14} />
-            </a>
-          </div>
         </div>
       </section>
     </div>
