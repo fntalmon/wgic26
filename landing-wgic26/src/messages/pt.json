@@ -1745,5 +1745,21 @@
     "search": "Pesquisar por título ou autor",
     "noResults": "Nenhum pôster corresponde à sua pesquisa.",
     "count": "Pósteres"
+  },
+  "newsletterAdmin": {
+    "privateAccess": "Acesso privado",
+    "title": "Subscritores da newsletter",
+    "description": "Introduza a chave de acesso da organização para descarregar os subscritores num ficheiro Excel.",
+    "keyLabel": "Chave de acesso",
+    "keyHelp": "A chave é utilizada apenas para esta descarga e é apagada do campo ao enviá-la.",
+    "download": "Descarregar Excel",
+    "downloading": "A preparar o Excel…",
+    "success": "A descarga do ficheiro Excel começou.",
+    "errors": {
+      "required": "Introduza a chave de acesso.",
+      "unauthorized": "A chave está incorreta. Introduza-a novamente.",
+      "unavailable": "A descarga não está disponível neste momento. Contacte a pessoa responsável pelo site.",
+      "failed": "Não foi possível descarregar o Excel. Verifique a ligação e tente novamente."
+    }
   }
 }

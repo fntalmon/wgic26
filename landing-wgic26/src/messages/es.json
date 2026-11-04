@@ -1763,5 +1763,21 @@
     "search": "Buscar por título o autor",
     "noResults": "Ningún póster coincide con tu búsqueda.",
     "count": "Pósteres"
+  },
+  "newsletterAdmin": {
+    "privateAccess": "Acceso privado",
+    "title": "Suscriptores de la newsletter",
+    "description": "Introduce la clave de acceso de la organización para descargar los suscriptores en un archivo Excel.",
+    "keyLabel": "Clave de acceso",
+    "keyHelp": "La clave se utiliza sólo para esta descarga y se borra del campo al enviarla.",
+    "download": "Descargar Excel",
+    "downloading": "Preparando Excel…",
+    "success": "La descarga del Excel ha comenzado.",
+    "errors": {
+      "required": "Introduce la clave de acceso.",
+      "unauthorized": "La clave no es correcta. Vuelve a introducirla.",
+      "unavailable": "La descarga no está disponible en este momento. Contacta con la persona responsable de la web.",
+      "failed": "No pudimos descargar el Excel. Comprueba la conexión e inténtalo de nuevo."
+    }
   }
 }

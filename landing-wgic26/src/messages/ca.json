@@ -1763,5 +1763,21 @@
     "search": "Cerca per títol o autor",
     "noResults": "Cap pòster coincideix amb la teva cerca.",
     "count": "Pòsters"
+  },
+  "newsletterAdmin": {
+    "privateAccess": "Accés privat",
+    "title": "Subscriptors del butlletí",
+    "description": "Introdueix la clau d’accés de l’organització per descarregar els subscriptors en un fitxer Excel.",
+    "keyLabel": "Clau d’accés",
+    "keyHelp": "La clau s’utilitza només per a aquesta descàrrega i s’esborra del camp en enviar-la.",
+    "download": "Descarregar Excel",
+    "downloading": "Preparant l’Excel…",
+    "success": "La descàrrega de l’Excel ha començat.",
+    "errors": {
+      "required": "Introdueix la clau d’accés.",
+      "unauthorized": "La clau no és correcta. Torna-la a introduir.",
+      "unavailable": "La descàrrega no està disponible en aquest moment. Contacta amb la persona responsable del web.",
+      "failed": "No hem pogut descarregar l’Excel. Comprova la connexió i torna-ho a provar."
+    }
   }
 }

@@ -1745,5 +1745,21 @@
     "search": "Rechercher par titre ou auteur",
     "noResults": "Aucun poster ne correspond à votre recherche.",
     "count": "Posters"
+  },
+  "newsletterAdmin": {
+    "privateAccess": "Accès privé",
+    "title": "Abonnés à la newsletter",
+    "description": "Saisissez la clé d’accès de l’organisation pour télécharger les abonnés dans un fichier Excel.",
+    "keyLabel": "Clé d’accès",
+    "keyHelp": "La clé sert uniquement à ce téléchargement et est effacée du champ lors de l’envoi.",
+    "download": "Télécharger Excel",
+    "downloading": "Préparation de l’Excel…",
+    "success": "Le téléchargement du fichier Excel a commencé.",
+    "errors": {
+      "required": "Saisissez la clé d’accès.",
+      "unauthorized": "La clé est incorrecte. Veuillez la saisir à nouveau.",
+      "unavailable": "Le téléchargement est actuellement indisponible. Contactez la personne responsable du site.",
+      "failed": "Le fichier Excel n’a pas pu être téléchargé. Vérifiez votre connexion et réessayez."
+    }
   }
 }

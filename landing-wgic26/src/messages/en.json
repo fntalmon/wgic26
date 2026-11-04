@@ -1745,5 +1745,21 @@
     "search": "Search by title or author",
     "noResults": "No posters match your search.",
     "count": "Posters"
+  },
+  "newsletterAdmin": {
+    "privateAccess": "Private access",
+    "title": "Newsletter subscribers",
+    "description": "Enter the organisation’s access key to download the subscribers as an Excel file.",
+    "keyLabel": "Access key",
+    "keyHelp": "The key is used only for this download and is cleared from the field when submitted.",
+    "download": "Download Excel",
+    "downloading": "Preparing Excel…",
+    "success": "The Excel download has started.",
+    "errors": {
+      "required": "Enter the access key.",
+      "unauthorized": "The key is incorrect. Please enter it again.",
+      "unavailable": "The download is currently unavailable. Contact the person responsible for the website.",
+      "failed": "We could not download the Excel file. Check your connection and try again."
+    }
   }
 }

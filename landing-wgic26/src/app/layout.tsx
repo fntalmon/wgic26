@@ -1,6 +1,6 @@
 import "./globals.css";
 import { ReactNode } from "react";
-import Script from "next/script";
+import { Analytics } from "@/components/Analytics";
 import { Navigation } from "@/components/Navigation";
 import { Footer } from "@/components/Footer";
 import { SocialSidebar } from "@/components/SocialSidebar";
@@ -28,25 +28,7 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
   return (
     <html lang={locale}>
       <head>
-        {/* Google Analytics */}
-        <Script
-          src="https://www.googletagmanager.com/gtag/js?id=G-38ME4KFC4N"
-          strategy="afterInteractive"
-        />
-        <Script
-          id="google-analytics"
-          strategy="afterInteractive"
-          dangerouslySetInnerHTML={{
-            __html: `
-              window.dataLayer = window.dataLayer || [];
-              function gtag(){dataLayer.push(arguments);}
-              gtag('js', new Date());
-              gtag('config', 'G-38ME4KFC4N', {
-                page_path: window.location.pathname,
-              });
-            `,
-          }}
-        />
+        <Analytics />
       </head>
       <body className="bg-monstera text-white font-light" style={{ fontFamily: "Century Gothic, sans-serif" }}>
         <NextIntlClientProvider messages={messages}>
