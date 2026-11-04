@@ -29,7 +29,6 @@ export function SocialProof() {
           ))}
         </div>
 
-        <p className="text-center text-sm text-white/70">{t("registrationsNote")}</p>
       </div>
     </div>
   );

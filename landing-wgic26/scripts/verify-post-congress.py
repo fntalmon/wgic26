@@ -127,7 +127,7 @@ def check_page(task):
                 assert target.path != '/plan-your-stay', ('retired navigation', href)
         if route == '/':
             home = messages[lang]['home']
-            for value in [home['closingTitle'], home['closingText'], *[home['socialProof'][k] for k in ('registrations','speakers','posterAuthors','institutionsAndSponsors','registrationsNote')]]:
+            for value in [home['closingTitle'], home['closingText'], *[home['socialProof'][k] for k in ('registrations','speakers','posterAuthors','institutionsAndSponsors')]]:
                 assert value in text, ('missing closing copy', value)
             for value in ('400', '142', '32', '41'):
                 assert value in text, ('missing figure', value)

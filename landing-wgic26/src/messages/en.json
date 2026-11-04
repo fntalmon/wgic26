@@ -129,8 +129,7 @@
       "registrations": "registrations",
       "speakers": "speakers",
       "posterAuthors": "poster authors",
-      "institutionsAndSponsors": "institutions and sponsors",
-      "registrationsNote": "Registrations do not represent confirmed in-person attendance."
+      "institutionsAndSponsors": "institutions and sponsors"
     },
     "attendeeProfiles": {
       "title": "Who attends WGIC26",

@@ -129,8 +129,7 @@
       "registrations": "personas inscritas",
       "speakers": "ponentes",
       "posterAuthors": "autores de pósters",
-      "institutionsAndSponsors": "instituciones y patrocinadores",
-      "registrationsNote": "Las inscripciones no equivalen a asistencia presencial confirmada."
+      "institutionsAndSponsors": "instituciones y patrocinadores"
     },
     "attendeeProfiles": {
       "title": "¿Quién asiste al WGIC26?",
