@@ -1,9 +1,10 @@
 "use client";
 
 import Image from "next/image";
+import { useTranslations } from "next-intl";
 import useEmblaCarousel from "embla-carousel-react";
 import { ArrowLeft, ArrowRight } from "lucide-react";
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 
 interface Speaker {
   id: string;
@@ -11,8 +12,6 @@ interface Speaker {
   name: string;
   bio?: string;
 }
-
-const DEFAULT_AUTOPLAY_DELAY = 3000;
 
 const getInitials = (name: string) =>
   name
@@ -24,11 +23,10 @@ const getInitials = (name: string) =>
 
 export function KeynoteSpeakersCarousel({
   speakers,
-  autoPlayDelay = DEFAULT_AUTOPLAY_DELAY,
 }: {
   speakers: Speaker[];
-  autoPlayDelay?: number;
 }) {
+  const t = useTranslations("home.bannerControls");
   const [emblaRef, emblaApi] = useEmblaCarousel({
     align: "start",
     containScroll: "trimSnaps",
@@ -38,30 +36,6 @@ export function KeynoteSpeakersCarousel({
   const [scrollSnaps, setScrollSnaps] = useState<number[]>([]);
   const [canScrollPrev, setCanScrollPrev] = useState(false);
   const [canScrollNext, setCanScrollNext] = useState(false);
-  const autoplayRef = useRef<ReturnType<typeof setInterval> | null>(null);
-
-  const stopAutoplay = useCallback(() => {
-    if (autoplayRef.current) {
-      clearInterval(autoplayRef.current);
-      autoplayRef.current = null;
-    }
-  }, []);
-
-  const advance = useCallback(() => {
-    if (!emblaApi) return;
-    if (emblaApi.canScrollNext()) {
-      emblaApi.scrollNext();
-    } else {
-      emblaApi.scrollTo(0);
-    }
-  }, [emblaApi]);
-
-  const startAutoplay = useCallback(() => {
-    if (!emblaApi) return;
-    stopAutoplay();
-    autoplayRef.current = setInterval(advance, autoPlayDelay);
-  }, [emblaApi, advance, autoPlayDelay, stopAutoplay]);
-
   const onSelect = useCallback(() => {
     if (!emblaApi) return;
     setSelectedIndex(emblaApi.selectedScrollSnap());
@@ -77,48 +51,29 @@ export function KeynoteSpeakersCarousel({
     emblaApi.on("reInit", onSelect);
   }, [emblaApi, onSelect]);
 
-  useEffect(() => {
-    if (!emblaApi) return;
-
-    startAutoplay();
-
-    const handlePointerDown = () => stopAutoplay();
-    emblaApi.on("pointerDown", handlePointerDown);
-
-    return () => {
-      stopAutoplay();
-      emblaApi.off("pointerDown", handlePointerDown);
-    };
-  }, [emblaApi, startAutoplay, stopAutoplay]);
-
   const scrollTo = useCallback(
     (index: number) => {
-      stopAutoplay();
       emblaApi?.scrollTo(index);
-      startAutoplay();
+
     },
-    [emblaApi, startAutoplay, stopAutoplay],
+    [emblaApi],
   );
 
   const scrollPrev = useCallback(() => {
-    stopAutoplay();
     emblaApi?.scrollPrev();
-    startAutoplay();
-  }, [emblaApi, startAutoplay, stopAutoplay]);
+
+  }, [emblaApi]);
 
   const scrollNext = useCallback(() => {
-    stopAutoplay();
     emblaApi?.scrollNext();
-    startAutoplay();
-  }, [emblaApi, startAutoplay, stopAutoplay]);
+
+  }, [emblaApi]);
 
   return (
     <div className="flex flex-col gap-6">
       <div
         className="overflow-hidden"
         ref={emblaRef}
-        onMouseEnter={stopAutoplay}
-        onMouseLeave={startAutoplay}
       >
         <div className="flex gap-4 sm:gap-6">
           {speakers.map((speaker) => (
@@ -162,7 +117,7 @@ export function KeynoteSpeakersCarousel({
             <button
               key={index}
               onClick={() => scrollTo(index)}
-              aria-label={`Go to slide ${index + 1}`}
+              aria-label={t("goTo", { number: index + 1 })}
               className={`h-1.5 rounded-full transition-all duration-300 ${
                 index === selectedIndex ? "w-6 bg-potus" : "w-1.5 bg-white/30"
               }`}
@@ -174,7 +129,7 @@ export function KeynoteSpeakersCarousel({
           <button
             onClick={scrollPrev}
             disabled={!canScrollPrev}
-            aria-label="Previous"
+            aria-label={t("previous")}
             className="w-10 h-10 rounded-full border border-white/30 flex items-center justify-center transition-opacity disabled:opacity-30 hover:bg-white/10"
           >
             <ArrowLeft size={18} />
@@ -182,7 +137,7 @@ export function KeynoteSpeakersCarousel({
           <button
             onClick={scrollNext}
             disabled={!canScrollNext}
-            aria-label="Next"
+            aria-label={t("next")}
             className="w-10 h-10 rounded-full border border-white/30 flex items-center justify-center transition-opacity disabled:opacity-30 hover:bg-white/10"
           >
             <ArrowRight size={18} />

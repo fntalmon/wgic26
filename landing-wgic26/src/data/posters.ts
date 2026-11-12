@@ -3,6 +3,8 @@ export interface Poster {
   title: string;
   authors: string[];
   organisation?: string;
+  // Only verified public material URLs; preserve the existing id.
+  materialUrl?: string;
 }
 
 // Only posters whose classification (Paper vs Poster) has been confirmed by the

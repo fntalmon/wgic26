@@ -36,9 +36,9 @@ const PageHeader: React.FC<PageHeaderProps> = ({
                 )}
                 <div className="flex flex-col sm:flex-row gap-8 lg:gap-0 items-start justify-between w-full">
                     <div className="flex flex-col gap-5 w-full">
-                        <div className="text-4xl lg:text-3xl uppercase text-white w-full">
+                        <h1 className="text-4xl lg:text-3xl uppercase text-white w-full">
                             {title}
-                        </div>
+                        </h1>
                         {showButton && (
                             <div className="flex flex-col gap-1.5">
                                 <Link

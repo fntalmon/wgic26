@@ -1,0 +1,1359 @@
+{
+  "source": "https://networking.barter.es/programapi/sessions.php + session.php",
+  "retrievedAt": "2026-11-12T16:45:40.924Z",
+  "note": "Registered titles and presenters, in the original API language. Moderators are excluded. Presenter names are not a complete list of authors.",
+  "items": [
+    {
+      "id": "38860",
+      "title": "Climate change impacts on urban green infrastructure: A species distribution modeling approach for Parco Le Vallere, Turin, Italy",
+      "presenters": [
+        "Emmanuel Garbolino"
+      ],
+      "organisations": [
+        "Mines Paris PSL - ISIGE"
+      ],
+      "topic": "Climate Resilience",
+      "date": "20261027",
+      "room": "Room 118",
+      "materialUrl": null
+    },
+    {
+      "id": "38867",
+      "title": "Current and perspective role of non-human actors in nature-based solutions (NBS) projects",
+      "presenters": [
+        "Barbara Sowińska-Świerkosz"
+      ],
+      "organisations": [
+        "University of Life Sciences in Lublin"
+      ],
+      "topic": "Health and Well-being",
+      "date": "20261027",
+      "room": "Room 119",
+      "materialUrl": null
+    },
+    {
+      "id": "38889",
+      "title": "Approaches to Communicating Disaster Risk Information Related to Climate Change: Focusing on a Survey in Japan",
+      "presenters": [
+        "Keigo Kamida"
+      ],
+      "organisations": [
+        "National Research Institute for Earth Science and Disaster Resilience"
+      ],
+      "topic": "Technologies – Market – GI/NBS sector – Standards",
+      "date": "20261027",
+      "room": "Green \"Arena\"",
+      "materialUrl": null
+    },
+    {
+      "id": "38861",
+      "title": "Educational Environments as Living Systems: Evaluating Nature-Based Solutions through Bioclimatic, Social and Pedagogical Lenses",
+      "presenters": [
+        "Hugo Enrique Canahua Sosa"
+      ],
+      "organisations": [
+        "Universidad Politécnica de Madrid"
+      ],
+      "topic": "Climate Resilience",
+      "date": "20261027",
+      "room": "Room 118",
+      "materialUrl": null
+    },
+    {
+      "id": "38868",
+      "title": "Ecological building envelopes: thermal comfort and well-being in the ECOLOPES project",
+      "presenters": [
+        "Katia Perini"
+      ],
+      "organisations": [
+        "Università degli Studi di Genova"
+      ],
+      "topic": "Health and Well-being",
+      "date": "20261027",
+      "room": "Room 119",
+      "materialUrl": null
+    },
+    {
+      "id": "38890",
+      "title": "Enhancing the safety of a full-scale constructed wetland for urban water reuse: a data-driven early-warning approach",
+      "presenters": [],
+      "organisations": [],
+      "topic": "Technologies – Market – GI/NBS sector – Standards",
+      "date": "20261027",
+      "room": "Green \"Arena\"",
+      "materialUrl": null
+    },
+    {
+      "id": "38862",
+      "title": "Energy Demand of Buildings With Green Façades: Key Parameters and Their Interactions",
+      "presenters": [
+        "Maria Hartmann"
+      ],
+      "organisations": [
+        "Bauhaus-University Weimar, Department of Building Physics"
+      ],
+      "topic": "Climate Resilience",
+      "date": "20261027",
+      "room": "Room 118",
+      "materialUrl": null
+    },
+    {
+      "id": "38869",
+      "title": "From private yards to urban resilience: Designing micro-scale green infrastructure for healthier indoor environments",
+      "presenters": [
+        "Vali Shishebori"
+      ],
+      "organisations": [
+        "Victoria University"
+      ],
+      "topic": "Health and Well-being",
+      "date": "20261027",
+      "room": "Room 119",
+      "materialUrl": null
+    },
+    {
+      "id": "38896",
+      "title": "Green Curtain Systems: Components and Applications in Retrofit Buildings",
+      "presenters": [
+        "Sini Chen"
+      ],
+      "organisations": [
+        "Universidad Politécnica de Madrid"
+      ],
+      "topic": "Technologies – Market – GI/NBS sector – Standards",
+      "date": "20261027",
+      "room": "Green \"Arena\"",
+      "materialUrl": null
+    },
+    {
+      "id": "38870",
+      "title": "Quality of vegetables in urban horticulture: case study from rooftop garden",
+      "presenters": [
+        "Peteris Lakovskis"
+      ],
+      "organisations": [
+        "Institute of Agricultural Resources and Economics"
+      ],
+      "topic": "Health and Well-being",
+      "date": "20261027",
+      "room": "Room 119",
+      "materialUrl": null
+    },
+    {
+      "id": "38892",
+      "title": "Supporting urban renaturing governance through explainable artificial intelligence: Operationalising Ostrom’s frameworks for decision support",
+      "presenters": [
+        "Sara Romero-Muñoz"
+      ],
+      "organisations": [
+        "Universidad Politécnica de Madrid"
+      ],
+      "topic": "Technologies – Market – GI/NBS sector – Standards",
+      "date": "20261027",
+      "room": "Green \"Arena\"",
+      "materialUrl": null
+    },
+    {
+      "id": "38863",
+      "title": "From parking lot to urban park: microclimate modelling reveals synergistic cooling effects in Antwerp",
+      "presenters": [
+        "Tim Goossens"
+      ],
+      "organisations": [
+        "University of Antwerp"
+      ],
+      "topic": "Climate Resilience",
+      "date": "20261027",
+      "room": "Room 118",
+      "materialUrl": null
+    },
+    {
+      "id": "38882",
+      "title": "The role of green infrastructure in enhancing post-conflict urban resilience: a case study of Beirut",
+      "presenters": [
+        "Marianne Saba Saba"
+      ],
+      "organisations": [
+        "University of Balamand"
+      ],
+      "topic": "Global South",
+      "date": "20261027",
+      "room": "Room 119",
+      "materialUrl": null
+    },
+    {
+      "id": "38893",
+      "title": "A regenerative design approach to green infrastructure",
+      "presenters": [
+        "Warwick Savvas"
+      ],
+      "organisations": [
+        "ASPECT Studios & Australasian Green Infrastructure Network (AGIN)"
+      ],
+      "topic": "Projects - Design",
+      "date": "20261027",
+      "room": "Green \"Arena\"",
+      "materialUrl": null
+    },
+    {
+      "id": "38864",
+      "title": "Green façades in urban development: noise reduction and urban comfort",
+      "presenters": [
+        "Christiaan Bakker"
+      ],
+      "organisations": [
+        "Sempergreen"
+      ],
+      "topic": "Climate Resilience",
+      "date": "20261027",
+      "room": "Room 118",
+      "materialUrl": null
+    },
+    {
+      "id": "38871",
+      "title": "Rethinking Air Quality: Mapping Urban Odours to Assess the Impact of Green Infrastructure on Well-being",
+      "presenters": [
+        "Sarah Nousseir"
+      ],
+      "organisations": [
+        "Science For Change"
+      ],
+      "topic": "Health and Well-being",
+      "date": "20261027",
+      "room": "Room 119",
+      "materialUrl": null
+    },
+    {
+      "id": "38894",
+      "title": "Balneário dos Ingleses: Case study",
+      "presenters": [
+        "Paulo Palha"
+      ],
+      "organisations": [
+        "Neoturf"
+      ],
+      "topic": "Projects - Design",
+      "date": "20261027",
+      "room": "Green \"Arena\"",
+      "materialUrl": null
+    },
+    {
+      "id": "38865",
+      "title": "Holistic review of implementing nature-based solutions into sustainability assessment methods",
+      "presenters": [
+        "Lotte Carron"
+      ],
+      "organisations": [
+        "Uantwerpen"
+      ],
+      "topic": "Climate Resilience",
+      "date": "20261027",
+      "room": "Room 118",
+      "materialUrl": null
+    },
+    {
+      "id": "38872",
+      "title": "Urban green parks as wellness sanctuaries in a Latin-American city",
+      "presenters": [
+        "Diana Helena Uscanga Alvarado"
+      ],
+      "organisations": [
+        "Institute of Ecology"
+      ],
+      "topic": "Health and Well-being",
+      "date": "20261027",
+      "room": "Room 119",
+      "materialUrl": null
+    },
+    {
+      "id": "38951",
+      "title": "Know and Feel the Experience of One of the First Tallest Green Walls and the First Largest Green Wall with IoT System in the World",
+      "presenters": [
+        "Hema Kumar Jaganathan"
+      ],
+      "organisations": [],
+      "topic": "Projects - Design",
+      "date": "20261027",
+      "room": "Green \"Arena\"",
+      "materialUrl": null
+    },
+    {
+      "id": "38866",
+      "title": "Soil respiration and microbe activity on a solar‑integrated green roof",
+      "presenters": [
+        "Kevin Duerfeldt"
+      ],
+      "organisations": [
+        "Colorado State University"
+      ],
+      "topic": "Climate Resilience",
+      "date": "20261027",
+      "room": "Room 118",
+      "materialUrl": null
+    },
+    {
+      "id": "38873",
+      "title": "Urban heat risk indices and health outcomes: Evidence from a sensitivity analysis of hazard–vulnerability weighting in Milan",
+      "presenters": [
+        "Roxana Sala"
+      ],
+      "organisations": [
+        "Politecnico di Milano"
+      ],
+      "topic": "Health and Well-being",
+      "date": "20261027",
+      "room": "Room 119",
+      "materialUrl": null
+    },
+    {
+      "id": "38895",
+      "title": "Installation and maintenance of green façades during heatwaves",
+      "presenters": [
+        "Jan Musil"
+      ],
+      "organisations": [
+        "LIKO-S"
+      ],
+      "topic": "Projects - Design",
+      "date": "20261027",
+      "room": "Green \"Arena\"",
+      "materialUrl": null
+    },
+    {
+      "id": "38853",
+      "title": "Unlocking Nature-Based Solutions through Private Water Replenishment: A New Financing Paradigm",
+      "presenters": [
+        "Yaré Pérez Vera"
+      ],
+      "organisations": [
+        "Veolia"
+      ],
+      "topic": "Strategies – Policies – Funding programs",
+      "date": "20261027",
+      "room": "Plenary Room",
+      "materialUrl": null
+    },
+    {
+      "id": "38874",
+      "title": "Assessing Sustainable Urban Stormwater Management: A Comparative Study of Green Roofs and Detention Basins Strategies in Three US Cities",
+      "presenters": [
+        "Jennifer Bousselot",
+        "Kevin Duerfeldt"
+      ],
+      "organisations": [
+        "Colorado State University"
+      ],
+      "topic": "Water Management",
+      "date": "20261027",
+      "room": "Room 118",
+      "materialUrl": null
+    },
+    {
+      "id": "39381",
+      "title": "A Multi-Indicator Assessment of the Post-Conflict Transformation of Urban Green Infrastructure as a Basis for Sustainable Urban Recovery Planning.",
+      "presenters": [
+        "Oleksandra Strashok"
+      ],
+      "organisations": [
+        "Wroclaw University of Environmental and Life Sciences; National University of Life and Environmental Sciences of Ukraine; Ukrainian Association of Green Infrastructure"
+      ],
+      "topic": "Global South",
+      "date": "20261027",
+      "room": "Room 119",
+      "materialUrl": null
+    },
+    {
+      "id": "38897",
+      "title": "How Nature Can Make Us Healthier and Happier - Biophilic Design Theory and Practice",
+      "presenters": [
+        "Steven Peck"
+      ],
+      "organisations": [
+        "WGIN"
+      ],
+      "topic": "Technologies – Market – GI/NBS sector – Standards",
+      "date": "20261027",
+      "room": "Green \"Arena\"",
+      "materialUrl": null
+    },
+    {
+      "id": "39378",
+      "title": "Hungarian Green Space Certification: A Long-Awaited Tool for Understanding the True Value of Green Spaces",
+      "presenters": [
+        "Szél Benedek"
+      ],
+      "organisations": [
+        "Hungarian Green Space Certification"
+      ],
+      "topic": "Strategies – Policies – Funding programs",
+      "date": "20261027",
+      "room": "Plenary Room",
+      "materialUrl": null
+    },
+    {
+      "id": "38875",
+      "title": "Beyond Land Cover: Landscape Pattern and Surface Runoff in a Rapidly Urbanising Watershed",
+      "presenters": [
+        "Merve Eminel Kutay"
+      ],
+      "organisations": [
+        "Istanbul University - Cerrahpasa"
+      ],
+      "topic": "Water Management",
+      "date": "20261027",
+      "room": "Room 118",
+      "materialUrl": null
+    },
+    {
+      "id": "40009",
+      "title": "Living roof performance in Tāmaki Makaurau Auckland, New Zealand: Evidence and enabling pathways for cooler, greener, more water-resilient cities",
+      "presenters": [
+        "Zoë Avery"
+      ],
+      "organisations": [
+        "Director at The Urbanist / Board Member WGIN"
+      ],
+      "topic": "Global South",
+      "date": "20261027",
+      "room": "Room 119",
+      "materialUrl": null
+    },
+    {
+      "id": "38899",
+      "title": "Understanding the behavior of fire in green roofs",
+      "presenters": [
+        "Roxanne Miller"
+      ],
+      "organisations": [
+        "SOPREMA"
+      ],
+      "topic": "Technologies – Market – GI/NBS sector – Standards",
+      "date": "20261027",
+      "room": "Green \"Arena\"",
+      "materialUrl": null
+    },
+    {
+      "id": "39379",
+      "title": "Challenges to Green Infrastructure in Madrid: A Key Performance Indicator-Nature Based Solution Analysis",
+      "presenters": [
+        "Julián Briz"
+      ],
+      "organisations": [],
+      "topic": "Strategies – Policies – Funding programs",
+      "date": "20261027",
+      "room": "Plenary Room",
+      "materialUrl": null
+    },
+    {
+      "id": "38876",
+      "title": "Combining green roofs and green walls for integrated water management",
+      "presenters": [
+        "Ana Galvao"
+      ],
+      "organisations": [
+        "IST"
+      ],
+      "topic": "Water Management",
+      "date": "20261027",
+      "room": "Room 118",
+      "materialUrl": null
+    },
+    {
+      "id": "38884",
+      "title": "From Equations to Action: Shaping the Green Strategy of Providencia (Chile) through Science and Community",
+      "presenters": [
+        "Goran Krsnik"
+      ],
+      "organisations": [
+        "Universitat de Lleida / CTFC"
+      ],
+      "topic": "Global South",
+      "date": "20261027",
+      "room": "Room 119",
+      "materialUrl": null
+    },
+    {
+      "id": "38900",
+      "title": "BIG4LIFE. Building-Integrated Greenery (BIG): Collaborative xeriscaping-based maintenance and monitoring in Mediterranean cities",
+      "presenters": [
+        "Laura Herrera"
+      ],
+      "organisations": [
+        "Udl"
+      ],
+      "topic": "Technologies – Market – GI/NBS sector – Standards",
+      "date": "20261027",
+      "room": "Green \"Arena\"",
+      "materialUrl": null
+    },
+    {
+      "id": "39758",
+      "title": "Testing the new european bauhaus indicators: beautiful, sustainable and inclusive green roofs",
+      "presenters": [
+        "Giulia Mazzuco"
+      ],
+      "organisations": [
+        "University of Genoa"
+      ],
+      "topic": "Strategies – Policies – Funding programs",
+      "date": "20261027",
+      "room": "Plenary Room",
+      "materialUrl": null
+    },
+    {
+      "id": "38877",
+      "title": "Getting developers to fall in love with green roofs",
+      "presenters": [
+        "Oscar Warmerdam Warmerdam"
+      ],
+      "organisations": [
+        "Sempergreen USA"
+      ],
+      "topic": "Water Management",
+      "date": "20261027",
+      "room": "Room 118",
+      "materialUrl": null
+    },
+    {
+      "id": "39963",
+      "title": "Rooftop Green Infrastructure in Portugal: Governance Challenges and Policy Insights from Spain",
+      "presenters": [
+        "Ilaria Geddes"
+      ],
+      "organisations": [
+        "University of Cyprus"
+      ],
+      "topic": "World Green Infrastructure Congress 2026",
+      "date": "20261027",
+      "room": "Plenary Room",
+      "materialUrl": null
+    },
+    {
+      "id": "38878",
+      "title": "Governance of nature-based solutions for urban stormwater management: Comparative insights across city scales in Europe",
+      "presenters": [
+        "Monserrat Budding-Polo Ballinas"
+      ],
+      "organisations": [
+        "Amsterdam University of Applied Sciences"
+      ],
+      "topic": "Water Management",
+      "date": "20261027",
+      "room": "Room 118",
+      "materialUrl": null
+    },
+    {
+      "id": "38885",
+      "title": "Global minds, local roots: Lessons from a cross-continental workshop on equitable green infrastructure",
+      "presenters": [
+        "Bert Belmans"
+      ],
+      "organisations": [
+        "WGIN - Chapter of Emerging Professionals"
+      ],
+      "topic": "Global South",
+      "date": "20261027",
+      "room": "Room 119",
+      "materialUrl": null
+    },
+    {
+      "id": "38901",
+      "title": "Green roof in Nordic climatic zones",
+      "presenters": [
+        "Roxanne Miller"
+      ],
+      "organisations": [
+        "SOPREMA"
+      ],
+      "topic": "Projects - Design",
+      "date": "20261027",
+      "room": "Green \"Arena\"",
+      "materialUrl": null
+    },
+    {
+      "id": "38855",
+      "title": "Reading peripheral landscapes through river-based green infrastructure: A comparative study",
+      "presenters": [
+        "Xenia Abramovich"
+      ],
+      "organisations": [
+        "Aalto University"
+      ],
+      "topic": "Strategies – Policies – Funding programs",
+      "date": "20261027",
+      "room": "Plenary Room",
+      "materialUrl": null
+    },
+    {
+      "id": "38879",
+      "title": "Green roof water retention performance: A cross-climate study in Brazil and Germany",
+      "presenters": [
+        "Francesca Mosca"
+      ],
+      "organisations": [
+        "Department Architecture and Design - UNIGE"
+      ],
+      "topic": "Water Management",
+      "date": "20261027",
+      "room": "Room 118",
+      "materialUrl": null
+    },
+    {
+      "id": "38886",
+      "title": "Landscape as infrastructure: delivering multi-scale green infrastructure in the global south",
+      "presenters": [
+        "Luisa Rodríguez-Gimeno Wiggin",
+        "Arturo Fernández Villalba"
+      ],
+      "organisations": [
+        "Arup",
+        "Ove Arup & Partners"
+      ],
+      "topic": "Global South",
+      "date": "20261027",
+      "room": "Room 119",
+      "materialUrl": null
+    },
+    {
+      "id": "38902",
+      "title": "High-performance bioreceptive concrete for vertical greening: concept and design",
+      "presenters": [
+        "Ronaldas Jakubovskis"
+      ],
+      "organisations": [
+        "Vilnius Gediminas Technical University"
+      ],
+      "topic": "Projects - Design",
+      "date": "20261027",
+      "room": "Green \"Arena\"",
+      "materialUrl": null
+    },
+    {
+      "id": "38856",
+      "title": "Retrofitting Vegetated Canopy Structures for Climate-Responsive Street Shading: The Vienna Climate Canopy (Wiener Klima Himmel) Case Study",
+      "presenters": [
+        "Max Poiss"
+      ],
+      "organisations": [
+        "BOKU University"
+      ],
+      "topic": "Strategies – Policies – Funding programs",
+      "date": "20261027",
+      "room": "Plenary Room",
+      "materialUrl": null
+    },
+    {
+      "id": "38880",
+      "title": "Hearing the Signals, Closing the Feedback Loops: Needs-Based, Automated Irrigation and Fleet-Scale Monitoring as the Precondition for Green Infrastructure to Deliver the Full Range of Benefits Cities Now Need from It",
+      "presenters": [
+        "Jared Lawlor"
+      ],
+      "organisations": [
+        "Cloud Grow"
+      ],
+      "topic": "Water Management",
+      "date": "20261027",
+      "room": "Room 118",
+      "materialUrl": null
+    },
+    {
+      "id": "38887",
+      "title": "Quantifying the environmental benefits of a biosolar green roof in Australia’s newest city in 100 years",
+      "presenters": [
+        "Ralph Fares"
+      ],
+      "organisations": [
+        "University of Technology Sydney"
+      ],
+      "topic": "Global South",
+      "date": "20261027",
+      "room": "Room 119",
+      "materialUrl": null
+    },
+    {
+      "id": "38903",
+      "title": "How can rooftop-based water management achieve multi-functional and zero-discharge urban design?",
+      "presenters": [
+        "Maxence Brutin"
+      ],
+      "organisations": [
+        "LE PRIEURÉ"
+      ],
+      "topic": "Projects - Design",
+      "date": "20261027",
+      "room": "Green \"Arena\"",
+      "materialUrl": null
+    },
+    {
+      "id": "38857",
+      "title": "Towards an Integrated Environmental - Socio-Economic Assessment Methodology for Rooftop Mitigation Strategies (RMS) - \"An Interactive Behavioural Game Theory and Gamified System Dynamics Experiment\"",
+      "presenters": [
+        "Ferre Maes"
+      ],
+      "organisations": [
+        "Vrije Universiteit Brussel"
+      ],
+      "topic": "Strategies – Policies – Funding programs",
+      "date": "20261027",
+      "room": "Plenary Room",
+      "materialUrl": null
+    },
+    {
+      "id": "39759",
+      "title": "2026 Top 10 list of hot trends in living green architecture: Biophilia and how nature makes us happier",
+      "presenters": [
+        "Linda Velazquez"
+      ],
+      "organisations": [
+        "Greenroofs.com"
+      ],
+      "topic": "Projects - Design",
+      "date": "20261027",
+      "room": "Green \"Arena\"",
+      "materialUrl": null
+    },
+    {
+      "id": "38904",
+      "title": "Constructed wetlands emerge as the preferred nature-based solution for water reuse an international stakeholder assessment",
+      "presenters": [
+        "Morgana González del Palacio"
+      ],
+      "organisations": [
+        "Universidad Politécnica de Cataluña · Barcelona Tech - UPC"
+      ],
+      "topic": "Participatory Planning and Governance",
+      "date": "20261028",
+      "room": "Plenary Room",
+      "materialUrl": null
+    },
+    {
+      "id": "38915",
+      "title": "Maximising climate change adaptation, mitigation, and biodiversity support for green building envelopes: a computational pipeline",
+      "presenters": [
+        "Francesca Mosca"
+      ],
+      "organisations": [
+        "Department Architecture and Design - UNIGE"
+      ],
+      "topic": "Climate Resilience",
+      "date": "20261028",
+      "room": "Room 118",
+      "materialUrl": null
+    },
+    {
+      "id": "38931",
+      "title": "Why Should Birds Sing at Your Hospital? The Case for GI/NBS at Health Facilities",
+      "presenters": [
+        "David Vernon Brasfield"
+      ],
+      "organisations": [
+        "World Green Infrastructure Network WGIN"
+      ],
+      "topic": "Health and Well-being",
+      "date": "20261028",
+      "room": "Room 119",
+      "materialUrl": null
+    },
+    {
+      "id": "38939",
+      "title": "Integration of solar and green roofs: unlocking multifunctional roofscapes",
+      "presenters": [
+        "Trygve Mongstad"
+      ],
+      "organisations": [
+        "Over Easy Solar"
+      ],
+      "topic": "Technologies – Market – GI/NBS sector – Standards",
+      "date": "20261028",
+      "room": "Green \"Arena\"",
+      "materialUrl": null
+    },
+    {
+      "id": "38905",
+      "title": "Green infrastructure as social infrastructure: the case of the La Concepción neighborhood in Cartagena from a NEB perspective",
+      "presenters": [
+        "Carlos Egio Rubio"
+      ],
+      "organisations": [
+        "EuroVértice"
+      ],
+      "topic": "Participatory Planning and Governance",
+      "date": "20261028",
+      "room": "Plenary Room",
+      "materialUrl": null
+    },
+    {
+      "id": "38917",
+      "title": "HEDWIG multi-site analysis: Evaluation of established facade greening in Vienna based on the Bioshading Coefficient and Physiological Equivalent Temperature",
+      "presenters": [
+        "Rosemarie Stangl"
+      ],
+      "organisations": [
+        "BOKU University"
+      ],
+      "topic": "Climate Resilience",
+      "date": "20261028",
+      "room": "Room 118",
+      "materialUrl": null
+    },
+    {
+      "id": "38932",
+      "title": "Immersive therapeutic gardens for patients, families and caregivers across different clinical units at hospital universitario 12 de octubre, Madrid",
+      "presenters": [
+        "Rocio Varela de Seijas Sapia"
+      ],
+      "organisations": [
+        "VASEarquitectos"
+      ],
+      "topic": "Health and Well-being",
+      "date": "20261028",
+      "room": "Room 119",
+      "materialUrl": null
+    },
+    {
+      "id": "38940",
+      "title": "Measureable and calculable performance of building greenery - Results from the research project MARGRET",
+      "presenters": [
+        "Elisabeth Leitner"
+      ],
+      "organisations": [
+        "GRÜNSTATTGRAU Forschungs- und Innovations-GmbH"
+      ],
+      "topic": "Technologies – Market – GI/NBS sector – Standards",
+      "date": "20261028",
+      "room": "Green \"Arena\"",
+      "materialUrl": null
+    },
+    {
+      "id": "40008",
+      "title": "Green Illusion vs. Real Strategy: Rethinking Building Greening Through Early Design Decisions.",
+      "presenters": [
+        "Marta Weber-Siwirska"
+      ],
+      "organisations": [
+        "Wroclaw University of Environmental and Life Sciences / WGIN"
+      ],
+      "topic": "World Green Infrastructure Congress 2026",
+      "date": "20261028",
+      "room": "Plenary Room",
+      "materialUrl": null
+    },
+    {
+      "id": "38918",
+      "title": "Modular retrofit vertical greening systems for dense urban districts: vegetation design strategies from the Meidlinger L Demo project",
+      "presenters": [
+        "Anna Katharina Briefer"
+      ],
+      "organisations": [
+        "Institute of Soil Bioengineering and Landscape Construction (IBLB), BOKU University"
+      ],
+      "topic": "Climate Resilience",
+      "date": "20261028",
+      "room": "Room 118",
+      "materialUrl": null
+    },
+    {
+      "id": "39765",
+      "title": "The City as a Living System. Rethinking Green Infrastructure for People, Nature and Place",
+      "presenters": [
+        "Damian Tang"
+      ],
+      "organisations": [
+        "URDX"
+      ],
+      "topic": "Health and Well-being",
+      "date": "20261028",
+      "room": "Room 119",
+      "materialUrl": null
+    },
+    {
+      "id": "38941",
+      "title": "Scale-dependent reversal of drainage-layer performance in extensive green roofs: Evidence from bio-based fibre water-retention systems",
+      "presenters": [
+        "Ningning Wang"
+      ],
+      "organisations": [
+        "Technical University of Munich"
+      ],
+      "topic": "Technologies – Market – GI/NBS sector – Standards",
+      "date": "20261028",
+      "room": "Green \"Arena\"",
+      "materialUrl": null
+    },
+    {
+      "id": "38906",
+      "title": "Landscape architecture students learn green-blue rainwater management",
+      "presenters": [
+        "Ulrike Pitha"
+      ],
+      "organisations": [
+        "BOKU University, Department of Landscape, Water and Infrastructure, Institute of Soil-Bioengineering and Landscape Construction"
+      ],
+      "topic": "Participatory Planning and Governance",
+      "date": "20261028",
+      "room": "Plenary Room",
+      "materialUrl": null
+    },
+    {
+      "id": "38919",
+      "title": "Potential of permeable asphalt as climate-active road pavements in urban climate adaptation",
+      "presenters": [
+        "Loba Sagnol"
+      ],
+      "organisations": [
+        "BWIM, Karlsruhe University of Applied Sciences"
+      ],
+      "topic": "Climate Resilience",
+      "date": "20261028",
+      "room": "Room 118",
+      "materialUrl": null
+    },
+    {
+      "id": "39766",
+      "title": "Living biofiltration systems for industrial emissions abatement: performance of a vertical vegetated biofilter in odour and particulate matter case studies",
+      "presenters": [
+        "Gustavo Zamorano Pérez"
+      ],
+      "organisations": [
+        "Filtrovivo"
+      ],
+      "topic": "Health and Well-being",
+      "date": "20261028",
+      "room": "Room 119",
+      "materialUrl": null
+    },
+    {
+      "id": "39382",
+      "title": "TopSec project: Circularity and Innovation. Greening the city from the Rooftops",
+      "presenters": [
+        "Cati Montserrat Martí"
+      ],
+      "organisations": [
+        "The Metropolitan Area of Barcelona (AMB)"
+      ],
+      "topic": "TOPSEC Project",
+      "date": "20261028",
+      "room": "Plenary Room",
+      "materialUrl": null
+    },
+    {
+      "id": "38921",
+      "title": "Roofscapes Reimagined: Food, Flowers, and Power for Resilient Cities",
+      "presenters": [
+        "Jennifer Bousselot"
+      ],
+      "organisations": [
+        "Colorado State University"
+      ],
+      "topic": "Climate Resilience",
+      "date": "20261028",
+      "room": "Room 118",
+      "materialUrl": null
+    },
+    {
+      "id": "38943",
+      "title": "Innovative green infrastructure designs optimizing air, climate, and water pollution mitigation",
+      "presenters": [
+        "Richard Baldauf"
+      ],
+      "organisations": [
+        "Eastern Research Group"
+      ],
+      "topic": "Projects - Design",
+      "date": "20261028",
+      "room": "Green \"Arena\"",
+      "materialUrl": null
+    },
+    {
+      "id": "38898",
+      "title": "From participation to collective action: a strategic multi-stakeholder process towards a decarbonised society in the TopSec project",
+      "presenters": [
+        "Joana Calsamiglia"
+      ],
+      "organisations": [
+        "Biologist and expert in participation and community action"
+      ],
+      "topic": "TOPSEC Project",
+      "date": "20261028",
+      "room": "Plenary Room",
+      "materialUrl": null
+    },
+    {
+      "id": "38922",
+      "title": "Living walls as multifunctional urban infrastructure: linking plant traits, aerodynamics, and environmental performance",
+      "presenters": [
+        "Siegfried Denys Denys"
+      ],
+      "organisations": [
+        "University of Antwerp"
+      ],
+      "topic": "Climate Resilience",
+      "date": "20261028",
+      "room": "Room 118",
+      "materialUrl": null
+    },
+    {
+      "id": "38934",
+      "title": "How Much Can Urban Green Infrastructure Reduce CO₂ levels? A Case Study of the Metropolitan Area of Barcelona",
+      "presenters": [
+        "Qing Luo"
+      ],
+      "organisations": [
+        "Institute of Environmental Science and Technology (ICTA), Universitat Autònoma de Barcelona(UAB)"
+      ],
+      "topic": "Green Space Management",
+      "date": "20261028",
+      "room": "Room 119",
+      "materialUrl": null
+    },
+    {
+      "id": "38944",
+      "title": "Open grounds, closed loops: holistic approaches for the future of sustainable landscape construction techniques",
+      "presenters": [
+        "Bernhard Scharf"
+      ],
+      "organisations": [
+        "BOKU University"
+      ],
+      "topic": "Projects - Design",
+      "date": "20261028",
+      "room": "Green \"Arena\"",
+      "materialUrl": null
+    },
+    {
+      "id": "39913",
+      "title": "Hydrothermal Carbonization of urban organic waste and its impact on sustainability and circular economy",
+      "presenters": [
+        "Maria Luisa Hernández"
+      ],
+      "organisations": [
+        "Ingelia"
+      ],
+      "topic": "TOPSEC Project",
+      "date": "20261028",
+      "room": "Plenary Room",
+      "materialUrl": null
+    },
+    {
+      "id": "38923",
+      "title": "Restoration of the Manzanares–Gavia–Bulera River Ecosystem. Green and Blue Infrastructure Bosque Metropolitano of Madrid",
+      "presenters": [
+        "Raquel Bravo Rubio"
+      ],
+      "organisations": [
+        "Ayuntamiento de Madrid"
+      ],
+      "topic": "Climate Resilience",
+      "date": "20261028",
+      "room": "Room 118",
+      "materialUrl": null
+    },
+    {
+      "id": "38935",
+      "title": "Rooftop Agrivoltaics: Evaluating leafy green production under opaque and semi-transparent photovoltaic modules in a semi-arid climate",
+      "presenters": [
+        "Armando Villa-Ignacio"
+      ],
+      "organisations": [
+        "Colorado State University"
+      ],
+      "topic": "Green Space Management",
+      "date": "20261028",
+      "room": "Room 119",
+      "materialUrl": null
+    },
+    {
+      "id": "38945",
+      "title": "TOPSEC. Green roof substrates made from wood and waste residues: development of plants",
+      "presenters": [
+        "Georgio Farah"
+      ],
+      "organisations": [
+        "Innovative Technologies for Sustainability (IT4S)"
+      ],
+      "topic": "TOPSEC Project",
+      "date": "20261028",
+      "room": "Plenary Room",
+      "materialUrl": null
+    },
+    {
+      "id": "38946",
+      "title": "The BARTLETT – an urban oasis. Development of a multifunctional element for shading, recreation, rainwater use and energy production",
+      "presenters": [
+        "Silja Tillner"
+      ],
+      "organisations": [
+        "Architects Tillner & Willinger"
+      ],
+      "topic": "Projects - Design",
+      "date": "20261028",
+      "room": "Green \"Arena\"",
+      "materialUrl": null
+    },
+    {
+      "id": "38926",
+      "title": "Engineering the root zone to cut irrigation demand in arid urban landscapes: a Dubai field validation of mineral fiber growing media and implications for drought-resilient green roofs in Europe",
+      "presenters": [
+        "Markus Elsperger"
+      ],
+      "organisations": [
+        "Knauf Insulation"
+      ],
+      "topic": "Water Management",
+      "date": "20261028",
+      "room": "Room 118",
+      "materialUrl": null
+    },
+    {
+      "id": "38936",
+      "title": "Green roofs and green walls as nature-based solutions for urban biodiversity: evidence and citizen engagement from the GALLERY project",
+      "presenters": [
+        "Cristina Matos Silva"
+      ],
+      "organisations": [
+        "CERIS, Instituto Superior Técnico, University of Lisbon"
+      ],
+      "topic": "Biodiversity",
+      "date": "20261028",
+      "room": "Room 119",
+      "materialUrl": null
+    },
+    {
+      "id": "38909",
+      "title": "Hempcrete and indoor air quality: A field and laboratory assessment of particulate matter, carbon dioxide and volatile organic compounds",
+      "presenters": [
+        "Gabrielle Duani"
+      ],
+      "organisations": [
+        "Plants and Environmental Quality Research Group - Univeristy of Technology Sydney"
+      ],
+      "topic": "Air Quality",
+      "date": "20261028",
+      "room": "Plenary Room",
+      "materialUrl": null
+    },
+    {
+      "id": "38925",
+      "title": "Integrated Field Assessment of Hydrological and Water Quality Performance in Full-Scale Bioretention System",
+      "presenters": [
+        "Alejandra Cruz"
+      ],
+      "organisations": [
+        "Department of Geosciences, IDAEA-CSIC"
+      ],
+      "topic": "Water Management",
+      "date": "20261028",
+      "room": "Room 118",
+      "materialUrl": null
+    },
+    {
+      "id": "38937",
+      "title": "Hybridization as a mean to increase resilience of native plants to green roofs: The case of Greek Sages",
+      "presenters": [
+        "Aikaterini Martini"
+      ],
+      "organisations": [
+        "Hellenic Mediterranean University"
+      ],
+      "topic": "Biodiversity",
+      "date": "20261028",
+      "room": "Room 119",
+      "materialUrl": null
+    },
+    {
+      "id": "39388",
+      "title": "Adaptación de los sistemas de cubiertas verdes a las condiciones climáticas mediterráneas: eficiencia hídrica, gestión del sustrato y selección de vegetación para promover la biodiversidad",
+      "presenters": [
+        "Elisabeth Contreras Quesada"
+      ],
+      "organisations": [
+        "Zinco Cubiertas Ecológicas"
+      ],
+      "topic": "Technologies – Market – GI/NBS sector – Standards",
+      "date": "20261028",
+      "room": "Green \"Arena\"",
+      "materialUrl": null
+    },
+    {
+      "id": "38910",
+      "title": "In-park emissions matter: Vegetation-driven dispersion and exposure in an urban park",
+      "presenters": [
+        "Marjan Demuynck"
+      ],
+      "organisations": [
+        "University of Antwerp"
+      ],
+      "topic": "Air Quality",
+      "date": "20261028",
+      "room": "Plenary Room",
+      "materialUrl": null
+    },
+    {
+      "id": "38938",
+      "title": "Scaling Green Infrastructure for Biodiversity Conservation through Multi-scale Ecological Security Patterns",
+      "presenters": [
+        "Yiran Wang"
+      ],
+      "organisations": [
+        "Zhejiang University"
+      ],
+      "topic": "Biodiversity",
+      "date": "20261028",
+      "room": "Room 119",
+      "materialUrl": null
+    },
+    {
+      "id": "39386",
+      "title": "BIG4LIFE- Thermal performance of a refurbished green roof in a public building under Mediterranean climatic conditions",
+      "presenters": [
+        "Julià Coma"
+      ],
+      "organisations": [],
+      "topic": "Technologies – Market – GI/NBS sector – Standards",
+      "date": "20261028",
+      "room": "Green \"Arena\"",
+      "materialUrl": null
+    },
+    {
+      "id": "39383",
+      "title": "A new Sponge City Green roof incentive programme in Germany – Results of a research Project funded by the Federal Environmental Agency",
+      "presenters": [
+        "Manfred Kohler"
+      ],
+      "organisations": [
+        "Hochschule Neubrandenburg"
+      ],
+      "topic": "Water Management",
+      "date": "20261028",
+      "room": "Room 118",
+      "materialUrl": null
+    },
+    {
+      "id": "38913",
+      "title": "Street Trees in Mixed Use Transit Corridors: Segment Level Greenery Assessment and Environmental Benefits in Lucknow, India",
+      "presenters": [
+        "Manika Goel"
+      ],
+      "organisations": [
+        "School of Planning and Architecture, New Delhi"
+      ],
+      "topic": "Air Quality",
+      "date": "20261028",
+      "room": "Plenary Room",
+      "materialUrl": null
+    },
+    {
+      "id": "38927",
+      "title": "Greening solutions for industrialised deep retrofit",
+      "presenters": [
+        "Elisabeth Leitner"
+      ],
+      "organisations": [
+        "GRÜNSTATTGRAU Forschungs- und Innovations-GmbH"
+      ],
+      "topic": "Execution – Maintenance",
+      "date": "20261028",
+      "room": "Room 118",
+      "materialUrl": null
+    },
+    {
+      "id": "38948",
+      "title": "The Mile High Performance: The Impact of Green Infrastructure in Colorado's Semi-arid Climate",
+      "presenters": [
+        "Jennifer Bousselot"
+      ],
+      "organisations": [
+        "Colorado State University"
+      ],
+      "topic": "Projects - Design",
+      "date": "20261028",
+      "room": "Green \"Arena\"",
+      "materialUrl": null
+    },
+    {
+      "id": "39384",
+      "title": "Active Green Walls and Indoor Negative Air Ions: A New Perspective on Indoor Environmental Quality",
+      "presenters": [
+        "Luowen Lyu Lyu"
+      ],
+      "organisations": [
+        "Plants and Environmental Quality Research Group, School of Civil and Environmental Engineering, University of Technology Sydney, Australia"
+      ],
+      "topic": "Air Quality",
+      "date": "20261028",
+      "room": "Plenary Room",
+      "materialUrl": null
+    },
+    {
+      "id": "38928",
+      "title": "Modelling the standard evapotranspiration of green walls ET0GW – process-based, validated, accurate",
+      "presenters": [
+        "Thomas Nehls"
+      ],
+      "organisations": [
+        "Institute of Ecology, Technische Universitaet Berlin"
+      ],
+      "topic": "Execution – Maintenance",
+      "date": "20261028",
+      "room": "Room 118",
+      "materialUrl": null
+    },
+    {
+      "id": "38949",
+      "title": "Integrating wind turbine blade waste into cementitious materials",
+      "presenters": [
+        "Tao Liu"
+      ],
+      "organisations": [
+        "Technical University of Denmark"
+      ],
+      "topic": "Projects - Design",
+      "date": "20261028",
+      "room": "Green \"Arena\"",
+      "materialUrl": null
+    },
+    {
+      "id": "38929",
+      "title": "Seamless roofscapes: Integrating Mediterranean hotel roof gardens into coastal landscapes – case study",
+      "presenters": [
+        "Natasa Tiska"
+      ],
+      "organisations": [
+        "DIONAEA-GARDENS"
+      ],
+      "topic": "Execution – Maintenance",
+      "date": "20261028",
+      "room": "Room 118",
+      "materialUrl": null
+    },
+    {
+      "id": "39389",
+      "title": "Madrid green infrastructure evolution: challenges and opportunities (green guide)",
+      "presenters": [
+        "Isabel de Felipe Boente",
+        "Julián Briz"
+      ],
+      "organisations": [
+        "PRONATUR"
+      ],
+      "topic": "Projects - Design",
+      "date": "20261028",
+      "room": "Green \"Arena\"",
+      "materialUrl": null
+    },
+    {
+      "id": "38930",
+      "title": "Life cycle assessment of green infrastructure: A roadmap for vertical greening systems",
+      "presenters": [
+        "Anna Katharina Briefer"
+      ],
+      "organisations": [
+        "Institute of Soil Bioengineering and Landscape Construction (IBLB), BOKU University"
+      ],
+      "topic": "Execution – Maintenance",
+      "date": "20261028",
+      "room": "Room 118",
+      "materialUrl": null
+    }
+  ]
+}

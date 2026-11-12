@@ -4,10 +4,8 @@ import { Fragment } from "react";
 import PageHeader from "@/components/PageHeader";
 import { SponsorCard } from "@/components/SponsorCard";
 import { SupportersCarousel } from "@/components/SupportersCarousel";
-import { AnimatedCounter } from "@/components/AnimatedCounter";
 import { sponsorTiers } from "@/data/sponsors";
 import { supporters } from "@/data/supporters";
-import { congressSummary } from "@/data/congress-summary";
 import { getTranslations } from "next-intl/server";
 import {
   Award,
@@ -84,10 +82,6 @@ const Sponsors = async () => {
             <div className="flex items-center gap-4">
               <HeartHandshake className="text-potus" size={36} />
               <div>
-                <AnimatedCounter
-                  value={congressSummary.institutionsAndSponsors}
-                  className="text-3xl font-bold text-white"
-                />
                 <div className="text-white/60 text-sm">{t("statsLabel")}</div>
               </div>
             </div>

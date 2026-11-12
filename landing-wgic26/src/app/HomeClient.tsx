@@ -61,66 +61,20 @@ export default function HomeClient() {
 
   return (
     <div>
-      <section className="flex flex-col gap-0 px-0 pt-4 md:pt-6 lg:pt-8">
-        <HomeBannerSlider
-          slides={[
-            {
-              desktop: "/img/banners/congress-en-desktop.webp",
-              mobile: "/img/banners/congress-en-mobile.webp",
-              alt: t("slide1Title"),
-              title: t("slide1Title"),
-              subtitle: t("slide1Subtitle"),
-              cta: t("slide3Cta"),
-              href: "/program/congress",
-            },
-            {
-              desktop: "/img/banners/banner-impact-desktop.jpg",
-              mobile: "/img/banners/banner-impact-mobile.jpg",
-              alt: t("slide2Title"),
-              title: t("slide2Title"),
-              subtitle: t("slide2Subtitle"),
-              cta: t("slide2Cta"),
-              href: "/program/topics",
-            },
-            {
-              desktop: "/img/banners/banner-programme-desktop.jpg",
-              mobile: "/img/banners/banner-programme-mobile.jpg",
-              alt: t("slide3Title"),
-              title: t("slide3Title"),
-              subtitle: t("slide3Subtitle"),
-              cta: t("slide3Cta"),
-              href: "/program/congress",
-            },
-            {
-              desktop: "/img/banners/banner-visits-desktop.jpg",
-              mobile: "/img/banners/banner-visits-mobile.jpg",
-              alt: t("slide4Title"),
-              title: t("slide4Title"),
-              subtitle: t("slide4Subtitle"),
-              cta: t("slide4Cta"),
-              href: "/program/workshops",
-            },
-          ]}
-        />
-      </section>
-
-      <section className="flex flex-col gap-4 mt-8 text-center py-6">
-        <h1 className="uppercase font-normal text-3xl md:text-5xl">{t("closingTitle")}</h1>
-        <p className="text-white/80 max-w-4xl mx-auto">{t("closingText")}</p>
-      </section>
-
-      {/* Bloque editorial: de proyecto piloto a política urbana */}
-      <section className="flex flex-col gap-6 mt-8">
-        <div className="bg-cactus rounded-2xl p-6 sm:p-10 lg:p-14 flex flex-col gap-6 max-w-none">
-          <h2 className="uppercase text-2xl sm:text-3xl md:text-4xl lg:text-5xl leading-tight max-w-5xl">
-            {t("introBlockTitle")}
-          </h2>
-          <p className="text-white/80 text-sm sm:text-base md:text-lg max-w-4xl">
-            {t("introBlockP1")}
-          </p>
-          <p className="text-white/80 text-sm sm:text-base md:text-lg max-w-4xl">
-            {t("introBlockP2")}
-          </p>
+      <section className="flex flex-col gap-8 px-0 pt-4 md:pt-6 lg:pt-8">
+        <HomeBannerSlider slides={[
+          { desktop: "/img/archive/opening.jpg", mobile: "/img/archive/opening.jpg", alt: t("archivePhoto1"), title: t("slide1Title"), subtitle: t("slide1Subtitle"), cta: t("explorePapers"), href: "/program/oral-presentations" },
+          { desktop: "/img/archive/workshop.jpg", mobile: "/img/archive/workshop.jpg", alt: t("archivePhoto2"), title: t("slide2Title"), subtitle: t("slide2Subtitle"), cta: t("explorePosters"), href: "/program/posters" },
+          { desktop: "/img/archive/exhibition.jpg", mobile: "/img/archive/exhibition.jpg", alt: t("archivePhoto3"), title: t("slide3Title"), subtitle: t("slide3Subtitle"), cta: t("explorePublications"), href: "/program/special-issues" },
+        ]} />
+        <div className="flex flex-col gap-5 px-6 text-center items-center">
+          <h1 className="uppercase font-normal text-3xl md:text-5xl">{t("archiveTitle")}</h1>
+          <p className="text-white/80 max-w-4xl">{t("archiveIntro")}</p>
+          <p className="text-white/70 max-w-4xl">{t("closingText")}</p>
+          <div className="flex flex-col sm:flex-row gap-4">
+            <Button asChild size="lg"><Link href="/program/oral-presentations">{t("explorePapers")}</Link></Button>
+            <Button asChild variant="secondary" size="lg"><Link href="/program/posters">{t("explorePosters")}</Link></Button>
+          </div>
         </div>
       </section>
 
@@ -147,11 +101,11 @@ export default function HomeClient() {
           />
 
           <div className="flex flex-col sm:flex-row gap-4 self-start">
-            <Link href="/program/speakers">
-              <Button variant="default" size="lg">
+            <Button asChild variant="default" size="lg">
+              <Link href="/program/speakers">
                 {t("seeAllSpeakers")}
-              </Button>
-            </Link>
+              </Link>
+            </Button>
           </div>
         </div>
       </section>

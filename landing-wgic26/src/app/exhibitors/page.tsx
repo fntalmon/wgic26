@@ -1,11 +1,5 @@
-import { getArchiveMetadata } from "@/lib/archive-metadata";
-import type { Metadata } from "next";
-import Sponsors from "../sponsors/page";
+import { permanentRedirect } from "next/navigation";
 
-export function generateMetadata(): Promise<Metadata> {
-  return getArchiveMetadata("sponsorsPage");
-}
-
-export default function Exhibitors() {
-  return <Sponsors />;
+export default function RetiredPage() {
+  permanentRedirect("/sponsors");
 }

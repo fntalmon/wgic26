@@ -1,0 +1,9 @@
+[
+{"type":"header","version":"5.0.4","comment":"Export to JSON plugin for PHPMyAdmin"},
+{"type":"database","name":"infopp_pablo"},
+{"type":"table","name":"pedidos","database":"infopp_pablo","data":
+[
+{"id":"200000094","estadoBackendID":"25","destinatario":"0","fhm_creacion":"2026-11-04 10:37:28","json_extradata":"{\"attribution\":{\"source\":\"(direct)\",\"medium\":\"(none)\",\"channel_group\":\"Direct\"},\"zona_id\":22}"}
+]
+}
+]

@@ -47,9 +47,11 @@ function SheetContent({
   className,
   children,
   side = "right",
+  closeLabel = "Close",
   ...props
 }: React.ComponentProps<typeof SheetPrimitive.Content> & {
   side?: "top" | "right" | "bottom" | "left"
+  closeLabel?: string
 }) {
   return (
     <SheetPortal>
@@ -71,11 +73,13 @@ function SheetContent({
         {...props}
       >
         {children}
-        <SheetPrimitive.Close className="data-[state=open]:bg-secondary absolute top-8 right-8">
-          <Button variant="secondary" size={"icon"}>
-            <X />
-          </Button>
-        </SheetPrimitive.Close>
+        <div className="absolute top-8 right-8">
+          <SheetPrimitive.Close asChild>
+            <Button variant="secondary" size="icon" aria-label={closeLabel}>
+              <X aria-hidden />
+            </Button>
+          </SheetPrimitive.Close>
+        </div>
       </SheetPrimitive.Content>
     </SheetPortal>
   )

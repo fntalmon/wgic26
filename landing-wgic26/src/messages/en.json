@@ -38,7 +38,11 @@
     "fullProgramme": "Program",
     "news": "News",
     "posters": "Posters",
-    "oralPresentations": "Oral presentations"
+    "oralPresentations": "Oral presentations",
+    "papersPosters": "Papers & posters",
+    "sponsorsPartners": "Sponsors & Partners",
+    "home": "Home",
+    "closeMenu": "Close menu"
   },
   "countdown": {
     "startingIn": "Starting in:"
@@ -73,7 +77,7 @@
     "viewAllSponsors": "View all sponsors",
     "organizedBy": "Organized by",
     "newsletterTitle": "Stay in the loop",
-    "newsletterSubtitle": "Program updates, keynote announcements and registration deadlines, straight to your inbox.",
+    "newsletterSubtitle": "Receive news about the WGIC26 archive and its publications.",
     "newsletterEmailPlaceholder": "Email address",
     "newsletterFirstNamePlaceholder": "First name",
     "newsletterLastNamePlaceholder": "Last name",
@@ -147,7 +151,7 @@
     "introBlockP1": "For years, green roofs, urban forests and nature-based solutions were something cities tried. Today they appear in building codes, municipal budgets and public health strategies across the world.",
     "introBlockP2": "WGIC26 brought together the people writing those rules and the people delivering the results: policymakers, researchers, architects, engineers, contractors and city officials, for four days in Barcelona and Lleida.",
     "featuredSpeakersEyebrow": "Featured speakers",
-    "featuredSpeakersTitle": "International voices that explored how cities live with nature",
+    "featuredSpeakersTitle": "The voices that shaped WGIC26",
     "seeAllSpeakers": "See all speakers",
     "whereEyebrow": "Where it took place",
     "whereTitle": "Four days, two cities, three parts of the programme",
@@ -163,14 +167,14 @@
     "whereWorkshopsTitle": "Innovation Day",
     "whereWorkshopsText": "A research and innovation day at the Universitat de Lleida, built around the BIG4LIFE project on building-integrated greenery.",
     "whereWorkshopsPlace": "Universitat de Lleida — Lleida",
-    "slide1Title": "World Green Infrastructure Congress 2026",
-    "slide1Subtitle": "The researchers, designers and city-makers building greener cities met in Barcelona and Lleida.",
+    "slide1Title": "The congress ended. The knowledge lives on.",
+    "slide1Subtitle": "Thank you to everyone who shared research and experience in Barcelona and Lleida.",
     "slide1Cta": "Explore the programme",
-    "slide2Title": "Climate resilience. Water. Health. Biodiversity. Green jobs.",
-    "slide2Subtitle": "Research and professional experience came together to explore how green infrastructure contributes to a healthier and safer urban future.",
+    "slide2Title": "Research to revisit",
+    "slide2Subtitle": "Find the scientific posters presented at WGIC26.",
     "slide2Cta": "Explore the main topics",
-    "slide3Title": "Two days of congress, one day across Barcelona, one day of research in Lleida",
-    "slide3Subtitle": "Keynotes, parallel sessions and oral presentations formed part of the congress programme.",
+    "slide3Title": "Keep exploring the knowledge",
+    "slide3Subtitle": "Access the special issues linked to the congress.",
     "slide3Cta": "Explore the programme",
     "slide4Title": "Health, the Global South, and cities rebuilding after disaster.",
     "slide4Subtitle": "Three featured workshops brought green infrastructure into conversations it rarely reaches.",
@@ -183,20 +187,32 @@
       "goTo": "Go to slide {number}",
       "eventDates": "27–30 October 2026 · Barcelona & Lleida"
     },
-    "metaDescription": "WGIC26 was held in Barcelona and Lleida from 27 to 30 October 2026. Explore the programme, speakers and green infrastructure topics.",
+    "metaDescription": "Explore the knowledge shared at WGIC26: oral presentations, posters and publications.",
     "closingTitle": "Thank you for being part of WGIC26",
-    "closingText": "WGIC26 took place from 27 to 30 October 2026 in Barcelona and Lleida. Thank you to everyone who contributed. The programme, speakers and academic content remain available as the congress archive."
+    "closingText": "WGIC26 took place from 27 to 30 October 2026 in Barcelona and Lleida. Thank you to everyone who contributed. The programme, speakers and academic content remain available as the congress archive.",
+    "archiveTitle": "Where greener cities begin",
+    "archiveIntro": "Explore the knowledge shared at WGIC26: oral presentations, posters and publications.",
+    "explorePapers": "Explore papers",
+    "explorePosters": "Explore posters",
+    "explorePublications": "Explore publications",
+    "archiveNumbers": "WGIC26 in the archive",
+    "oralCatalogue": "Oral presentations in the catalogue",
+    "posterCatalogue": "Scientific posters in the catalogue",
+    "catalogueNote": "Counts refer to the records available in this archive.",
+    "archivePhoto1": "Opening ceremony of WGIC26",
+    "archivePhoto2": "Participants at a WGIC26 workshop",
+    "archivePhoto3": "Conversation at an exhibitor stand"
   },
   "footer": {
     "title": "World Green Infrastructure Congress 2026 Barcelona-Lleida",
     "date": "27-30 OCT 2026",
     "usefulLinks": "Useful Links",
     "tickets": "Register now",
-    "papersProjects": "Papers and Projects",
+    "papersProjects": "Papers & posters",
     "program": "Program",
     "workshops": "Workshops",
     "technicalVisits": "Technical Visits",
-    "blog": "Blog",
+    "blog": "News",
     "letsTalk": "Let's Talk",
     "infoEmail": "info@wgic26.org",
     "keyDates": "Key Dates",
@@ -205,7 +221,9 @@
     "linkedin": "LinkedIn",
     "instagram": "Instagram",
     "privacyPolicy": "Privacy Policy",
-    "copyright": "WGIC 2026 - All rights reserved"
+    "copyright": "WGIC 2026 - All rights reserved",
+    "newsletterLink": "Newsletter",
+    "terms": "Terms"
   },
   "blogPage": {
     "eyebrow": "Blog",
@@ -849,7 +867,7 @@
   },
   "oralPresentationsPage": {
     "title": "Oral presentations",
-    "description": "Download the official PowerPoint template for oral presentations at WGIC26.",
+    "description": "Browse oral presentations from WGIC26, with registered presenters, topics and available material.",
     "templateTitle": "Presentation template"
   },
   "programSpecialIssuesPage": {
@@ -1730,7 +1748,7 @@
   },
   "postersPage": {
     "title": "Posters",
-    "description": "Poster contributions presented at WGIC26.",
+    "description": "Browse the confirmed scientific posters from WGIC26, with authors and available material.",
     "comingSoon": "No poster records are available in this archive.",
     "printTitle": "Archived poster printing guidelines",
     "printText": "Authors were responsible for printing their posters and bringing them to the congress. The organisation did not provide a poster printing service.",
@@ -1761,5 +1779,26 @@
       "unavailable": "The download is currently unavailable. Contact the person responsible for the website.",
       "failed": "We could not download the Excel file. Check your connection and try again."
     }
+  },
+  "knowledgeArchive": {
+    "title": "Papers & posters",
+    "selectType": "Select contribution type",
+    "oral": "Oral presentations",
+    "posters": "Posters",
+    "publications": "Special issues",
+    "oralNote": "Titles, topics and presenter names are preserved as registered in the congress programme, in their original language. Presenter names are not a complete list of authors.",
+    "posterNote": "Titles and authors are preserved as registered in the confirmed poster catalogue, in their original language.",
+    "search": "Search by title, name, organisation or topic",
+    "topic": "Topic",
+    "allTopics": "All topics",
+    "availableOnly": "Only contributions with material available",
+    "count": "{count} contributions",
+    "empty": "There are no contributions in this catalogue yet.",
+    "noResults": "No contributions match these filters.",
+    "reset": "Clear filters",
+    "presenters": "Presenters",
+    "authors": "Authors",
+    "openMaterial": "Open material",
+    "noMaterial": "Material not yet available."
   }
 }

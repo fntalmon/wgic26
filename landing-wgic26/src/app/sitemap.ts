@@ -1,5 +1,16 @@
-import { MetadataRoute } from "next";
+import type { MetadataRoute } from "next";
+import { getPostSlugs } from "@/lib/blog";
 
-export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  return [{ url: "https://wgic26.com", lastModified: new Date() }];
+// Locale is selected by cookie: each public URL is listed only once.
+export default function sitemap(): MetadataRoute.Sitemap {
+  const routes = [
+    "", "/about/congress", "/about/univeristy-of-lleida", "/about/wgi-network",
+    "/about/committees", "/about/locations", "/program/oral-presentations",
+    "/program/posters", "/program/special-issues", "/program/topics",
+    "/program/congress", "/program/workshops", "/program/technical-visits",
+    "/program/innovation-day", "/program/wgin-awards", "/program/speakers",
+    "/sponsors", "/blog", "/privacy", "/terms",
+    ...getPostSlugs().map((slug) => `/blog/${slug}`),
+  ];
+  return routes.map((route) => ({ url: `https://www.wgic26.barcelona${route}` }));
 }

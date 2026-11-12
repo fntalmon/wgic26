@@ -1,0 +1,9 @@
+[
+{"type":"header","version":"5.0.4","comment":"Export to JSON plugin for PHPMyAdmin"},
+{"type":"database","name":"infopp_pablo"},
+{"type":"table","name":"pedidos","database":"infopp_pablo","data":
+[
+{"id":"200000094","cliente":"240186","estadoBackendID":"25","destinatario":"0","date_entrega":"2026-11-22","horario_entrega":"39","r01":"966","r02":"966","monto":"248.97","fhm_creacion":"2026-11-04 10:48:13","json_extradata":"{\"attribution\":{\"source\":\"(direct)\",\"medium\":\"(none)\",\"channel_group\":\"Direct\"},\"zona_id\":22}"}
+]
+}
+]

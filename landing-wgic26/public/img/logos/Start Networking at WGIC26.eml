@@ -1,0 +1,647 @@
+Delivered-To: federicotalmon@gmail.com
+Received: by 2002:a05:7208:550d:b0:112:79b7:9872 with SMTP id t13csp1245031rbf;
+        Wed, 4 Nov 2026 15:14:13 -0800 (PST)
+X-Received: by 2002:a05:6a00:2d26:b0:89e:9560:fc7a with SMTP id d2e1a72fcca58-8a9bea6a993mr12503509b3a.29.1793834053706;
+        Wed, 04 Nov 2026 15:14:13 -0800 (PST)
+ARC-Seal: i=2; a=rsa-sha256; t=1793834053; cv=pass;
+        d=google.com; s=arc-20260327;
+        b=cVcEQkl2yBjZdnvpntA0ZQyphQ/25monbRSlHGWt+kv7ydVaU/jAml978FDUHrxpQ7
+         HEJmwe77/apLAkbClXP+KAe09lBXvKDBzo5hygmVkDDFcYN3flcnd5muHxcawrR/khvr
+         hdu1NEbue9Dq4DGZMgpXyH1en4s30V4Cxc4tJcyK0mV7UL3Cr1PQkhLjGUhw5kIySL16
+         SK0MkyAen24QtQnMWZB3wFvhG4azKJNt/BlVr/7scSDeWhEmpMY/01Oq+AbgfH2+f8mU
+         DdWq0e95RB7ei1jR/liRPtRQIqdnN6o6Kmn70MI8lpFlvF2ihfqDwy74Nq+LnyHKEiG2
+         Hp9Q==
+ARC-Message-Signature: i=2; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=feedback-id:tm-mail-jid:original-envelope-id:content-type-orig
+         :content-transfer-encoding-orig:content-transfer-encoding
+         :mime-version:subject:message-id:to:reply-to:from:date
+         :dkim-signature;
+        bh=j8beyhppAJ21P8TeV08m6brNByqkt/1LscbondgfBdk=;
+        fh=WntKgmc7Af86r5JJVI4dHRGDoaVtt7YUb9E7jbgxtEY=;
+        b=Ewiw1r+1o/MilJYDQ5JFqwJ5BzLnkoypXeCWdB3aQs1UuZTkbKxmyiY+Fn1EDxcIxB
+         mSyDUvNxIuLIyaKNMQW9QVLv1ShuWa5q7WXqnX7HHK+KVyujBpK/Ixr5r9E+83hrRs2A
+         hOyrjewRlyPOQrouEPlcpMub8L2yYkUSh06SQ6eWYr1zZyhELEyYF2pKm7o1C7u5y1/S
+         CQc+ypkifZA+m4Abfw6JDL3itatuAUP9rlh0Lo7j2nkPKsSzsVQSWs879RCj5eXXPUNF
+         myi9hdbDZdc4mxFY4xrUb+TD+iysl+YJ2+m0MIkIyhTLvD81kUSAmlPAqnmbAbOFdHuu
+         Ivzw==;
+        dara=google.com
+ARC-Authentication-Results: i=2; mx.google.com;
+       dkim=pass header.i=@wgic26.org header.s=1971834759 header.b=YJBFN9hO;
+       arc=pass (i=1 spf=pass spfdomain=bounce-zem.wgic26.org dkim=pass dkdomain=wgic26.org dmarc=pass fromdomain=wgic26.org>);
+       spf=pass (google.com: domain of registration+706b4e00-d8a5-11f1-893a-52540044fbd2_vt1@bounce-zem.wgic26.org designates 165.173.183.39 as permitted sender) smtp.mailfrom=registration+706b4e00-d8a5-11f1-893a-52540044fbd2_vt1@bounce-zem.wgic26.org;
+       dmarc=pass (p=QUARANTINE sp=QUARANTINE dis=NONE) header.from=wgic26.org
+Return-Path: <registration+706b4e00-d8a5-11f1-893a-52540044fbd2_vt1@bounce-zem.wgic26.org>
+Received: from sender5-39.zohomail360.com (sender5-39.zohomail360.com. [165.173.183.39])
+        by mx.google.com with ESMTPS id d2e1a72fcca58-8b12f181e46si4396989b3a.247.2026.11.04.15.14.13
+        for <federicotalmon@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
+        Wed, 04 Nov 2026 15:14:13 -0800 (PST)
+Received-SPF: pass (google.com: domain of registration+706b4e00-d8a5-11f1-893a-52540044fbd2_vt1@bounce-zem.wgic26.org designates 165.173.183.39 as permitted sender) client-ip=165.173.183.39;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@wgic26.org header.s=1971834759 header.b=YJBFN9hO;
+       arc=pass (i=1 spf=pass spfdomain=bounce-zem.wgic26.org dkim=pass dkdomain=wgic26.org dmarc=pass fromdomain=wgic26.org>);
+       spf=pass (google.com: domain of registration+706b4e00-d8a5-11f1-893a-52540044fbd2_vt1@bounce-zem.wgic26.org designates 165.173.183.39 as permitted sender) smtp.mailfrom=registration+706b4e00-d8a5-11f1-893a-52540044fbd2_vt1@bounce-zem.wgic26.org;
+       dmarc=pass (p=QUARANTINE sp=QUARANTINE dis=NONE) header.from=wgic26.org
+ARC-Seal: i=1; a=rsa-sha256; t=1793834052; cv=none; 
+	d=zohomail360.com; s=zohoarc; 
+	b=CFbYtG9/IhUguQ5v3gFdU2Ll8FwN54Yfd6ZOMtCpjqF6OnSrdbtOAOK0pGMqJj/qjZ8lAN6e/bbnFPyd6TZ/WstD2+iDfpuAvRhTrPs/02x5n45wVEy8DFSRPOfqTEn6ieLie6Z7M15XfajSp1oskchMhbp5RyWArC5DXRz134M=
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=zohomail360.com; s=zohoarc; 
+	t=1793834052; h=Content-Type:Content-Transfer-Encoding:Date:Date:From:From:MIME-Version:Message-ID:Reply-To:Reply-To:Subject:Subject:To:To:Message-Id:Cc; 
+	bh=j8beyhppAJ21P8TeV08m6brNByqkt/1LscbondgfBdk=; 
+	b=X0CcaWFkuC95kqyOmO7HtWSDmwzy4vTaZ+2ED5PsdYu7OwV0HwtQA2ctcAXsUm/c4CcxQAHopUyBzyu1K/n16zPhMeXIMk1U1oV6Z/TpVlgSlw6RQHRz2P8UfGRyuBHJTIjX8UpgxmC/WolRG3ZNLe8PMMcFEgSAD+X0IevlSpU=
+ARC-Authentication-Results: i=1; mx.zohomail360.com;
+	dkim=pass  header.i=wgic26.org;
+	spf=pass  smtp.mailfrom=registration+706b4e00-d8a5-11f1-893a-52540044fbd2_vt1@bounce-zem.wgic26.org;
+	dmarc=pass header.from=<registration@wgic26.org>
+Received: by smtp.zohomail.com with SMTPS id 1793834051014316.40508993026776;
+	Wed, 4 Nov 2026 15:14:11 -0800 (PST)
+DKIM-Signature: a=rsa-sha256; b=YJBFN9hOFasQ0klzCpuGYjY012nDdPkerfCoH83d0osecArZG0IXNAAW7yKbXW5ZK3tRKAIiY3CTH6jeLER5KscuEnmsgbtmFp0jWBNdfuhRbyRCCM32J2vH6e94NadrPD5Uz0x8i6yDtxLNs6vviMyi3PTJeKSj4W9+giFHWqqQuD+8/13hoqhb4xd0QwU/HyzO3mlqS7PDupJ7+3pAgCPbONI5QKZrNaIK3xicpVW8s177zIqdjBB38xzTUtlNhHrla7hqs3HlpL5YeLTYxhTaJSKYg16lTkSQAiJVuwh72dw9gOwUxngjIkEg4Ox1qok34AUfPyJZwtbbZIfO7Q==; c=relaxed/relaxed; s=1971834759; d=wgic26.org; v=1; bh=j8beyhppAJ21P8TeV08m6brNByqkt/1LscbondgfBdk=; h=date:from:reply-to:to:message-id:subject:mime-version:content-type:content-transfer-encoding:date:from:reply-to:to:message-id:subject;
+Date: Wed, 4 Nov 2026 15:14:10 -0800 (PST)
+From: WGIC26 <registration@wgic26.org>
+Reply-To: registration@wgic26.org
+To: federicotalmon@gmail.com
+Message-ID: <2d6f.357c4389c5063f24.m1.706b4e00-d8a5-11f1-893a-52540044fbd2.1a1a8d75ee0@bounce-zem.wgic26.org>
+Subject: Start Networking at WGIC26
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+content-transfer-encoding-Orig: quoted-printable
+content-type-Orig: text/html; charset=utf-8
+Original-Envelope-Id: 2d6f.357c4389c5063f24.m1.706b4e00-d8a5-11f1-893a-52540044fbd2.1a1a8d75ee0
+X-JID: 2d6f.357c4389c5063f24.s1.706b4e00-d8a5-11f1-893a-52540044fbd2.1a1a8d75ee0
+TM-MAIL-JID: 2d6f.357c4389c5063f24.m1.706b4e00-d8a5-11f1-893a-52540044fbd2.1a1a8d75ee0
+X-App-Message-ID: 2d6f.357c4389c5063f24.m1.706b4e00-d8a5-11f1-893a-52540044fbd2.1a1a8d75ee0
+X-Report-Abuse: <abuse+2d6f.357c4389c5063f24.m1.706b4e00-d8a5-11f1-893a-52540044fbd2.1a1a8d75ee0@zohocpaas.com>
+Feedback-ID: zu08091227e0c41ff469f4b863653fa6630000772a3c25df6f980a02eb0a2c2e256975ac22d5314ec4858306:ZohoMail
+X-Zoho-CM-AccountID: a6977dc6d4b6df963b5f98dcf057e44a7961242397352a229c9591f11ee304ad
+X-ZohoMailClient: External
+
+<!doctype html>
+<html>
+
+<head>
+    <meta name=3D"viewport" content=
+=3D"width=3Ddevice-width, initial-scale=3D1.0">
+    <meta http-equiv=3D"C=
+ontent-Type" content=3D"text/html; charset=3DUTF-8">
+    <link rel=3D"pre=
+connect" href=3D"https://fonts.googleapis.com">
+    <link rel=3D"preconne=
+ct" href=3D"https://fonts.gstatic.com" crossorigin>
+    <link href=3D"htt=
+ps://fonts.googleapis.com/css2?family=3DPoppins:ital,wght@0,200;0,300;0,400=
+;0,500;0,600;1,300;1,400;1,500;1,600" rel=3D"stylesheet">
+            <li=
+nk href=3D"https://fonts.googleapis.com/css2?family=3DPoppins:ital,wght@0,4=
+00;0,700;1,400;1,700&display=3Dswap" rel=3D"stylesheet">
+        <title>E=
+mail</title>
+    <style media=3D"all" type=3D"text/css">
+        /* ---=
+----------------------------------
+    GLOBAL RESETS
+------------------=
+------------------- */
+
+        * {
+            font-family: 'Poppins=
+',
+                'Poppins',
+                'Roboto',
+             =
+   'Lato',
+                'sans',
+                'Helvetica',
+     =
+           'sans-serif';
+        }
+
+        body {
+            -web=
+kit-font-smoothing: antialiased;
+            font-size: 16px;
+         =
+   line-height: 1.3;
+            -ms-text-size-adjust: 100%;
+          =
+  -webkit-text-size-adjust: 100%;
+        }
+
+        table {
+      =
+      border-collapse: separate;
+            mso-table-lspace: 0pt;
+   =
+         mso-table-rspace: 0pt;
+            width: 100%;
+        }
+=
+
+        table td {
+            font-size: 16px;
+            vertical=
+-align: top;
+        }
+
+        /* ----------------------------------=
+---
+    BODY & CONTAINER
+------------------------------------- */
+
+=
+        body {
+            background-color: #fff;
+            margin: =
+0;
+            padding: 0;
+        }
+
+        .body {
+           =
+ background-color: #fff;
+            width: 100%;
+        }
+
+      =
+  .container {
+            margin: 0 auto !important;
+            max-w=
+idth: 600px;
+            padding: 0;
+            padding-top: 24px;
+ =
+           width: 600px;
+        }
+
+        .content {
+            =
+box-sizing: border-box;
+            display: block;
+            margin:=
+ 0 auto;
+            max-width: 600px;
+            padding: 0;
+      =
+  }
+
+        /* -------------------------------------
+    HEADER, FOO=
+TER, MAIN
+------------------------------------- */
+
+        .main {=
+
+            background: #ffffff;
+            border: 1px solid #eaebed=
+;
+            padding-bottom: 16px;
+            border-radius: 16px;
+=
+            width: 100%;
+        }
+
+        .wrapper {
+            =
+box-sizing: border-box;
+            padding: 24px;
+        }
+
+     =
+   .footer {
+            clear: both;
+            padding-top: 24px;
+=
+            text-align: center;
+            width: 100%;
+        }
+=
+
+        .footer td,
+        .footer p,
+        .footer span {
+    =
+        color: #9a9ea6;
+            font-size: 12pt;
+            text-a=
+lign: center;
+        }
+        .footer a{
+            color: #9a9ea6=
+;
+        }
+
+        /* -------------------------------------
+    T=
+YPOGRAPHY
+------------------------------------- */
+
+        p {
+   =
+         font-size: 16px;
+            font-weight: normal;
+            =
+margin: 0;
+            margin-bottom: 16px;
+        }
+
+        a {=
+
+            color: #0867ec;
+            text-decoration: underline;
+=
+        }
+
+        /* -------------------------------------
+    BUTTO=
+NS
+------------------------------------- */
+        .btn,
+        .bt=
+n-primary,
+        .btn-accent,
+        .btn-black,
+        .btn-defa=
+ult,
+        .btn-danger {
+            box-sizing: border-box;
+      =
+      min-width: 100% !important;
+            width: 100%;
+            =
+display: inline-block;
+            margin-bottom: 20px;
+            bac=
+kground-color: #0867ec;
+            border-radius: 4px;
+            box=
+-sizing: border-box;
+            color: #ffffff !important;
+           =
+ cursor: pointer;
+            font-size: 16px;
+            font-weight:=
+ bold;
+            margin: 0;
+            padding: 12px 24px;
+       =
+     text-decoration: none;
+            text-align: center;
+        }=
+
+        .btn-black {
+            background-color: #333 !important;
+=
+            color: white !important;
+        }
+        .btn-default {=
+
+            color: #333 !important;
+            background-color: #f6f=
+7fb !important;
+        }
+        .btn a,
+        .btn-default a,
+ =
+       .btn-accent a,
+        .btn-accent-inv a,
+        .btn-black a {=
+
+            color: inherit !important;
+            text-decoration: no=
+ne !important;
+        }
+        p.btn a {
+            display: block=
+;
+        }
+
+        .btn::after {
+            content: '';
+     =
+       display: block;
+        }
+
+
+        /* ---------------------=
+----------------
+    OTHER STYLES THAT MIGHT BE USEFUL
+----------------=
+--------------------- */
+
+        .last {
+            margin-bottom: =
+0;
+        }
+
+        .first {
+            margin-top: 0;
+       =
+ }
+
+        .align-center {
+            text-align: center;
+       =
+ }
+
+        .align-right {
+            text-align: right;
+        }=
+
+
+        .align-left {
+            text-align: left;
+        }
+=
+
+        .text-link {
+            color: #0867ec !important;
+        =
+    text-decoration: underline !important;
+        }
+
+        .clear =
+{
+            clear: both;
+        }
+
+        .mt0 {
+            =
+margin-top: 0;
+        }
+
+        .mb0 {
+            margin-bottom:=
+ 0;
+        }
+
+        .preheader {
+            color: transparent;=
+
+            display: none;
+            height: 0;
+            max-he=
+ight: 0;
+            max-width: 0;
+            opacity: 0;
+          =
+  overflow: hidden;
+            mso-hide: all;
+            visibility: =
+hidden;
+            width: 0;
+        }
+
+        .powered-by a {
+=
+            text-decoration: none;
+        }
+
+        /* ------------=
+-------------------------
+    RESPONSIVE AND MOBILE FRIENDLY STYLES
+---=
+---------------------------------- */
+
+        @media  only screen and =
+(max-width: 640px) {
+
+            .main p,
+            .main td,
+  =
+          .main span {
+                font-size: 16px !important;
+    =
+        }
+
+            .wrapper {
+                padding: 8px !impor=
+tant;
+            }
+
+            .content {
+                padding=
+: 0 !important;
+            }
+
+            .container {
+           =
+     padding: 0 !important;
+                padding-top: 8px !important;=
+
+                width: 100% !important;
+            }
+
+           =
+ .main {
+                border-left-width: 0 !important;
+             =
+   border-radius: 0 !important;
+                border-right-width: 0 !im=
+portant;
+            }
+
+            .btn table {
+                ma=
+x-width: 100% !important;
+                width: 100% !important;
+     =
+       }
+
+            .btn a {
+                font-size: 16px !impor=
+tant;
+                max-width: 100% !important;
+                width=
+: 100% !important;
+            }
+        }
+
+        /* ------------=
+-------------------------
+    PRESERVE THESE STYLES IN THE HEAD
+-------=
+------------------------------ */
+
+        @media  all {
+            =
+.ExternalClass {
+                width: 100%;
+            }
+
+      =
+      .ExternalClass,
+            .ExternalClass p,
+            .Extern=
+alClass span,
+            .ExternalClass font,
+            .ExternalCla=
+ss td,
+            .ExternalClass div {
+                line-height: 10=
+0%;
+            }
+
+            .apple-link a {
+                colo=
+r: inherit !important;
+                font-size: inherit !important;
+ =
+               font-weight: inherit !important;
+                line-heig=
+ht: inherit !important;
+                text-decoration: none !important;=
+
+            }
+
+            #MessageViewBody a {
+                co=
+lor: inherit;
+                text-decoration: none;
+                fo=
+nt-size: inherit;
+                font-weight: inherit;
+               =
+ line-height: inherit;
+            }
+        }
+    </style>
+</head>=
+
+
+<body>
+    <table role=3D"presentation" border=3D"0" cellpadding=3D=
+"0" cellspacing=3D"0" class=3D"body">
+        <tr>
+            <td>&nbs=
+p;</td>
+            <td class=3D"container">
+                <div class=
+=3D"content">
+
+                    <!-- START CENTERED WHITE CONTAINER =
+-->
+                    <span class=3D"preheader"></span>
+             =
+       <table role=3D"presentation" border=3D"0" cellpadding=3D"0" cellspac=
+ing=3D"0" class=3D"main">
+
+                        <!-- START MAIN CONT=
+ENT AREA -->
+                        <tr>
+                            <=
+td class=3D"wrapper">
+
+                                                =
+                <p>
+                                    <div style=3D"pad=
+ding: 20px;">
+=09<p>Dear participant,</p><br />
+<p>As a registered participant of WGIC26, you can now use the congress netw=
+orking space to find other participants and arrange meetings before, during=
+ and after the congress.</p><br />
+<p><strong>What you can do</strong></p><br />
+<ul><br />
+  <li>Browse participants and filter them by interest areas and networking =
+objectives.</li><br />
+  <li>Send meeting requests, in person at the venue or by video call.</li><=
+br />
+  <li>Chat with other participants.</li><br />
+</ul><br />
+<p><strong>How to get started</strong></p><br />
+<ol><br />
+  <li>Open the networking space with the button below and log in with the e=
+mail you used to register.</li><br />
+  <li>Complete your profile and choose your interest areas and networking o=
+bjectives.</li><br />
+  <li>Start sending meeting requests. Each meeting is confirmed once the ot=
+her person accepts it.</li><br />
+</ol><br />
+<p><a href=3D"https://panel.helice.app/w/wgic26/237104/networking" style=3D=
+"display:inline-block; padding:12px 24px; background-color:#5a8a3a; border-=
+radius:6px; color:#ffffff; font-weight:bold; text-decoration:none;">Go to t=
+he networking space</a></p><br />
+<p>For in-person meetings, please suggest one of the meeting points in our =
+<a href=3D"https://panel.helice.app/w/wgic26/237278/meeting-points-guide">m=
+eeting points guide</a>.</p><br />
+
+</div>
+                                </p>
+                        =
+                                <tr style=3D"-ms-text-size-adjust: 100%;-we=
+bkit-text-size-adjust: 100%;">
+                            <td
+        =
+                        style=3D"padding: 20px 60px;background-color: #ffff=
+ff;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;mso-table-lspa=
+ce: 0pt !important;mso-table-rspace: 0pt !important;">
+                  =
+              <table role=3D"presentation" border=3D"0" cellpadding=3D"0" c=
+ellspacing=3D"0" width=3D"100%"
+                                    style=
+=3D"-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;mso-table-lsp=
+ace: 0pt !important;mso-table-rspace: 0pt !important;border-spacing: 0 !imp=
+ortant;border-collapse: collapse !important;table-layout: fixed !important;=
+margin: 0 auto !important;">
+                                    <tr styl=
+e=3D"-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;">
+       =
+                                                                           =
+                                  </tr>
+                                <=
+/table>
+                            </td>
+                        </tr>=
+
+                                    </td>
+        </tr>
+
+        <=
+!-- END MAIN CONTENT AREA -->
+    </table>
+
+    <!-- START FOOTER -->=
+
+    <div class=3D"footer">
+        <table role=3D"presentation" border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0">
+            <tr>
+          =
+      <td class=3D"content-block">
+
+
+                                =
+                                               =20
+                               =20
+                   =20
+
+              =
+  </td>
+            </tr>
+            <tr>
+                <td class=
+=3D"content-block powered-by">
+                   =20
+           =20
+    =
+        </td>
+            </tr>
+        </table>
+    </div>
+
+    =
+<!-- END FOOTER -->
+
+    <!-- END CENTERED WHITE CONTAINER -->
+    </=
+div>
+    </td>
+    <td>&nbsp;</td>
+    </tr>
+    </table>
+       =
+     <div class=3D"te" style=3D"width: 1px; height: 1px; background: url(ht=
+tps://panel.helice.app/emaillog/5166557)"></div>
+        </body>
+</html=
+>
+

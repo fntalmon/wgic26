@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
-import { ArrowRight, Menu } from "lucide-react";
+import { Menu } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
@@ -94,7 +94,7 @@ const renderMobileMenuItem = (item: MenuItem) => {
   );
 };
 
-const SubMenuLink = ({ item }: { item: MenuItem }) => {
+const SubMenuLink = React.forwardRef<HTMLAnchorElement, { item: MenuItem } & React.AnchorHTMLAttributes<HTMLAnchorElement>>(function SubMenuLink({ item, className = "", ...props }, ref) {
   if (item.disabled) {
     return (
       <span
@@ -111,15 +111,17 @@ const SubMenuLink = ({ item }: { item: MenuItem }) => {
 
   return (
     <a
-      className="flex flex-row gap-4 justify-start rounded-none leading-none transition-none outline-none select-none normal-case lg:hover:underline lg:hover:underline-offset-8 lg:hover:decoration-2 lg:hover:decoration-potus"
+      className={`flex flex-row gap-4 justify-start rounded-none leading-none transition-none focus-visible:outline-2 focus-visible:outline-potus focus-visible:outline-offset-4 select-none normal-case lg:hover:underline lg:hover:underline-offset-8 lg:hover:decoration-2 lg:hover:decoration-potus ${className}`}
       href={item.url}
+      ref={ref}
+      {...props}
     >
       <div className="flex gap-2 lg:gap-2 py-2">
         <div className="text-lg lg:text-xs lg:pl-0 pl-8">{item.title}</div>
       </div>
     </a>
   );
-};
+});
 
 const Navigation = () => {
   const t = useTranslations("navigation");
@@ -138,106 +140,29 @@ const Navigation = () => {
   const month = t("octAbbrev");
 
   const menu: MenuItem[] = [
-    {
-      title: t("about"),
-      url: "/about",
-      items: [
-        {
-          title: t("congress"),
-          url: "/about/congress",
-          description: "...",
-          icon: <ArrowRight />,
-        },
-        {
-          title: t("theOrganisers"),
-          url: "/about/univeristy-of-lleida",
-          description: "...",
-          icon: <ArrowRight />,
-        },
-        {
-          title: t("wgiNetwork"),
-          url: "/about/wgi-network",
-          description: "...",
-          icon: <ArrowRight />,
-        },
-        {
-          title: t("committees"),
-          url: "/about/committees",
-          description: "...",
-          icon: <ArrowRight />,
-        },
-        {
-          title: t("barcelonaLleida"),
-          url: "/about/locations",
-          description: "...",
-          icon: <ArrowRight />,
-        },
-      ],
-    },
-    {
-      title: t("program"),
-      url: "/program",
-      items: [
-        {
-          title: `${t("fullProgramme")} · 27-28 ${month}`,
-          url: "/program/congress",
-          description: "...",
-          icon: <ArrowRight />,
-        },
-        {
-          title: `${t("workshops")} · 27-28 ${month}`,
-          url: "/program/workshops",
-          description: "...",
-          icon: <ArrowRight />,
-        },
-        {
-          title: `${t("technicalVisits")} · 29 ${month}`,
-          url: "/program/technical-visits",
-          description: "...",
-          icon: <ArrowRight />,
-        },
-        {
-          title: `${t("innovationDay")} · 30 ${month}`,
-          url: "/program/innovation-day",
-          description: "...",
-          icon: <ArrowRight />,
-        },
-        {
-          title: t("wginAwards"),
-          url: "/program/wgin-awards",
-          description: "...",
-          icon: <ArrowRight />,
-        },
-        {
-          title: t("posters"),
-          url: "/program/posters",
-          description: "...",
-          icon: <ArrowRight />,
-        },
-        {
-          title: t("oralPresentations"),
-          url: "/program/oral-presentations",
-          description: "...",
-          icon: <ArrowRight />,
-        },
-        {
-          title: t("specialIssues"),
-          url: "/program/special-issues",
-          description: "...",
-          icon: <ArrowRight />,
-        },
-        {
-          title: t("mainTopics"),
-          url: "/program/topics",
-          description: "...",
-          icon: <ArrowRight />,
-        },
-      ],
-    },
-    { title: t("speakers"), url: "/program/speakers" },
+    { title: t("about"), url: "/about/congress", items: [
+      { title: t("congress"), url: "/about/congress" },
+      { title: t("universityLleida"), url: "/about/univeristy-of-lleida" },
+      { title: t("wgiNetwork"), url: "/about/wgi-network" },
+      { title: t("committees"), url: "/about/committees" },
+      { title: t("locations"), url: "/about/locations" },
+    ] },
+    { title: t("papersPosters"), url: "/program/oral-presentations", items: [
+      { title: t("oralPresentations"), url: "/program/oral-presentations" },
+      { title: t("posters"), url: "/program/posters" },
+      { title: t("specialIssues"), url: "/program/special-issues" },
+      { title: t("mainTopics"), url: "/program/topics" },
+    ] },
+    { title: "WGIC26", url: "/program/congress", items: [
+      { title: t("fullProgramme"), url: "/program/congress" },
+      { title: t("workshops"), url: "/program/workshops" },
+      { title: t("technicalVisits"), url: "/program/technical-visits" },
+      { title: t("innovationDay"), url: "/program/innovation-day" },
+      { title: t("wginAwards"), url: "/program/wgin-awards" },
+      { title: t("speakers"), url: "/program/speakers" },
+      { title: t("sponsorsPartners"), url: "/sponsors" },
+    ] },
     { title: t("news"), url: "/blog" },
-    { title: t("sponsors"), url: "/sponsors" },
-    // { title: t("travel"), url: "/travel" },
   ];
 
   return (
@@ -261,7 +186,7 @@ const Navigation = () => {
         }`}
       >
         <div className="hidden lg:flex justify-between items-center w-full">
-          <Link href="/" className="flex items-center gap-2 flex-shrink-0">
+          <Link href="/" className="flex items-center gap-2 flex-shrink-0" aria-label={t("home")}>
             <AnimatedLogo scrolled={scrolled} visible />
           </Link>
           <NavigationMenu className="flex-1">
@@ -275,7 +200,7 @@ const Navigation = () => {
         </div>
 
         <div className="flex lg:hidden justify-between w-full items-center">
-          <Link href="/" className="flex items-center gap-2">
+          <Link href="/" className="flex items-center gap-2" aria-label={t("home")}>
             <Image
               src="/img/wgic26_logo/wgic26_logo.svg"
               alt="logo"
@@ -287,11 +212,11 @@ const Navigation = () => {
           <div className="flex gap-1 sm:gap-1.5">
             <Sheet>
               <SheetTrigger asChild>
-                <Button variant="secondary" size="icon">
+                <Button variant="secondary" size="icon" aria-label={t("mobileMenuTitle")}>
                   <Menu />
                 </Button>
               </SheetTrigger>
-              <SheetContent className="overflow-y-auto bg-cactus/50 backdrop-blur-xl rounded-3xl text-white border-1 border-white/8 m-6 pt-32 pb-16 px-8 sm:px-16 md:px-24 w-[calc(100%-24px*2)] h-[calc(100%-24px*2)] sm:max-w-full">
+              <SheetContent closeLabel={t("closeMenu")} className="overflow-y-auto bg-cactus/50 backdrop-blur-xl rounded-3xl text-white border-1 border-white/8 m-6 pt-32 pb-16 px-8 sm:px-16 md:px-24 w-[calc(100%-24px*2)] h-[calc(100%-24px*2)] sm:max-w-full">
                 <SheetTitle className="sr-only">
                   {t("mobileMenuTitle")}
                 </SheetTitle>

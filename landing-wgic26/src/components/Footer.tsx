@@ -2,15 +2,24 @@
 import Link from "next/link";
 import React from "react";
 import { getTranslations } from "next-intl/server";
+import { NewsletterSignup } from "./NewsletterSignup";
 
 const Footer = async () => {
   const t = await getTranslations("footer");
+  const nav = await getTranslations("navigation");
 
   const usefulLinks: { label: string; href: string; external?: boolean }[] = [
     { label: t("papersProjects"), href: "/program/oral-presentations" },
+    { label: nav("posters"), href: "/program/posters" },
+    { label: nav("specialIssues"), href: "/program/special-issues" },
+    { label: nav("mainTopics"), href: "/program/topics" },
     { label: t("program"), href: "/program/congress" },
     { label: t("workshops"), href: "/program/workshops" },
     { label: t("technicalVisits"), href: "/program/technical-visits" },
+    { label: nav("innovationDay"), href: "/program/innovation-day" },
+    { label: nav("wginAwards"), href: "/program/wgin-awards" },
+    { label: nav("speakers"), href: "/program/speakers" },
+    { label: nav("sponsorsPartners"), href: "/sponsors" },
     { label: t("blog"), href: "/blog" },
   ];
 
@@ -90,9 +99,11 @@ const Footer = async () => {
             </ul>
           </div>
         </div>
+        <NewsletterSignup />
       </div>
       <div className="flex flex-col sm:flex-row py-8 px-8 sm:px-6 sm:py-8 lg:py-6 text-white/60 bg-cactus/60 lg:bg-cactus/60 justify-between gap-2 text-[10px]">
         <div>{t("copyright")}</div>
+        <Link href="/terms" className="hover:underline hover:underline-offset-4">{t("terms")}</Link>
         <Link href="/privacy" className="hover:underline hover:underline-offset-4">
           {t("privacyPolicy")}
         </Link>

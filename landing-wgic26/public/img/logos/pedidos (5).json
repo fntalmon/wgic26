@@ -1,0 +1,9 @@
+[
+{"type":"header","version":"5.0.4","comment":"Export to JSON plugin for PHPMyAdmin"},
+{"type":"database","name":"infopp_pablo"},
+{"type":"table","name":"pedidos","database":"infopp_pablo","data":
+[
+{"id":"200000094","estadoBackendID":"25","destinatario":"278158","id_pais_destino":null,"monto":"118.98","total":"119","r01":"802","r02":"0","verificaciones":"{\"monto_alto\":false,\"dir_hotel_parque\":false,\"telefono_igual\":false,\"tel_igual_casi\":false,\"antecedente_fraude\":false,\"cliente_historial_positivo\":false,\"verificacion_previa\":false,\"ordenes_multiples_72h\":false,\"tarjeta_conocida\":false,\"primer_pedido\":true,\"nuevo_rafaga\":false,\"volumen_ok\":false,\"condolencias\":false,\"mensaje_prehecho\":false,\"mensaje_pelado\":true,\"firma_vacia\":true,\"firma_distinta\":false,\"firma_iniciales\":false,\"producto_no_coincide\":false,\"explicacion_llm\":\"\",\"nombre_apellido_igual\":false,\"ip_no_coincide\":false,\"ip_fraude_alto\":false,\"nota_fraude_orden_actual\":false,\"multi_tarjeta\":false,\"dest_multicliente\":false,\"monto_orden\":118.979999999999989768184605054557323455810546875,\"efectivo\":false,\"apple_pay\":false,\"paypal_verificado\":false,\"tres_ds_aprobado\":false,\"calculado_en\":\"2026-11-04 12:23:05\",\"_hash_llm\":\"28ac98526fe7c4364ff3368ce889f163\",\"_hash_historial\":\"0811829f49dfc1109c144034328379da\",\"_llm\":{\"es_condolencias\":false,\"mensaje_prehecho\":false,\"mensaje_pelado\":true,\"firma_distinta\":false,\"producto_no_coincide\":false,\"explicacion_breve\":\"\",\"probabilidad\":[]},\"_historial\":{\"antecedente_fraude\":false,\"cliente_historial_positivo\":false,\"verificacion_previa\":false,\"ordenes_multiples_72h\":false,\"tarjeta_conocida\":false,\"primer_pedido\":true,\"nuevo_rafaga\":false,\"volumen_ok\":false,\"efectivo\":false,\"apple_pay\":false,\"paypal_verificado\":false,\"tres_ds_aprobado\":false}}","fhm_creacion":"2026-11-04 12:23:05","zona_extradata":"22"}
+]
+}
+]

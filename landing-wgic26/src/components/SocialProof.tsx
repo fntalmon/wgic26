@@ -1,35 +1,23 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { congressSummary } from "@/data/congress-summary";
+import Link from "next/link";
+import archive from "@/data/oral-presentations.json";
+import { posters } from "@/data/posters";
 
 export function SocialProof() {
-  const t = useTranslations("home.socialProof");
-
+  const t = useTranslations("home");
+  // These counts describe the published catalogue, never estimated attendance.
   const stats = [
-    { value: congressSummary.registrations, label: t("registrations") },
-    { value: congressSummary.speakers, label: t("speakers") },
-    { value: congressSummary.posterAuthors, label: t("posterAuthors") },
-    { value: congressSummary.institutionsAndSponsors, label: t("institutionsAndSponsors") },
+    { value: archive.items.length, label: t("oralCatalogue"), href: "/program/oral-presentations" },
+    { value: posters.length, label: t("posterCatalogue"), href: "/program/posters" },
   ];
-
-  return (
-    <div className="w-full border-y border-white/10 py-10">
-      <div className="max-w-6xl mx-auto flex flex-col gap-8">
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
-          {stats.map((stat) => (
-            <div key={stat.label} className="flex flex-col gap-1">
-              <div className="text-3xl sm:text-4xl md:text-5xl font-medium text-potus">
-                {stat.value}
-              </div>
-              <div className="text-xs sm:text-sm uppercase tracking-wide text-white/70">
-                {stat.label}
-              </div>
-            </div>
-          ))}
-        </div>
-
-      </div>
-    </div>
-  );
+  return <section className="border-y border-white/15 py-10 px-6 mt-10 flex flex-col gap-6">
+    <h2 className="text-center text-xl sm:text-2xl">{t("archiveNumbers")}</h2>
+    <div className="grid sm:grid-cols-2 gap-6 max-w-4xl mx-auto w-full">{stats.map((stat) => <Link key={stat.href} href={stat.href} className="text-center flex flex-col gap-3 p-6 rounded-xl bg-cactus hover:bg-cactus/70">
+      <span className="text-4xl md:text-5xl text-potus">{stat.value}</span>
+      <span className="text-sm uppercase">{stat.label} →</span>
+    </Link>)}</div>
+    <p className="text-center text-white/60 text-sm">{t("catalogueNote")}</p>
+  </section>;
 }
