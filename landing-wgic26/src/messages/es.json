@@ -77,7 +77,7 @@
     "viewAllSponsors": "Ver todos los patrocinadores",
     "organizedBy": "Organizado por",
     "newsletterTitle": "Mantente al día",
-    "newsletterSubtitle": "Recibí novedades del archivo de WGIC26 y sus publicaciones.",
+    "newsletterSubtitle": "Recibe novedades del archivo de WGIC26 y sus publicaciones.",
     "newsletterFirstNamePlaceholder": "Nombre",
     "newsletterLastNamePlaceholder": "Apellido",
     "newsletterCompanyPlaceholder": "Empresa",
@@ -116,7 +116,7 @@
     "registerForEvent": "Registrarse en el evento",
     "ctaJoinTitle": "Únete a nosotros en Barcelona",
     "ctaJoinSubtitle": "27–30 de octubre de 2026 — CCIB, Barcelona",
-    "newsletterCtaTeaser": "Recibí las últimas novedades de WGIC26, plazos y anuncios de ponentes en tu correo.",
+    "newsletterCtaTeaser": "Recibe las últimas novedades de WGIC26, plazos y anuncios de ponentes en tu correo.",
     "socialProof": {
       "papers": "comunicaciones presentadas",
       "attendees": "asistentes esperados",
@@ -171,10 +171,10 @@
     "slide1Subtitle": "Gracias a quienes compartieron su investigación y experiencia en Barcelona y Lleida.",
     "slide1Cta": "Explora el programa",
     "slide2Title": "Investigación para volver a consultar",
-    "slide2Subtitle": "Encontrá los pósters científicos presentados en WGIC26.",
+    "slide2Subtitle": "Encuentra los pósters científicos presentados en WGIC26.",
     "slide2Cta": "Explora los temas principales",
-    "slide3Title": "Seguí explorando el conocimiento",
-    "slide3Subtitle": "Accedé a los números especiales vinculados al congreso.",
+    "slide3Title": "Sigue explorando el conocimiento",
+    "slide3Subtitle": "Accede a los números especiales vinculados al congreso.",
     "slide3Cta": "Explora el programa",
     "slide4Title": "Salud, Sur Global y ciudades en reconstrucción tras los desastres.",
     "slide4Subtitle": "Tres talleres destacados llevaron la infraestructura verde a debates en los que rara vez está presente.",
@@ -187,11 +187,11 @@
       "goTo": "Ir a la diapositiva {number}",
       "eventDates": "27–30 de octubre de 2026 · Barcelona y Lleida"
     },
-    "metaDescription": "Consultá el conocimiento compartido en WGIC26: comunicaciones orales, pósters y publicaciones.",
+    "metaDescription": "Consulta el conocimiento compartido en WGIC26: comunicaciones orales, pósters y publicaciones.",
     "closingTitle": "Gracias por formar parte de WGIC26",
     "closingText": "WGIC26 se celebró del 27 al 30 de octubre de 2026 en Barcelona y Lleida. Gracias a todas las personas y entidades que contribuyeron. El programa, los ponentes y el contenido académico siguen disponibles como archivo del congreso.",
     "archiveTitle": "Donde comienzan las ciudades más verdes",
-    "archiveIntro": "Consultá el conocimiento compartido en WGIC26: comunicaciones orales, pósters y publicaciones.",
+    "archiveIntro": "Consulta el conocimiento compartido en WGIC26: comunicaciones orales, pósters y publicaciones.",
     "explorePapers": "Explorar comunicaciones",
     "explorePosters": "Explorar pósters",
     "explorePublications": "Explorar publicaciones",
@@ -556,7 +556,7 @@
   "registrationPage": {
     "closed": "Las inscripciones están cerradas.",
     "title": "Inscripcion",
-    "description": "Unete al Congreso Mundial de Infraestructura Verde 2026. Registrate ahora para asegurar tu plaza.",
+    "description": "Únete al Congreso Mundial de Infraestructura Verde 2026. Regístrate ahora para asegurar tu plaza.",
     "platformTitle": "Plataforma de inscripcion",
     "platformDescription": "La inscripcion se gestiona a traves de nuestra plataforma colaboradora externa, Helice. La cuota de inscripcion cubre los costes durante el periodo del congreso, incluyendo almuerzos y pausas cafe. No incluye viaje ni alojamiento.",
     "platformButton": "Registrarse en plataforma Helice",
@@ -867,7 +867,7 @@
   },
   "oralPresentationsPage": {
     "title": "Presentaciones orales",
-    "description": "Consultá las comunicaciones orales de WGIC26, con ponentes registrados, temas y material disponible.",
+    "description": "Consulta las comunicaciones orales de WGIC26, con ponentes registrados, temas y material disponible.",
     "templateTitle": "Plantilla de presentación"
   },
   "programSpecialIssuesPage": {
@@ -1667,7 +1667,7 @@
     "categoriesTitle": "Los ganadores de los WGIN Awards 2026 se reconocen en nueve categorías clave.",
     "p3": "Las nominaciones podran presentarse hasta junio de 2026 a traves del sitio oficial de los premios. Las personas ganadoras se anunciaran durante WGIC 2026 en Barcelona.",
     "moreInfo": "Para mas informacion sobre los World Green Infrastructure Awards 2026 y enviar una nominacion, visita:",
-    "joinTitle": "Sumate a la excelencia",
+    "joinTitle": "Súmate a la excelencia",
     "joinBody": "Forma parte del evento de infraestructura verde mas prestigioso de 2026.",
     "learnMore": "Saber mas",
     "categories": {
@@ -1766,7 +1766,7 @@
   },
   "postersPage": {
     "title": "Pósteres",
-    "description": "Consultá los pósters científicos confirmados de WGIC26, con autores y material disponible.",
+    "description": "Consulta los pósters científicos confirmados de WGIC26, con autores y material disponible.",
     "comingSoon": "No hay registros de pósters disponibles en este archivo.",
     "printTitle": "Instrucciones de impresión de pósters (archivo)",
     "printText": "La impresión de los pósters y su traslado al congreso eran responsabilidad de cada autor. La organización no ofrecía servicio de impresión de pósters.",
