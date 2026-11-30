@@ -1,5 +1,30 @@
 {
+  "galleryPage": {
+    "eyebrow": "Memórias do WGIC26",
+    "headline": "O congresso,",
+    "headlineAccent": "em imagens.",
+    "browseHint": "Escolha uma foto para explorar",
+    "keyboardHint": "Setas para navegar · Esc para fechar",
+    "swipeHint": "Deslize para percorrer as fotos",
+    "title": "Galeria de fotos",
+    "description": "Momentos partilhados no Congresso Mundial de Infraestrutura Verde 2026 em Barcelona e Lleida.",
+    "photoCount": "{count, plural, one {# foto} other {# fotos}}",
+    "photoAlt": "WGIC26 Barcelona-Lleida — foto {number}",
+    "photoNumber": "Foto {number}",
+    "openPhoto": "Abrir foto {number}",
+    "shownCount": "A mostrar {shown} de {total} fotos",
+    "loadMore": "Carregar mais fotos",
+    "viewerTitle": "WGIC26 em imagens",
+    "instructions": "Use as setas esquerda e direita para percorrer as fotos. Prima Escape para fechar.",
+    "close": "Fechar foto",
+    "previous": "Foto anterior",
+    "next": "Foto seguinte",
+    "shownPhoto": "Foto {number} de {total}",
+    "loading": "A carregar foto…",
+    "imageError": "Não foi possível carregar esta foto. Tente abri-la novamente ou continue para a seguinte."
+  },
   "navigation": {
+    "gallery": "Galeria de fotos",
     "about": "Sobre",
     "congress": "O Congresso",
     "wgiNetwork": "Rede WGI",
@@ -48,6 +73,7 @@
     "startingIn": "Começando em:"
   },
   "home": {
+    "exploreGallery": "Explorar fotos",
     "callForSpeakers": "Chamada para palestrantes",
     "heroTitle": "Congresso Mundial de Infraestrutura Verde 2026 Barcelona-Lleida",
     "date1": "27 a 28 de outubro de 2026",

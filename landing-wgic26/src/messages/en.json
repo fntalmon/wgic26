@@ -1,5 +1,30 @@
 {
+  "galleryPage": {
+    "eyebrow": "Memories of WGIC26",
+    "headline": "The congress,",
+    "headlineAccent": "in pictures.",
+    "browseHint": "Select a photo to explore",
+    "keyboardHint": "Arrow keys to browse · Esc to close",
+    "swipeHint": "Swipe to browse",
+    "title": "Photo gallery",
+    "description": "Moments shared at the World Green Infrastructure Congress 2026 in Barcelona and Lleida.",
+    "photoCount": "{count, plural, one {# photo} other {# photos}}",
+    "photoAlt": "WGIC26 Barcelona-Lleida — photo {number}",
+    "photoNumber": "Photo {number}",
+    "openPhoto": "Open photo {number}",
+    "shownCount": "Showing {shown} of {total} photos",
+    "loadMore": "Load more photos",
+    "viewerTitle": "WGIC26 in pictures",
+    "instructions": "Use the left and right arrow keys to browse the photos. Press Escape to close.",
+    "close": "Close photo",
+    "previous": "Previous photo",
+    "next": "Next photo",
+    "shownPhoto": "Photo {number} of {total}",
+    "loading": "Loading photo…",
+    "imageError": "This photo could not be loaded. Try opening it again or continue to the next photo."
+  },
   "navigation": {
+    "gallery": "Photo gallery",
     "about": "About",
     "congress": "The Congress",
     "wgiNetwork": "WGI Network",
@@ -48,6 +73,7 @@
     "startingIn": "Starting in:"
   },
   "home": {
+    "exploreGallery": "Explore photos",
     "callForSpeakers": "Call for speakers",
     "heroTitle": "World Green Infrastructure Congress 2026 Barcelona-Lleida",
     "date1": "27-28 Oct 2026",

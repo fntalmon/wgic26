@@ -1,0 +1,209 @@
+﻿{
+    "domain":  "wgic26.barcelona",
+    "note":  "Public DNS baseline only; this is not a complete authoritative zone export.",
+    "queries":  [
+                    {
+                        "name":  "wgic26.barcelona",
+                        "type":  "NS",
+                        "records":  [
+                                        {
+                                            "Name":  "wgic26.barcelona",
+                                            "Type":  2,
+                                            "TTL":  3600,
+                                            "IPAddress":  null,
+                                            "NameHost":  "ns52.domaincontrol.com",
+                                            "NameExchange":  null,
+                                            "Preference":  null,
+                                            "Strings":  null
+                                        },
+                                        {
+                                            "Name":  "wgic26.barcelona",
+                                            "Type":  2,
+                                            "TTL":  3600,
+                                            "IPAddress":  null,
+                                            "NameHost":  "ns51.domaincontrol.com",
+                                            "NameExchange":  null,
+                                            "Preference":  null,
+                                            "Strings":  null
+                                        }
+                                    ]
+                    },
+                    {
+                        "name":  "wgic26.barcelona",
+                        "type":  "A",
+                        "records":  [
+                                        {
+                                            "Name":  "wgic26.barcelona",
+                                            "Type":  1,
+                                            "TTL":  3600,
+                                            "IPAddress":  "216.198.79.1",
+                                            "NameHost":  null,
+                                            "NameExchange":  null,
+                                            "Preference":  null,
+                                            "Strings":  null
+                                        }
+                                    ]
+                    },
+                    {
+                        "name":  "wgic26.barcelona",
+                        "type":  "AAAA",
+                        "records":  [
+
+                                    ]
+                    },
+                    {
+                        "name":  "wgic26.barcelona",
+                        "type":  "MX",
+                        "records":  [
+                                        {
+                                            "Name":  "wgic26.barcelona",
+                                            "Type":  15,
+                                            "TTL":  3600,
+                                            "IPAddress":  null,
+                                            "NameHost":  null,
+                                            "NameExchange":  "alt2.aspmx.l.google.com",
+                                            "Preference":  5,
+                                            "Strings":  null
+                                        },
+                                        {
+                                            "Name":  "wgic26.barcelona",
+                                            "Type":  15,
+                                            "TTL":  3600,
+                                            "IPAddress":  null,
+                                            "NameHost":  null,
+                                            "NameExchange":  "aspmx.l.google.com",
+                                            "Preference":  1,
+                                            "Strings":  null
+                                        },
+                                        {
+                                            "Name":  "wgic26.barcelona",
+                                            "Type":  15,
+                                            "TTL":  3600,
+                                            "IPAddress":  null,
+                                            "NameHost":  null,
+                                            "NameExchange":  "alt1.aspmx.l.google.com",
+                                            "Preference":  5,
+                                            "Strings":  null
+                                        },
+                                        {
+                                            "Name":  "wgic26.barcelona",
+                                            "Type":  15,
+                                            "TTL":  3600,
+                                            "IPAddress":  null,
+                                            "NameHost":  null,
+                                            "NameExchange":  "alt3.aspmx.l.google.com",
+                                            "Preference":  10,
+                                            "Strings":  null
+                                        },
+                                        {
+                                            "Name":  "wgic26.barcelona",
+                                            "Type":  15,
+                                            "TTL":  3600,
+                                            "IPAddress":  null,
+                                            "NameHost":  null,
+                                            "NameExchange":  "alt4.aspmx.l.google.com",
+                                            "Preference":  10,
+                                            "Strings":  null
+                                        }
+                                    ]
+                    },
+                    {
+                        "name":  "wgic26.barcelona",
+                        "type":  "TXT",
+                        "records":  [
+                                        {
+                                            "Name":  "wgic26.barcelona",
+                                            "Type":  16,
+                                            "TTL":  3600,
+                                            "IPAddress":  null,
+                                            "NameHost":  null,
+                                            "NameExchange":  null,
+                                            "Preference":  null,
+                                            "Strings":  [
+                                                            "v=spf1 include:dc-aa8e722993._spfm.wgic26.barcelona ~all"
+                                                        ]
+                                        },
+                                        {
+                                            "Name":  "wgic26.barcelona",
+                                            "Type":  16,
+                                            "TTL":  3600,
+                                            "IPAddress":  null,
+                                            "NameHost":  null,
+                                            "NameExchange":  null,
+                                            "Preference":  null,
+                                            "Strings":  [
+                                                            "google-site-verification=ue7CMMmkti92KiyJCas_uCkbVupxAShf4dH13mIAdr4"
+                                                        ]
+                                        }
+                                    ]
+                    },
+                    {
+                        "name":  "wgic26.barcelona",
+                        "type":  "CAA",
+                        "records":  [
+
+                                    ],
+                        "status":  "No answer"
+                    },
+                    {
+                        "name":  "www.wgic26.barcelona",
+                        "type":  "CNAME",
+                        "records":  [
+                                        {
+                                            "Name":  "www.wgic26.barcelona",
+                                            "Type":  5,
+                                            "TTL":  3600,
+                                            "IPAddress":  null,
+                                            "NameHost":  "66c668f3a766bfc6.vercel-dns-017.com",
+                                            "NameExchange":  null,
+                                            "Preference":  null,
+                                            "Strings":  null
+                                        }
+                                    ]
+                    },
+                    {
+                        "name":  "_dmarc.wgic26.barcelona",
+                        "type":  "TXT",
+                        "records":  [
+                                        {
+                                            "Name":  "_dmarc.wgic26.barcelona",
+                                            "Type":  16,
+                                            "TTL":  3600,
+                                            "IPAddress":  null,
+                                            "NameHost":  null,
+                                            "NameExchange":  null,
+                                            "Preference":  null,
+                                            "Strings":  [
+                                                            "v=DMARC1; p=reject; adkim=r; aspf=r; rua=mailto:dmarc_rua@onsecureserver.net;"
+                                                        ]
+                                        }
+                                    ]
+                    },
+                    {
+                        "name":  "google._domainkey.wgic26.barcelona",
+                        "type":  "TXT",
+                        "records":  [
+
+                                    ],
+                        "status":  "No answer"
+                    },
+                    {
+                        "name":  "dc-aa8e722993._spfm.wgic26.barcelona",
+                        "type":  "TXT",
+                        "records":  [
+                                        {
+                                            "Name":  "dc-aa8e722993._spfm.wgic26.barcelona",
+                                            "Type":  16,
+                                            "TTL":  3600,
+                                            "IPAddress":  null,
+                                            "NameHost":  null,
+                                            "NameExchange":  null,
+                                            "Preference":  null,
+                                            "Strings":  [
+                                                            "v=spf1 include:_spf.google.com ~all"
+                                                        ]
+                                        }
+                                    ]
+                    }
+                ]
+}

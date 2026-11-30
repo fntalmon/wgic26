@@ -161,6 +161,7 @@ const Navigation = () => {
       { title: t("wginAwards"), url: "/program/wgin-awards" },
       { title: t("speakers"), url: "/program/speakers" },
       { title: t("sponsorsPartners"), url: "/sponsors" },
+      { title: t("gallery"), url: "/gallery" },
     ] },
     { title: t("news"), url: "/blog" },
   ];

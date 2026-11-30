@@ -40,6 +40,13 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
+# Cloudflare build artifacts and local secrets
+/.cloudflare-build/
+/.cloudflare-dist/
+/.wrangler/
+/.dev.vars*
+
+
 # Never publish data exports from public/ (registrations, authors, DB dumps)
 public/**/*.xlsx
 public/**/*.xls

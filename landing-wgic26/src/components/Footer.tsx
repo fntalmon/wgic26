@@ -20,6 +20,7 @@ const Footer = async () => {
     { label: nav("wginAwards"), href: "/program/wgin-awards" },
     { label: nav("speakers"), href: "/program/speakers" },
     { label: nav("sponsorsPartners"), href: "/sponsors" },
+    { label: nav("gallery"), href: "/gallery" },
     { label: t("blog"), href: "/blog" },
   ];
 

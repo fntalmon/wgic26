@@ -1,0 +1,12 @@
+Subject: Cancel Pro renewal on December 20, 2026 while retaining the current paid cycle
+
+Team: federicotalmongmailcoms-projects
+Project: wgic26
+
+I upgraded to monthly Pro on November 20, 2026 to restore service after a Hobby CPU usage pause. My Billing dashboard shows an active period of November 20–December 20, 2026.
+
+Please disable automatic Pro renewal and schedule the downgrade to Hobby at the end of this paid period, on December 20, 2026. Please keep Pro service active until that date; do not downgrade or pause the team immediately. I am not requesting deletion of the team, its projects, stores, domains, or data.
+
+The dashboard's Downgrade confirmation says I would immediately lose access to Pro features, so I cancelled that dialog. Your current Terms sections 18.1 and 19.1 describe downgrade at the next renewal date. Please confirm the effective date, that there will be no second monthly Pro platform fee, and any prerequisites for keeping the existing projects and connected store on Hobby.
+
+If this scheduling cannot be done, please explain the available end-of-cycle cancellation procedure before changing the plan.

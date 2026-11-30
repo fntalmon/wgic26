@@ -177,6 +177,14 @@ export default function AgendaClient({
       return;
     }
 
+    // The page already includes the archived session details. Avoid a second
+    // server request, including on static hosting.
+    if (Array.isArray(selectedSession.speakers)) {
+      setDetailSpeakers(selectedSession.speakers);
+      setLoadingSpeakers(false);
+      return;
+    }
+
     const controller = new AbortController();
     setLoadingSpeakers(true);
     setDetailSpeakers([]);

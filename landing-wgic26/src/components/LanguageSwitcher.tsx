@@ -31,6 +31,12 @@ export function LanguageSwitcher() {
     document.cookie = `${localeCookieName}=${nextLocale}; path=/; max-age=31536000; SameSite=Lax`;
     document.cookie = `${localeManualCookieName}=1; path=/; max-age=31536000; SameSite=Lax`;
 
+    // Static hosting selects a prebuilt language at the edge, at the same URL.
+    if (process.env.NEXT_PUBLIC_STATIC_SITE === "1") {
+      window.location.reload();
+      return;
+    }
+
     startTransition(() => {
       router.refresh();
     });

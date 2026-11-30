@@ -1,0 +1,20 @@
+Subject: Request one-time Hobby usage boost to unpause WGIC26 after CPU migration
+
+Hello Vercel Support,
+
+Please review whether my Hobby team federicotalmongmailcoms-projects is eligible for the one-time usage boost described in your Community handbook, so that the team can be unpaused without upgrading to a paid plan.
+
+On 20 November 2026, the account was paused at 102% of the included 4 hours of Fluid Active CPU. The notification gives 20 December 2026 as the unpause date. The wgic26 project now returns HTTP 402 DEPLOYMENT_DISABLED on wgic26.barcelona and www.wgic26.barcelona.
+
+Before the pause, I moved the public website rendering and form/API processing to a prebuilt multilingual Cloudflare Worker. A project-level CDN rewrite is already published in Vercel, restricted to these two public hostnames:
+  source regex: ^/(.*)$
+  destination: https://wgic26.landing-wgic26.workers.dev/$1
+  rule ID: 7d2ea9b7-00aa-4483-8c79-d7e09a730c62
+
+The bridge was tested successfully before the pause: public pages in five languages, JavaScript assets, React navigation, form validation, SMTP authentication without sending email, and authenticated Redis connectivity. Responses under the public domain included Cloudflare headers. The Worker remains live and returns HTTP 200 directly. The account-level pause currently blocks the CDN bridge as well.
+
+The public-domain rewrite runs before the deployment routes and should prevent those visits from invoking the Next.js rendering functions. I am not claiming that historical CPU usage has reset or that every other team workload has been removed.
+
+Could you apply the one-time Hobby usage boost and unpause the team, or confirm the exact free recovery options available? Please do not enroll the account in Pro, a paid trial, or any paid add-on. If the team can be restored, I will verify the existing bridge and its usage again.
+
+Thank you.

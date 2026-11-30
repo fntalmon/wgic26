@@ -1,0 +1,129 @@
+﻿{
+    "domain":  "wgic26.org",
+    "capturedAt":  "2026-11-20T19:02:25.8877555Z",
+    "note":  "Public DNS baseline only; not a complete zone export.",
+    "records":  [
+                    {
+                        "Name":  "wgic26.org",
+                        "Type":  2,
+                        "TTL":  3600,
+                        "NameHost":  "ns65.domaincontrol.com",
+                        "IPAddress":  null,
+                        "NameExchange":  null,
+                        "Preference":  null,
+                        "Strings":  null
+                    },
+                    {
+                        "Name":  "wgic26.org",
+                        "Type":  2,
+                        "TTL":  3600,
+                        "NameHost":  "ns66.domaincontrol.com",
+                        "IPAddress":  null,
+                        "NameExchange":  null,
+                        "Preference":  null,
+                        "Strings":  null
+                    },
+                    {
+                        "Name":  "wgic26.org",
+                        "Type":  1,
+                        "TTL":  3600,
+                        "NameHost":  null,
+                        "IPAddress":  "76.223.105.230",
+                        "NameExchange":  null,
+                        "Preference":  null,
+                        "Strings":  null
+                    },
+                    {
+                        "Name":  "wgic26.org",
+                        "Type":  1,
+                        "TTL":  3600,
+                        "NameHost":  null,
+                        "IPAddress":  "13.248.243.5",
+                        "NameExchange":  null,
+                        "Preference":  null,
+                        "Strings":  null
+                    },
+                    {
+                        "Name":  "wgic26.org",
+                        "Type":  6,
+                        "TTL":  600,
+                        "NameHost":  null,
+                        "IPAddress":  null,
+                        "NameExchange":  null,
+                        "Preference":  null,
+                        "Strings":  null
+                    },
+                    {
+                        "Name":  "wgic26.org",
+                        "Type":  15,
+                        "TTL":  600,
+                        "NameHost":  null,
+                        "IPAddress":  null,
+                        "NameExchange":  "mx3.zoho.com",
+                        "Preference":  50,
+                        "Strings":  null
+                    },
+                    {
+                        "Name":  "wgic26.org",
+                        "Type":  15,
+                        "TTL":  600,
+                        "NameHost":  null,
+                        "IPAddress":  null,
+                        "NameExchange":  "mx2.zoho.com",
+                        "Preference":  20,
+                        "Strings":  null
+                    },
+                    {
+                        "Name":  "wgic26.org",
+                        "Type":  15,
+                        "TTL":  600,
+                        "NameHost":  null,
+                        "IPAddress":  null,
+                        "NameExchange":  "mx.zoho.com",
+                        "Preference":  10,
+                        "Strings":  null
+                    },
+                    {
+                        "Name":  "wgic26.org",
+                        "Type":  16,
+                        "TTL":  3600,
+                        "NameHost":  null,
+                        "IPAddress":  null,
+                        "NameExchange":  null,
+                        "Preference":  null,
+                        "Strings":  [
+                                        "v=spf1 include:dc-8e814c8572._spfm.wgic26.org include:zcsend.net ~all"
+                                    ]
+                    },
+                    {
+                        "Name":  "wgic26.org",
+                        "Type":  16,
+                        "TTL":  3600,
+                        "NameHost":  null,
+                        "IPAddress":  null,
+                        "NameExchange":  null,
+                        "Preference":  null,
+                        "Strings":  [
+                                        "zoho-verification=zb94331536.zmverify.zoho.com"
+                                    ]
+                    },
+                    {
+                        "Name":  "www.wgic26.org",
+                        "Type":  5,
+                        "TTL":  3600,
+                        "NameHost":  "wgic26.org",
+                        "IPAddress":  null,
+                        "Strings":  null
+                    },
+                    {
+                        "Name":  "_dmarc.wgic26.org",
+                        "Type":  16,
+                        "TTL":  3600,
+                        "NameHost":  null,
+                        "IPAddress":  null,
+                        "Strings":  [
+                                        "v=DMARC1; p=quarantine; adkim=r; aspf=r; rua=mailto:dmarc_rua@onsecureserver.net;"
+                                    ]
+                    }
+                ]
+}

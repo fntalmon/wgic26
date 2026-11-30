@@ -1,5 +1,30 @@
 {
+  "galleryPage": {
+    "eyebrow": "Records del WGIC26",
+    "headline": "El congrés,",
+    "headlineAccent": "en imatges.",
+    "browseHint": "Tria una foto per explorar",
+    "keyboardHint": "Fletxes per navegar · Esc per tancar",
+    "swipeHint": "Llisca per recórrer les fotos",
+    "title": "Galeria de fotos",
+    "description": "Moments compartits al Congrés Mundial d’Infraestructura Verda 2026 a Barcelona i Lleida.",
+    "photoCount": "{count, plural, one {# foto} other {# fotos}}",
+    "photoAlt": "WGIC26 Barcelona-Lleida — foto {number}",
+    "photoNumber": "Foto {number}",
+    "openPhoto": "Obre la foto {number}",
+    "shownCount": "Es mostren {shown} de {total} fotos",
+    "loadMore": "Carrega més fotos",
+    "viewerTitle": "WGIC26 en imatges",
+    "instructions": "Fes servir les fletxes esquerra i dreta per recórrer les fotos. Prem Escape per tancar.",
+    "close": "Tanca la foto",
+    "previous": "Foto anterior",
+    "next": "Foto següent",
+    "shownPhoto": "Foto {number} de {total}",
+    "loading": "S’està carregant la foto…",
+    "imageError": "No s’ha pogut carregar aquesta foto. Torna-la a obrir o continua amb la següent."
+  },
   "navigation": {
+    "gallery": "Galeria de fotos",
     "about": "Sobre",
     "congress": "El Congrés",
     "wgiNetwork": "Xarxa WGI",
@@ -48,6 +73,7 @@
     "startingIn": "Comença en:"
   },
   "home": {
+    "exploreGallery": "Explora les fotos",
     "callForSpeakers": "Crida a oradors",
     "heroTitle": "Congrés Mundial d'Infraestructura Verda 2026 Barcelona-Lleida",
     "date1": "27-28 oct 2026",

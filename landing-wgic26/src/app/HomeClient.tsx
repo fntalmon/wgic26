@@ -71,9 +71,10 @@ export default function HomeClient() {
           <h1 className="uppercase font-normal text-3xl md:text-5xl">{t("archiveTitle")}</h1>
           <p className="text-white/80 max-w-4xl">{t("archiveIntro")}</p>
           <p className="text-white/70 max-w-4xl">{t("closingText")}</p>
-          <div className="flex flex-col sm:flex-row gap-4">
+          <div className="flex flex-col sm:flex-row sm:flex-wrap sm:justify-center gap-4">
             <Button asChild size="lg"><Link href="/program/oral-presentations">{t("explorePapers")}</Link></Button>
             <Button asChild variant="secondary" size="lg"><Link href="/program/posters">{t("explorePosters")}</Link></Button>
+            <Button asChild variant="secondary" size="lg"><Link href="/gallery">{t("exploreGallery")}</Link></Button>
           </div>
         </div>
       </section>

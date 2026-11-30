@@ -1,0 +1,18 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "wgic26",
+  "main": ".cloudflare-dist/worker.js",
+  "account_id": "1aac42182a5092dd6ea135b7d7053e3a",
+  "compatibility_date": "2026-11-20",
+  "compatibility_flags": ["nodejs_compat", "nodejs_compat_populate_process_env"],
+  "workers_dev": true,
+  "assets": {
+    "directory": ".cloudflare-dist/assets",
+    "binding": "ASSETS",
+    "html_handling": "none",
+    "not_found_handling": "none",
+    "run_worker_first": ["/*", "!/_next/*", "!/img/*", "!/images/*", "!/newsletters/*"]
+  },
+  "triggers": { "crons": ["0 9 * * 5"] },
+  "observability": { "enabled": true, "head_sampling_rate": 0.01 }
+}
