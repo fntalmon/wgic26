@@ -9,7 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/program/posters", "/program/special-issues", "/program/topics",
     "/program/congress", "/program/workshops", "/program/technical-visits",
     "/program/innovation-day", "/program/wgin-awards", "/program/speakers",
-    "/sponsors", "/blog", "/gallery", "/privacy", "/terms",
+    "/sponsors", "/blog", "/gallery", "/contact", "/privacy", "/terms",
     ...getPostSlugs().map((slug) => `/blog/${slug}`),
   ];
   return routes.map((route) => ({ url: `https://www.wgic26.barcelona${route}` }));

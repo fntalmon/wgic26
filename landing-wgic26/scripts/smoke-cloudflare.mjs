@@ -3,7 +3,7 @@ import fs from 'node:fs/promises';
 import { parseEnv } from 'node:util';
 
 const base = process.env.WGIC_PREVIEW_URL || 'http://127.0.0.1:8787';
-for (const pathname of ['/', '/program/congress', '/program/speakers', '/sponsors', '/blog', '/program/congress.txt', '/robots.txt', '/sitemap.xml']) {
+for (const pathname of ['/', '/contact', '/program/congress', '/program/speakers', '/sponsors', '/blog', '/program/congress.txt', '/robots.txt', '/sitemap.xml']) {
   const response = await fetch(base + pathname, { headers: { 'accept-language': 'en', cookie: 'NEXT_LOCALE=en; NEXT_LOCALE_MANUAL=1' } });
   assert.equal(response.status, 200, pathname);
   const text = await response.text();
@@ -12,7 +12,7 @@ for (const pathname of ['/', '/program/congress', '/program/speakers', '/sponsor
 }
 for (const pathname of ['/api/newsletter', '/api/interest-form', '/api/exhibitor-pack']) {
   const response = await fetch(base + pathname, { method: 'POST', headers: { 'Content-Type': 'application/json', Origin: new URL(base).origin }, body: '{}' });
-  assert.equal(response.status, 400, `${pathname} must validate without sending or persisting data`);
+  assert.equal(response.status, pathname === '/api/newsletter' ? 400 : 410, `${pathname} must respond without sending or persisting data`);
 }
 assert.equal((await fetch(base + '/api/newsletter', { method: 'POST', headers: { 'Content-Type': 'application/json', Origin: 'https://unrelated.example' }, body: '{}' })).status, 403);
 assert.equal((await fetch(base + '/api/newsletter/weekly-report')).status, 401);

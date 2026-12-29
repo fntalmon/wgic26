@@ -229,6 +229,11 @@
     "archivePhoto2": "Participants à un atelier du WGIC26",
     "archivePhoto3": "Conversation sur un stand d’exposition"
   },
+  "contactPage": {
+    "title": "Contact",
+    "notice": "Le congrès WGIC26 est terminé. Les anciennes adresses e-mail du congrès vont être désactivées.",
+    "emailIntro": "Pour toute question ultérieure sur le congrès, écrivez à cette adresse :"
+  },
   "footer": {
     "title": "Congrès mondial des infrastructures vertes 2026 Barcelone-Lleida",
     "date": "27-30 octobre 2026",
@@ -239,8 +244,6 @@
     "workshops": "Ateliers",
     "technicalVisits": "Visites techniques",
     "blog": "Actualités",
-    "letsTalk": "Parlons",
-    "infoEmail": "info@wgic26.org",
     "keyDates": "Dates clés",
     "stayUpdated": "Réseaux sociaux",
     "registerNewsletter": "Inscrivez-vous à notre Newsletter",
@@ -536,15 +539,15 @@
     "faq": [
       {
         "q": "J'ai un problème avec mon inscription",
-        "a": "Écrivez à info@wgic26.org et nous vous aiderons."
+        "a": "Écrivez à wgic26.economics@udl.cat et nous vous aiderons."
       },
       {
         "q": "J'ai besoin d'une facture ou d'un justificatif de paiement",
-        "a": "Si vous avez besoin d'une facture ou d'un justificatif de paiement, écrivez à wgic2026.economics@udl.cat."
+        "a": "Si vous avez besoin d'une facture ou d'un justificatif de paiement, écrivez à wgic26.economics@udl.cat."
       },
       {
         "q": "Puis-je obtenir le remboursement de mes frais d'inscription ?",
-        "a": "Les frais d'inscription peuvent être remboursés pour les annulations reçues avant le 15 octobre 2026. À partir du 15 octobre, les remboursements ne sont plus possibles.\n\nSi vous ne pouvez pas participer, votre inscription ne pourra pas être remboursée après cette date. Des questions sur votre inscription ? Écrivez-nous à info@wgic26.org."
+        "a": "Les frais d'inscription peuvent être remboursés pour les annulations reçues avant le 15 octobre 2026. À partir du 15 octobre, les remboursements ne sont plus possibles.\n\nSi vous ne pouvez pas participer, votre inscription ne pourra pas être remboursée après cette date. Des questions sur votre inscription ? Écrivez-nous à wgic26.economics@udl.cat."
       },
       {
         "q": "Les visites techniques sont-elles incluses dans mon inscription au congrès ?",
@@ -663,7 +666,7 @@
       },
       "cancel": {
         "question": "Puis-je annuler ou obtenir un remboursement?",
-        "answer": "Une fois le paiement effectué, les remboursements ne sont pas possibles. En cas de situation exceptionnelle, contactez-nous à inquiry@wgic26.org."
+        "answer": "Une fois le paiement effectué, les remboursements ne sont pas possibles. En cas de situation exceptionnelle, contactez-nous à wgic26.economics@udl.cat."
       },
       "meals": {
         "question": "Les repas sont-ils inclus?",
@@ -671,7 +674,7 @@
       },
       "invoice": {
         "question": "Ai-je besoin d'une facture?",
-        "answer": "Vous pouvez demander une facture dans le formulaire de paiement Helice. Si vous avez besoin d'aide, écrivez à wgic2026.economics@udl.cat ou inquiry@wgic26.org."
+        "answer": "Vous pouvez demander une facture dans le formulaire de paiement Helice. Si vous avez besoin d'aide, écrivez à wgic26.economics@udl.cat."
       },
       "dividerLabel": "QUESTIONS FRÉQUEMMENT POSÉES",
       "presenting": {
@@ -777,7 +780,6 @@
     "privacyTitle": "politique de confidentialité",
     "termsTitle": "Conditions générales",
     "comingSoon": "À venir",
-    "contactEmail": "hola@wgic26.barcelona",
     "lastUpdated": "Dernière mise à jour",
     "privacyIntro": "Conformément au règlement (UE) 2016/679 (RGPD), les utilisateurs et participants au Congrès mondial des infrastructures vertes 2026 (WGIC26) sont informés du traitement de leurs données personnelles.",
     "controllerTitle": "1. Responsable du traitement et autres intervenants",
@@ -842,7 +844,7 @@
     "title": "Voyage",
     "description": "Les informations de voyage seront bientôt disponibles.",
     "comingSoon": "À venir",
-    "contactEmail": "hola@wgic26.barcelona"
+    "contactEmail": "wgic26.economics@udl.cat"
   },
   "programActivitiesPage": {
     "title": "Activités",

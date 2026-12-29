@@ -229,6 +229,11 @@
     "archivePhoto2": "Participants en un taller del WGIC26",
     "archivePhoto3": "Conversa en un estand d’expositors"
   },
+  "contactPage": {
+    "title": "Contacte",
+    "notice": "El congrés WGIC26 ha acabat. Els comptes de correu antics del congrés es desactivaran.",
+    "emailIntro": "Per a qualsevol consulta futura sobre el congrés, escriu a aquesta adreça:"
+  },
   "footer": {
     "title": "Congrés Mundial d'Infraestructura Verda 2026 Barcelona-Lleida",
     "date": "27-30 OCT 2026",
@@ -239,8 +244,6 @@
     "workshops": "Tallers",
     "technicalVisits": "Visites tècniques",
     "blog": "Notícies",
-    "letsTalk": "Parlem",
-    "infoEmail": "info@wgic26.org",
     "keyDates": "Dates clau",
     "stayUpdated": "Xarxes socials",
     "registerNewsletter": "Subscriu-te a la nostra Newsletter",
@@ -536,15 +539,15 @@
     "faq": [
       {
         "q": "Tinc un problema amb la meva inscripció",
-        "a": "Escriu a info@wgic26.org i t'ajudarem."
+        "a": "Escriu a wgic26.economics@udl.cat i t'ajudarem."
       },
       {
         "q": "Necessito una factura o un justificant de pagament",
-        "a": "Si necessites una factura o un justificant de pagament, escriu a wgic2026.economics@udl.cat."
+        "a": "Si necessites una factura o un justificant de pagament, escriu a wgic26.economics@udl.cat."
       },
       {
         "q": "Puc rebre un reemborsament de la meva quota d'inscripció?",
-        "a": "Les quotes d'inscripció es poden reemborsar en cas de cancel·lacions rebudes abans del 15 d'octubre de 2026. A partir del 15 d'octubre ja no és possible sol·licitar reemborsaments.\n\nSi no pots assistir-hi, la teva inscripció no es podrà reemborsar després d'aquesta data. Tens dubtes sobre la teva inscripció? Escriu-nos a info@wgic26.org."
+        "a": "Les quotes d'inscripció es poden reemborsar en cas de cancel·lacions rebudes abans del 15 d'octubre de 2026. A partir del 15 d'octubre ja no és possible sol·licitar reemborsaments.\n\nSi no pots assistir-hi, la teva inscripció no es podrà reemborsar després d'aquesta data. Tens dubtes sobre la teva inscripció? Escriu-nos a wgic26.economics@udl.cat."
       },
       {
         "q": "Les visites tècniques estan incloses en la meva inscripció al congrés?",
@@ -663,7 +666,7 @@
       },
       "cancel": {
         "question": "Puc cancel·lar o sol·licitar un reemborsament?",
-        "answer": "Un cop realitzat el pagament, no és possible fer reemborsaments. Si tens una situació excepcional, escriu-nos a inquiry@wgic26.org."
+        "answer": "Un cop realitzat el pagament, no és possible fer reemborsaments. Si tens una situació excepcional, escriu-nos a wgic26.economics@udl.cat."
       },
       "meals": {
         "question": "Inclou els àpats?",
@@ -671,7 +674,7 @@
       },
       "invoice": {
         "question": "Necessito factura?",
-        "answer": "Pots sol·licitar la factura al formulari de pagament d'Helice. Si necessites ajuda, escriu a wgic2026.economics@udl.cat o a inquiry@wgic26.org."
+        "answer": "Pots sol·licitar la factura al formulari de pagament d'Helice. Si necessites ajuda, escriu a wgic26.economics@udl.cat."
       },
       "dividerLabel": "PREGUNTES FREQÜENTS",
       "presenting": {
@@ -777,7 +780,6 @@
     "privacyTitle": "Política de privacitat",
     "termsTitle": "Termes i condicions",
     "comingSoon": "Pròximament",
-    "contactEmail": "hola@wgic26.barcelona",
     "lastUpdated": "Ultima actualitzacio",
     "privacyIntro": "En compliment del Reglament (UE) 2016/679 (RGPD), s'informa els usuaris i participants del World Green Infrastructure Congress 2026 (WGIC26) sobre el tractament de les seves dades personals.",
     "controllerTitle": "1. Responsable i altres intervinents en el tractament",
@@ -842,7 +844,7 @@
     "title": "Viatge",
     "description": "La informació de viatge estarà disponible aviat.",
     "comingSoon": "Pròximament",
-    "contactEmail": "hola@wgic26.barcelona"
+    "contactEmail": "wgic26.economics@udl.cat"
   },
   "programActivitiesPage": {
     "title": "Activitats",

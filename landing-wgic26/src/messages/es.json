@@ -229,6 +229,11 @@
     "archivePhoto2": "Participantes en un taller de WGIC26",
     "archivePhoto3": "Conversación en un stand de expositores"
   },
+  "contactPage": {
+    "title": "Contacto",
+    "notice": "El congreso WGIC26 ha finalizado. Las antiguas cuentas de correo del congreso se van a desactivar.",
+    "emailIntro": "Para cualquier consulta futura sobre el congreso, escribe a esta dirección:"
+  },
   "footer": {
     "title": "Congreso Mundial de Infraestructura Verde 2026 Barcelona-Lleida",
     "date": "27-30 OCT 2026",
@@ -239,8 +244,6 @@
     "workshops": "Talleres",
     "technicalVisits": "Visitas técnicas",
     "blog": "Noticias",
-    "letsTalk": "Hablemos",
-    "infoEmail": "info@wgic26.org",
     "keyDates": "Fechas clave",
     "stayUpdated": "Redes sociales",
     "registerNewsletter": "Suscríbete a nuestra Newsletter",
@@ -536,15 +539,15 @@
     "faq": [
       {
         "q": "Tengo un problema con mi inscripción",
-        "a": "Escribe a info@wgic26.org y te ayudaremos."
+        "a": "Escribe a wgic26.economics@udl.cat y te ayudaremos."
       },
       {
         "q": "Necesito una factura o un justificante de pago",
-        "a": "Si necesitas una factura o un justificante de pago, escribe a wgic2026.economics@udl.cat."
+        "a": "Si necesitas una factura o un justificante de pago, escribe a wgic26.economics@udl.cat."
       },
       {
         "q": "¿Puedo recibir un reembolso de mi cuota de inscripción?",
-        "a": "Las cuotas de inscripción pueden reembolsarse en caso de cancelaciones recibidas antes del 15 de octubre de 2026. A partir del 15 de octubre ya no es posible solicitar reembolsos.\n\nSi no puedes asistir, tu inscripción no podrá reembolsarse después de esa fecha. ¿Tienes dudas sobre tu inscripción? Escríbenos a info@wgic26.org."
+        "a": "Las cuotas de inscripción pueden reembolsarse en caso de cancelaciones recibidas antes del 15 de octubre de 2026. A partir del 15 de octubre ya no es posible solicitar reembolsos.\n\nSi no puedes asistir, tu inscripción no podrá reembolsarse después de esa fecha. ¿Tienes dudas sobre tu inscripción? Escríbenos a wgic26.economics@udl.cat."
       },
       {
         "q": "¿Las visitas técnicas están incluidas en mi inscripción al congreso?",
@@ -600,7 +603,7 @@
       },
       "cancel": {
         "question": "¿Puedo cancelar o solicitar un reembolso?",
-        "answer": "Una vez realizado el pago, no es posible realizar reembolsos. Si tienes una situación excepcional, escríbenos a inquiry@wgic26.org."
+        "answer": "Una vez realizado el pago, no es posible realizar reembolsos. Si tienes una situación excepcional, escríbenos a wgic26.economics@udl.cat."
       },
       "meals": {
         "question": "¿Incluye comidas?",
@@ -608,7 +611,7 @@
       },
       "invoice": {
         "question": "¿Necesito factura?",
-        "answer": "Puedes solicitar la factura en el formulario de pago de Helice. Si necesitas ayuda, escribe a wgic2026.economics@udl.cat o a inquiry@wgic26.org."
+        "answer": "Puedes solicitar la factura en el formulario de pago de Helice. Si necesitas ayuda, escribe a wgic26.economics@udl.cat."
       },
       "dividerLabel": "PREGUNTAS FRECUENTES",
       "presenting": {
@@ -777,7 +780,6 @@
     "privacyTitle": "Politica de privacidad",
     "termsTitle": "Terminos y condiciones",
     "comingSoon": "Proximamente",
-    "contactEmail": "hola@wgic26.barcelona",
     "lastUpdated": "Ultima actualizacion",
     "privacyIntro": "En cumplimiento del Reglamento (UE) 2016/679 (RGPD), se informa a los usuarios y participantes del World Green Infrastructure Congress 2026 (WGIC26) sobre el tratamiento de sus datos personales.",
     "controllerTitle": "1. Responsable y otros intervinientes en el tratamiento",
@@ -842,7 +844,7 @@
     "title": "Viaje",
     "description": "La informacion de viaje estara disponible pronto.",
     "comingSoon": "Proximamente",
-    "contactEmail": "hola@wgic26.barcelona"
+    "contactEmail": "wgic26.economics@udl.cat"
   },
   "programActivitiesPage": {
     "title": "Actividades",

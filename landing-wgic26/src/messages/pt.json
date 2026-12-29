@@ -229,6 +229,11 @@
     "archivePhoto2": "Participantes numa oficina do WGIC26",
     "archivePhoto3": "Conversa num stand de expositores"
   },
+  "contactPage": {
+    "title": "Contacto",
+    "notice": "O congresso WGIC26 terminou. As antigas contas de e-mail do congresso serão desativadas.",
+    "emailIntro": "Para futuras questões sobre o congresso, escreva para este endereço:"
+  },
   "footer": {
     "title": "Congresso Mundial de Infraestrutura Verde 2026 Barcelona-Lleida",
     "date": "27 a 30 de outubro de 2026",
@@ -239,8 +244,6 @@
     "workshops": "Oficinas",
     "technicalVisits": "Visitas Técnicas",
     "blog": "Notícias",
-    "letsTalk": "Vamos conversar",
-    "infoEmail": "info@wgic26.org",
     "keyDates": "Datas importantes",
     "stayUpdated": "Redes sociais",
     "registerNewsletter": "Inscreva-se na nossa Newsletter",
@@ -536,15 +539,15 @@
     "faq": [
       {
         "q": "Tenho um problema com a minha inscrição",
-        "a": "Escreva para info@wgic26.org e ajudaremos."
+        "a": "Escreva para wgic26.economics@udl.cat e ajudaremos."
       },
       {
         "q": "Preciso de uma fatura ou de um comprovativo de pagamento",
-        "a": "Se precisar de uma fatura ou de um comprovativo de pagamento, escreva para wgic2026.economics@udl.cat."
+        "a": "Se precisar de uma fatura ou de um comprovativo de pagamento, escreva para wgic26.economics@udl.cat."
       },
       {
         "q": "Posso receber o reembolso da minha taxa de inscrição?",
-        "a": "As taxas de inscrição podem ser reembolsadas em caso de cancelamentos recebidos antes de 15 de outubro de 2026. A partir de 15 de outubro, deixa de ser possível solicitar reembolsos.\n\nSe não puder comparecer, a sua inscrição não poderá ser reembolsada depois dessa data. Tem dúvidas sobre a sua inscrição? Escreva para info@wgic26.org."
+        "a": "As taxas de inscrição podem ser reembolsadas em caso de cancelamentos recebidos antes de 15 de outubro de 2026. A partir de 15 de outubro, deixa de ser possível solicitar reembolsos.\n\nSe não puder comparecer, a sua inscrição não poderá ser reembolsada depois dessa data. Tem dúvidas sobre a sua inscrição? Escreva para wgic26.economics@udl.cat."
       },
       {
         "q": "As visitas técnicas estão incluídas na minha inscrição no congresso?",
@@ -663,7 +666,7 @@
       },
       "cancel": {
         "question": "Posso cancelar ou pedir reembolso?",
-        "answer": "Após o pagamento, não é possível reembolso. Se tiver uma situação excecional, contacte-nos em inquiry@wgic26.org."
+        "answer": "Após o pagamento, não é possível reembolso. Se tiver uma situação excecional, contacte-nos em wgic26.economics@udl.cat."
       },
       "meals": {
         "question": "As refeições estão incluídas?",
@@ -671,7 +674,7 @@
       },
       "invoice": {
         "question": "Preciso de fatura?",
-        "answer": "Pode solicitar a fatura no formulário de pagamento da Helice. Se precisar de ajuda, envie um e-mail para wgic2026.economics@udl.cat ou inquiry@wgic26.org."
+        "answer": "Pode solicitar a fatura no formulário de pagamento da Helice. Se precisar de ajuda, envie um e-mail para wgic26.economics@udl.cat."
       },
       "dividerLabel": "PERGUNTAS FREQUENTES",
       "presenting": {
@@ -777,7 +780,6 @@
     "privacyTitle": "política de Privacidade",
     "termsTitle": "Termos e condições",
     "comingSoon": "Em breve",
-    "contactEmail": "hola@wgic26.barcelona",
     "lastUpdated": "Última atualização",
     "privacyIntro": "Em conformidade com o Regulamento (UE) 2016/679 (GDPR), os utilizadores e participantes do World Green Infrastructure Congress 2026 (WGIC26) são informados sobre o tratamento dos seus dados pessoais.",
     "controllerTitle": "1. Responsável e outros intervenientes no tratamento",
@@ -842,7 +844,7 @@
     "title": "Viagem",
     "description": "Informações sobre viagens estarão disponíveis em breve.",
     "comingSoon": "Em breve",
-    "contactEmail": "hola@wgic26.barcelona"
+    "contactEmail": "wgic26.economics@udl.cat"
   },
   "programActivitiesPage": {
     "title": "Atividades",

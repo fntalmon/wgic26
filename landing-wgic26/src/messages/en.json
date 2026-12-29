@@ -229,6 +229,11 @@
     "archivePhoto2": "Participants at a WGIC26 workshop",
     "archivePhoto3": "Conversation at an exhibitor stand"
   },
+  "contactPage": {
+    "title": "Contact",
+    "notice": "WGIC26 has ended. The former congress email accounts are being retired.",
+    "emailIntro": "For any future enquiries about the congress, please use this email address:"
+  },
   "footer": {
     "title": "World Green Infrastructure Congress 2026 Barcelona-Lleida",
     "date": "27-30 OCT 2026",
@@ -239,8 +244,6 @@
     "workshops": "Workshops",
     "technicalVisits": "Technical Visits",
     "blog": "News",
-    "letsTalk": "Let's Talk",
-    "infoEmail": "info@wgic26.org",
     "keyDates": "Key Dates",
     "stayUpdated": "Social media",
     "registerNewsletter": "Register to our Newsletter",
@@ -536,15 +539,15 @@
     "faq": [
       {
         "q": "I have a problem with my registration",
-        "a": "Write to info@wgic26.org and we will help you."
+        "a": "Write to wgic26.economics@udl.cat and we will help you."
       },
       {
         "q": "I need an invoice or a proof of payment",
-        "a": "If you need an invoice or a proof of payment, write to wgic2026.economics@udl.cat."
+        "a": "If you need an invoice or a proof of payment, write to wgic26.economics@udl.cat."
       },
       {
         "q": "Can I get a refund of my registration fee?",
-        "a": "Registration fees can be refunded for cancellations received before 15 October 2026. From 15 October onwards, refunds are no longer available.\n\nIf you can’t attend, your registration can’t be refunded after that date. Questions about your registration? Write to us at info@wgic26.org."
+        "a": "Registration fees can be refunded for cancellations received before 15 October 2026. From 15 October onwards, refunds are no longer available.\n\nIf you can’t attend, your registration can’t be refunded after that date. Questions about your registration? Write to us at wgic26.economics@udl.cat."
       },
       {
         "q": "Are the technical visits included in my congress registration?",
@@ -600,7 +603,7 @@
       },
       "cancel": {
         "question": "Can I cancel or get a refund?",
-        "answer": "Once payment has been made, refunds are not possible. If you have an exceptional situation, contact us at inquiry@wgic26.org."
+        "answer": "Once payment has been made, refunds are not possible. If you have an exceptional situation, contact us at wgic26.economics@udl.cat."
       },
       "meals": {
         "question": "Are meals included?",
@@ -608,7 +611,7 @@
       },
       "invoice": {
         "question": "Do I need an invoice?",
-        "answer": "You can request an invoice in the Helice checkout form. If you need assistance, email wgic2026.economics@udl.cat or inquiry@wgic26.org."
+        "answer": "You can request an invoice in the Helice checkout form. If you need assistance, email wgic26.economics@udl.cat."
       },
       "dividerLabel": "FREQUENTLY ASKED QUESTIONS",
       "presenting": {
@@ -777,7 +780,6 @@
     "privacyTitle": "Privacy Policy",
     "termsTitle": "Terms and Conditions",
     "comingSoon": "Coming soon",
-    "contactEmail": "hola@wgic26.barcelona",
     "lastUpdated": "Last updated",
     "privacyIntro": "In compliance with Regulation (EU) 2016/679 (GDPR), users and participants of the World Green Infrastructure Congress 2026 (WGIC26) are informed about the processing of their personal data.",
     "controllerTitle": "1. Controller and other parties involved in the processing",
@@ -842,7 +844,7 @@
     "title": "Travel",
     "description": "Travel information will be available soon.",
     "comingSoon": "Coming soon",
-    "contactEmail": "hola@wgic26.barcelona"
+    "contactEmail": "wgic26.economics@udl.cat"
   },
   "programActivitiesPage": {
     "title": "Activities",

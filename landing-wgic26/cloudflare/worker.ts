@@ -87,10 +87,9 @@ export async function handle(request: Request, env: Env, _ctx?: Context): Promis
         if (Number(request.headers.get('content-length') || 0) > 16384) return Response.json({ error: 'Request too large' }, { status: 413 });
         // During first deployment secrets are installed separately. Never
         // acknowledge a form that cannot yet deliver or persist its data.
-        const mailReady = process.env.ZOHO_USER && process.env.ZOHO_PASS;
         const redisReady = (process.env.KV_REST_API_URL && process.env.KV_REST_API_TOKEN) ||
           (process.env.UPSTASH_REDIS_REST_URL && process.env.UPSTASH_REDIS_REST_TOKEN);
-        if (!mailReady || (pathname === '/api/newsletter' && !redisReady)) {
+        if (pathname === '/api/newsletter' && !redisReady) {
           return Response.json({ error: 'Service temporarily unavailable. Please try again shortly.' }, { status: 503, headers: { 'Cache-Control': 'no-store' } });
         }
       } else if (pathname !== '/api/newsletter/subscribers') {

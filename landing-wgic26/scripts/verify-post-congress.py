@@ -14,6 +14,7 @@ from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
 LOCALES = ('en', 'es', 'ca', 'fr', 'pt')
+CONTACT_URL = 'mailto:wgic26.economics@udl.cat'
 BASE = sys.argv[1].rstrip('/') if len(sys.argv) > 1 else 'http://localhost:3100'
 if urlsplit(BASE).hostname not in ('localhost', '127.0.0.1', '::1'):
     raise SystemExit('This check only targets a local preview.')
@@ -70,7 +71,7 @@ def leaves(v, prefix=''):
 
 messages = {lang: json.loads((ROOT / 'src/messages' / (lang + '.json')).read_text('utf-8')) for lang in LOCALES}
 # Check every leaf for the newly maintained namespaces, including raw workshop arrays.
-for ns in ('home', 'navigation', 'footer', 'blogPage', 'workshopsPage', 'sponsorsPage'):
+for ns in ('home', 'navigation', 'footer', 'contactPage', 'blogPage', 'workshopsPage', 'sponsorsPage'):
     expected = leaves(messages['en'][ns])
     for lang in LOCALES:
         actual = leaves(messages[lang][ns])
@@ -115,7 +116,11 @@ def check_page(task):
         text = ' '.join(doc.text)
         assert not re.search(r'MISSING_MESSAGE|IntlError|TranslationError', html), 'translation error'
         assert not doc.forms, 'unexpected public form'
-        assert doc.footer_emails == ['mailto:info@wgic26.org'], ('footer contact', doc.footer_emails)
+        assert doc.footer_emails == [CONTACT_URL], ('footer contact', doc.footer_emails)
+        assert '/contact' in doc.links, 'missing contact page link'
+        if route == '/contact':
+            assert messages[lang]['contactPage']['notice'] in text, 'missing contact notice'
+            assert doc.links.count(CONTACT_URL) == 2, 'missing main contact link'
         for obsolete in ('Register now', 'Inscríbete ahora', 'Inscriu-te ara', 'Inscreva-se agora',
                          'Inscrivez-vous maintenant', 'Become a Sponsor', 'Conviértete en sponsor'):
             assert obsolete.casefold() not in text.casefold(), ('obsolete CTA', obsolete)
@@ -134,8 +139,7 @@ def check_page(task):
             assert not re.search(r'1000\+|120\+|35\+|137 |98 |507|722', text), 'unvalidated home statistic'
         if route == '/blog':
             assert messages[lang]['blogPage']['subtitle'] in text, 'blog language'
-        assert not any(href.startswith('mailto:registration@') or href.startswith('mailto:sponsorship@')
-                       for href in doc.links), 'retired contact address'
+        assert not any('@wgic26.org' in href.lower() for href in doc.links), 'retired contact address'
         if route in ('/', '/sponsors', '/exhibitors'):
             assert sum('/img/logos/FARM.jpg' in src for src in doc.images) == 1, 'missing or duplicate FARM'
         if route == '/sponsors':

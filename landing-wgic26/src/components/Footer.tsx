@@ -2,11 +2,13 @@
 import Link from "next/link";
 import React from "react";
 import { getTranslations } from "next-intl/server";
+import { congressContactEmail, congressContactHref } from "@/lib/congress-contact";
 import { NewsletterSignup } from "./NewsletterSignup";
 
 const Footer = async () => {
   const t = await getTranslations("footer");
   const nav = await getTranslations("navigation");
+  const contact = await getTranslations("contactPage");
 
   const usefulLinks: { label: string; href: string; external?: boolean }[] = [
     { label: t("papersProjects"), href: "/program/oral-presentations" },
@@ -22,10 +24,6 @@ const Footer = async () => {
     { label: nav("sponsorsPartners"), href: "/sponsors" },
     { label: nav("gallery"), href: "/gallery" },
     { label: t("blog"), href: "/blog" },
-  ];
-
-  const talkLinks = [
-    { label: t("infoEmail"), href: `mailto:${t("infoEmail")}` },
   ];
 
   const socialLinks = [
@@ -64,21 +62,20 @@ const Footer = async () => {
             </ul>
           </div>
 
-          {/* Let's Talk */}
+          {/* Contact */}
           <div className="flex flex-col gap-4">
-            <div className="uppercase text-xs text-white/40">{t("letsTalk")}</div>
-            <ul className="flex flex-col gap-3 text-xs">
-              {talkLinks.map((link) => (
-                <li key={link.href}>
-                  <a
-                    href={link.href}
-                    className="hover:underline hover:underline-offset-8 hover:decoration-2 hover:decoration-potus"
-                  >
-                    {link.label}
-                  </a>
-                </li>
-              ))}
-            </ul>
+            <Link href="/contact" className="uppercase text-xs text-white/40 hover:underline hover:underline-offset-4">
+              {contact("title")}
+            </Link>
+            <div className="flex flex-col gap-3 text-xs">
+              <p>{contact("emailIntro")}</p>
+              <a
+                href={congressContactHref}
+                className="break-all hover:underline hover:underline-offset-8 hover:decoration-2 hover:decoration-potus"
+              >
+                {congressContactEmail}
+              </a>
+            </div>
           </div>
 
           {/* Stay Updated */}

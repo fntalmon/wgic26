@@ -8,6 +8,7 @@ import { isPublicAsset } from '../cloudflare/public-assets.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const assets = path.join(root, '.cloudflare-dist/assets');
+const contactEmail = 'wgic26.economics@udl.cat';
 const { handle } = await import(pathToFileURL(path.join(root, '.cloudflare-dist/worker.js')));
 const env = { ASSETS: { async fetch(request) {
   const pathname = decodeURIComponent(new URL(request.url).pathname);
@@ -31,12 +32,22 @@ assert.equal(detectLocale(req('/', { 'accept-language': 'fr;q=0,es;q=0.8' })), '
 let pages = 0;
 for (const locale of ['en', 'es', 'ca', 'pt', 'fr']) {
   try { await fs.access(path.join(assets, '_locales', locale, 'index.html')); } catch { continue; }
-  for (const pathname of ['/', '/program/congress', '/program/speakers', '/program/oral-presentations', '/program/posters', '/sponsors', '/admin/newsletter', '/blog', '/privacy']) {
+  for (const pathname of ['/', '/contact', '/program/congress', '/program/speakers', '/program/oral-presentations', '/program/posters', '/sponsors', '/admin/newsletter', '/blog', '/privacy', '/terms']) {
     const response = await handle(req(pathname, { cookie: `NEXT_LOCALE=${locale}; NEXT_LOCALE_MANUAL=1` }), env);
     assert.equal(response.status, 200, `${locale} ${pathname}`);
     const html = await response.text();
     assert.ok(html.includes(`<html lang="${locale}"`), `${locale} must render in its own language`);
     assert.ok(html.includes('/_next/static/'), 'Page must retain hydration assets');
+    const footer = html.match(/<footer\b[\s\S]*?<\/footer>/)?.[0];
+    assert.deepEqual([...(footer || '').matchAll(/href="mailto:([^"]+)"/g)].map((match) => match[1]), [contactEmail]);
+    assert.ok(footer.includes('href="/contact"'), 'Footer must link to the contact page');
+    assert.doesNotMatch(html, /href="mailto:[^"]*@wgic26\.org/i);
+    if (pathname === '/contact') {
+      const messages = JSON.parse(await fs.readFile(path.join(root, 'src/messages', `${locale}.json`), 'utf8'));
+      const body = html.slice(0, html.indexOf('<footer'));
+      assert.ok(body.includes(messages.contactPage.notice), 'Contact page must display the translated notice');
+      assert.ok(body.includes(`href="mailto:${contactEmail}"`), 'Contact page must link to the current inbox');
+    }
     assert.equal(response.headers.get('cache-control'), 'private, no-cache');
     pages++;
   }
@@ -55,22 +66,29 @@ assert.equal(robots.status, 200);
 assert.ok((await robots.text()).includes('Sitemap:'));
 const sitemap = await handle(req('/sitemap.xml'), env);
 assert.equal(sitemap.status, 200);
+const sitemapText = await sitemap.text();
+assert.ok(sitemapText.includes('/contact'), 'Contact page must be discoverable in the sitemap');
 for (const pathname of ['/api/newsletter/stats', '/api/newsletter/weekly-report', '/api/weekly-registrations-report']) {
   assert.equal((await handle(req(pathname), env)).status, 401, `${pathname} must require authentication`);
 }
 assert.equal((await handle(req('/api/newsletter'), env)).status, 405);
 assert.equal((await handle(req('/api/newsletter', { origin: 'https://another.example' }, 'POST'), env)).status, 403);
-if (!process.env.ZOHO_PASS) assert.equal((await handle(req('/api/newsletter', {}, 'POST'), env)).status, 503, 'Unconfigured forms must never claim success');
+if (!(process.env.KV_REST_API_URL && process.env.KV_REST_API_TOKEN) &&
+    !(process.env.UPSTASH_REDIS_REST_URL && process.env.UPSTASH_REDIS_REST_TOKEN)) {
+  assert.equal((await handle(req('/api/newsletter', {}, 'POST'), env)).status, 503, 'An unconfigured subscription store must never claim success');
+}
 // Invalid data returns before any SMTP or Redis operation. These placeholders
 // allow us to exercise the real proxy URL and Origin without live credentials.
-const formEnvKeys = ['ZOHO_USER', 'ZOHO_PASS', 'KV_REST_API_URL', 'KV_REST_API_TOKEN'];
+const formEnvKeys = ['KV_REST_API_URL', 'KV_REST_API_TOKEN'];
 const originalFormEnv = Object.fromEntries(formEnvKeys.map((key) => [key, process.env[key]]));
 try {
-  Object.assign(process.env, { ZOHO_USER: 'test@example.invalid', ZOHO_PASS: 'test-placeholder', KV_REST_API_URL: 'https://example.invalid', KV_REST_API_TOKEN: 'test-placeholder' });
+  Object.assign(process.env, { KV_REST_API_URL: 'https://example.invalid', KV_REST_API_TOKEN: 'test-placeholder' });
   for (const pathname of ['/api/newsletter', '/api/interest-form', '/api/exhibitor-pack']) {
     for (const origin of ['https://www.wgic26.barcelona', 'https://wgic26.barcelona', 'https://wgic26.landing-wgic26.workers.dev']) {
       const request = new Request(`https://wgic26.landing-wgic26.workers.dev${pathname}`, { method: 'POST', headers: { Origin: origin, 'Content-Type': 'application/json' }, body: '{}' });
-      assert.equal((await handle(request, env)).status, 400, `${pathname} must validate requests from ${origin} through the proxy`);
+      const response = await handle(request, env);
+      assert.equal(response.status, pathname === '/api/newsletter' ? 400 : 410, `${pathname} through the proxy from ${origin}`);
+      if (response.status === 410) assert.equal((await response.json()).contactEmail, contactEmail);
     }
     for (const origin of ['https://unrelated.example', 'https://www.wgic26.barcelona.attacker.example']) {
       const request = new Request(`https://wgic26.landing-wgic26.workers.dev${pathname}`, { method: 'POST', headers: { Origin: origin, 'Content-Type': 'application/json' }, body: '{}' });

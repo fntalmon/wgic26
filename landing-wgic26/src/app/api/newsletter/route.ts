@@ -1,6 +1,9 @@
 import { NextRequest, NextResponse } from 'next/server';
 import nodemailer from 'nodemailer';
 import { recordNewsletterSubscription } from '@/lib/newsletter-metrics';
+import { congressContactEmail, congressContactHref } from '@/lib/congress-contact';
+
+const retiredMailDomain = /@wgic26\.org\b/i;
 
 export async function POST(request: NextRequest) {
   try {
@@ -25,7 +28,10 @@ export async function POST(request: NextRequest) {
       isNewSubscriber = trackingResult.isNewSubscriber;
     } catch (metricsError) {
       console.error('Failed to record newsletter metrics:', metricsError);
-      // Continue execution even if metrics tracking fails.
+    }
+
+    if (!metricsTracked) {
+      return NextResponse.json({ error: 'Subscription service unavailable' }, { status: 503 });
     }
 
     // Send notification email
@@ -57,16 +63,14 @@ async function sendEmailNotification(
 ) {
   const recipientEmail = process.env.NEWSLETTER_RECIPIENT_EMAIL;
 
-  if (!recipientEmail) {
-    return;
-  }
-
   const { firstName, lastName, company, country } = details || {};
 
   // Create transporter based on available configuration
   let transporter;
+  let from: string;
 
-  if (process.env.GMAIL_USER && process.env.GMAIL_APP_PASSWORD) {
+  if (process.env.GMAIL_USER && process.env.GMAIL_APP_PASSWORD && !retiredMailDomain.test(process.env.GMAIL_USER)) {
+    from = process.env.GMAIL_USER;
     // Gmail configuration
     transporter = nodemailer.createTransport({
       service: 'gmail',
@@ -75,7 +79,8 @@ async function sendEmailNotification(
         pass: process.env.GMAIL_APP_PASSWORD
       }
     });
-  } else if (process.env.ZOHO_USER && process.env.ZOHO_PASS) {
+  } else if (process.env.ZOHO_USER && process.env.ZOHO_PASS && !retiredMailDomain.test(process.env.ZOHO_USER)) {
+    from = process.env.ZOHO_USER;
     // Zoho Mail configuration - Port 465 with SSL
     transporter = nodemailer.createTransport({
       host: 'smtppro.zoho.com',
@@ -89,7 +94,8 @@ async function sendEmailNotification(
         rejectUnauthorized: false
       }
     });
-  } else if (process.env.SMTP_HOST && process.env.SMTP_USER && process.env.SMTP_PASS) {
+  } else if (process.env.SMTP_HOST && process.env.SMTP_USER && process.env.SMTP_PASS && !retiredMailDomain.test(process.env.SMTP_USER)) {
+    from = process.env.SMTP_USER;
     // SMTP configuration
     transporter = nodemailer.createTransport({
       host: process.env.SMTP_HOST,
@@ -108,7 +114,7 @@ async function sendEmailNotification(
 
 
   const mailOptions = {
-    from: process.env.GMAIL_USER || process.env.ZOHO_USER || process.env.SMTP_USER || 'noreply@wgic26.barcelona',
+    from,
     to: recipientEmail,
     subject: 'New Newsletter Subscription - WGIC26',
     text: `New newsletter subscription: ${subscriberEmail}\nName: ${firstName || ''} ${lastName || ''}\nCompany: ${company || '—'}\nCountry: ${country || '—'}`,
@@ -146,13 +152,19 @@ async function sendEmailNotification(
     `
   };
 
-  await transporter.sendMail(mailOptions);
+  if (recipientEmail && !retiredMailDomain.test(recipientEmail)) {
+    try {
+      await transporter.sendMail(mailOptions);
+    } catch (error) {
+      console.error('Failed to send newsletter notification:', error);
+    }
+  }
 
 
   // Send confirmation email to the subscriber (if possible)
   try {
     const confirmationSubject = 'Subscription confirmation - WGIC26';
-    const confirmationText = `Thank you for subscribing to the World Green Infrastructure Congress (WGIC26) newsletter.\n\nWe will send updates about the congress to this address: ${subscriberEmail}\nName: ${firstName || ''} ${lastName || ''}\nCompany: ${company || 'N/A'}\nCountry: ${country || 'N/A'}`;
+    const confirmationText = `Thank you for subscribing to the World Green Infrastructure Congress (WGIC26) newsletter.\n\nWe will send updates about the congress to this address: ${subscriberEmail}\nName: ${firstName || ''} ${lastName || ''}\nCompany: ${company || 'N/A'}\nCountry: ${country || 'N/A'}\n\nTo unsubscribe, reply to this email or write to ${congressContactEmail}.`;
     const confirmationHtml = `
       <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; background-color: #f9f9f9; padding: 20px;">
         <div style="background-color: white; padding: 30px; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1);">
@@ -162,7 +174,7 @@ async function sendEmailNotification(
           <p style="color: #555; line-height: 1.6;"><strong>Name:</strong> ${firstName || ''} ${lastName || ''}</p>
           <p style="color: #555; line-height: 1.6;"><strong>Company:</strong> ${company || 'N/A'}</p>
           <p style="color: #555; line-height: 1.6;"><strong>Country:</strong> ${country || 'N/A'}</p>
-          <p style="color: #555; line-height: 1.6;">If you wish to unsubscribe at any time, reply to this email or contact <a href=\"mailto:${recipientEmail}\">${recipientEmail}</a>.</p>
+          <p style="color: #555; line-height: 1.6;">If you wish to unsubscribe at any time, reply to this email or contact <a href="${congressContactHref}">${congressContactEmail}</a>.</p>
           <hr style="border: none; border-top: 1px solid #eee; margin: 20px 0;">
           <p style="color: #888; font-size: 12px; margin: 0;">This email was sent automatically from the WGIC26 Barcelona-Lleida website.</p>
         </div>
@@ -170,8 +182,9 @@ async function sendEmailNotification(
     `;
 
     const confirmationMail = {
-      from: process.env.GMAIL_USER || process.env.ZOHO_USER || process.env.SMTP_USER || 'noreply@wgic26.barcelona',
+      from,
       to: subscriberEmail,
+      replyTo: congressContactEmail,
       subject: confirmationSubject,
       text: confirmationText,
       html: confirmationHtml
